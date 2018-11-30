@@ -7,12 +7,14 @@
 |BPMS    | Business Process Management System    |     |
 |BRE    | Business Rule Engine    |     |
 |CSV    |Comma-separated values     |     |
+|EIP    |Enterprise Integration Patterns |     |
 |ESB    |Enterprise Service Bus |     |
 |ETL    |Extract, Transform and Load     |     |
 |FTP    |File Transfer Protocol     |     |
 |HTTP    |HyperText Transfer Protocol     |     |
 |JMS    |Java Message Standard     |     |
 |JSON    |Javascript Object Notation  |     |
+|MOM    |Message Orientated Middleware    |     |
 |MQTT    |Message Queuing Telemetry Transport    |     |
 |MSMQ    |Microsoft Message Queueing     |     |
 |QoS    |Quality Of Service     |     |
