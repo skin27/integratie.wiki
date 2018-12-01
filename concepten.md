@@ -102,6 +102,35 @@ Er zijn twee manier waarop berichten worden afgehandeld bij request/reply. Bij s
 
  
 # Gateway
+
+Message gateway
+Een gateway is een component die een doorgeefluik tussen twee applicaties. Het knoopt verschillen transport protocollen aan elkaar en zorgt voor uitwisselen van berichten. Vergelijk met een overslagplaats in de haven. 
+
+File gateway
+In de simpelste vorm is dit een adapter tussen twee componenten:
+
+ 
+Een adapter zal meestal actief een bericht ophalen of brengen. Het wacht tot een bepaalde gebeurtenis en neemt aansluitend actie. Sommige adaptoren worden specifiek geschreven als brug tussen twee componenten. Andere zijn veelzijdig een kunnen allerlei transport protocollen aan. Voorbeeld hiervan zijn SFTP, HTTP, JDBC.
+
+File Management
+In simpele situaties, lage berichten volumes of veel invloed op technologie kan een adapter voldoende zijn. Zodra het aantal adaptoren en berichtvolumes toenemen, komt de behoefte aan centraal management en monitoring. In dit geval zijn er adapter frameworks of  MFT (Managed File Transfers). Zij bieden drie functionaliteiten:
+
+-	Veelheid aan protocollen en formaten
+-	Centrale configuratie & configuratie
+-	Monitoring
+Voorbeelden van zulke frameworks zijn 
+GoAnywhere MFT 
+Adaptris Interlok
+GlobalScapeEFT
+MoveIT
+Axway
+Seeburger
+Centric LISA (Cloud)
+
+Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit één van de componenten in combinatie met andere.
+B2B Netwerk
+Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, EDIFact, GS1 gebruikt. 
+ 
 	
  
 # Broker
