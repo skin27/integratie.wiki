@@ -191,7 +191,147 @@ Business Process Management systemen zijn applicaties die workflows meestal op b
 Webservices
 
 # API
-API Gateway
-API Management
+
+Vrijwel alle grote internetondernemingen, zoals Facebook, Google en Twitter stellen hun functionaliteit beschikbaar via een API (Application Programming Interface). Voor de DetailResult account van Facebook kan je bijvoorbeeld alle Facebook berichten van vandaag via de beschikbare API ophalen. Die data zou je vervolgens weer kunnen opslaan in het data warehouse of kunnen gebruiken in een maatwerk applicatie met een overzicht van klachten. Kortom de data van deze websites is toegankelijk en kan in een andere applicatie een heel andere invulling krijgen.
+Je ziet dat API’s buiten internetondernemingen steeds meer ingeburgerd raakt. Ook DetailResult krijgt steeds meer te maken met mobiele en webapplicaties die een API hebben of er juist gebruik van zouden willen maken. Voorbeelden zijn de applicatie voor AGF-schermen in de winkels en de app voor de boodschappenlijst. Interfacing hoeft dan niet meer via een middleware platform als Sonic te verlopen.
+Om API’s structureel en bedrijfsbreed in te zetten is er API management nodig. Dit kan handmatig met enkele tools of met behulp van een gespecialiseerd platform. In dit document staat centraal waar moet je op letten als we het binnen DetailResult gaan inzetten? Allereerst gaan we in op de vraag wat een API en API management is.
+
+
+
+ 
+Wat is een API?
+
+Een API (Application Programming Interface) is een
+“set of clearly defined methods of communication between various software components. A good API makes it easier to develop a computer program all the building blocks, which are then put together by the programmer”. (Wikipedia)
+Het gebruik van API’s is gegroeid vanuit het modulair opzetten van software. Neem bijvoorbeeld een programmeur die een script schrijft om zijn werk te automatiseren. De acties in het script worden eenvoudigweg onder elkaar uitgevoerd. Om sommige acties op meerdere plekken uit te voeren, maakt de programmeur een generieke functie. Al snel blijkt dat deze functie ook in andere scripts gebruikt kan worden. De generieke functies verzamelt hij ten slotte in een library die vanuit allerlei scripts aangeroepen kan worden. In basis is een API ook een library die van verschillende plekken aangeroepen kan worden. 
+Een API gaat echter nog een stap verder dan een library. Ten eerste maakt een API een duidelijk verschil tussen functies die publiek toegankelijk zijn en interne functies. Ten tweede abstraheert een API van de implementatie van deze functies door een interface laag er bovenop te leggen. Deze is gericht op de clients die deze functies aanroepen. 
+Al in de jaren 70 werden zo API’s in de programmeertaal C gemaakt. In Java is zelfs het maken van een API onderdeel van de taal zelf. Er kleeft echter een sterk nadeel aan API’s van deze programmeertalen. De programma’s die de API’s aanroepen, moeten of in dezelfde taal zijn geschreven of er moet een brug tussen beide programmeertalen worden gemaakt. Zo maakt Sonic gebruik van de Java API JMS (Denk aan queues en topics). De programma’s die deze API aanroept moeten dan of in Java zijn geschreven of gebruiken maken van een bridge (een adapter of een library). 
+Een uitweg hieruit is de publieke functies beschikbaar te stellen via het internet. Dit staat meestal bekend als webservices, waarbij het transport via HTTP verloopt. In eerste instantie is gebruik gemaakt van XML om (SOAP) webservices te definiëren, tegenwoordig zijn REST webservices de standaard. In een REST webservice wordt een request (aanroep van de functie) gemaakt op een URI (meestal een HTTP URL). Het response bericht bevat de data als tekst. Een verzameling van REST webservices wordt een REST API genoemd. 
+Bij Java is REST Webservices ondersteuning zelfs het belangrijkste punt op de roadmap voor de Java Enterprise Edition . Een update van de JMS API heeft veel minder prioriteit dan de REST API, zodat er  een duidelijke verschuiving plaats vindt van interfacing via JMS middleware naar interfacing via REST. 
+
+ 
+Waarom API Management?
+
+Er zijn meerdere manieren om een API op te bouwen. Hetzij in de applicatie zelf, of met behulp van een externe tool of een combinatie van beide. Snakeware maakt bijvoorbeeld gebruik van eerste methode om met behulp van het .Net framework webservices aan te bieden (SOAP/REST). Ook Mendix (SOAP werd vanaf het begin ondersteund en REST is native sinds versie 6) en APEX bieden mogelijkheden om API’s op te bouwen. 
+Tegenwoordig hebben de meeste programmeertalen niet alleen ondersteuning voor het aanmaken van een webservice API, maar zelfs mogelijkheden voor het beheer ervan. Het beheer, het API Management, regelt alle zaken rondom de API. Denk hierbij aan publicatie en beheer: 
+“API management is the process of creating and publishing API’s, enforcing their usage policies, controlling access, nurturing the subscriber community, and collecting and analyzing usage statistics.” (Wikipedia)
+Sonic biedt bijvoorbeeld wel native ondersteuning voor SOAP en REST (via Apache CFX), maar van management is niet echt sprake. Hiervoor bieden ze een aparte API management tool (Intermediary) aan. Deze is bijvoorbeeld bij Lufthansa en British Airways in gebruik. Andere aanbieders van API management platforms zijn IBM en Tibco. Bekende open source spelers op dit gebied zijn Mule, WS02, TYK en Kong. 
+API Management zorgt ervoor dat je de regie in het beheer op je interfacing behoudt. Vanuit technisch en beheer oogpunt is het duidelijk waarom je API Management nodig hebt. Je moet immers je omgeving kunnen schalen, maar ook inzichtelijk houden als er iets mis gaat. Er zijn ook nog andere redenen voor API management die in het volgende hoofdstuk aan bod komen. 
+ 
+Wie doet het API management?
+
+Als je met API’s gaat werken zijn er twee belangrijke vragen: Hoe zijn de API’s opgezet en hoe worden de API’s beheerd? In het begin liggen deze twee zaken heel dicht bij elkaar. Met name bij maatwerkapplicaties, omdat daar makkelijker afspraken over de inrichting kunnen worden gemaakt. Zodra er meerdere API’s ontstaan en er meerdere applicaties op worden aangesloten, wordt het management ervan steeds belangrijker.
+Een API bestaat uit een verzameling van functies. Er zullen afspraken gemaakt moeten worden welke functies er worden aangeboden inclusief naamconventies en formaten. Allereerst zal er een besluit moeten worden genomen of de voorkeur ligt de API via SOAP webservices of REST webservices te ontsluiten. Tegenwoordig wordt algemeen geadviseerd om REST te gebruiken, omdat deze een hoop complexiteit vermijd. Een aantal andere best practices zijn:
+1)	Ontkoppelen van client en server, zodat functionaliteit onafhankelijk ontwikkeld kunnen worden. Dit staat bekend als het HATEOAS principe (https://en.wikipedia.org/wiki/HATEOAS). Het ontkoppelen kan ook via een API gateway (zie bijlage).
+2)	De API moet opgesteld worden op wat voor de ontvangers makkelijk is. Er zit geen ESB laag tussen, dus het moet makkelijk zijn voor de client die de aanroep doet. Dit in tegenstelling tot een API maken op basis van het datamodel van de database.
+3)	Duidelijke naamconventies: API moet altijd op dezelfde manier zijn opgebouwd (dus niet addArticle en InsertArticle). Als dit inconsistent is dat leidt dit tot verwarring en zal je dit steeds weer moeten aanpassen.
+4)	Duidelijke foutmeldingen, zodat ontwikkelaars en beheerders van de client applicatie niet de hele tijd moeten navragen
+5)	Biedt je XML of JSON? Meestal werken mobiele en webapplicaties met JSON.
+6)	Gebruik een security API (meestal oAuth) vanaf het begin.
+7)	Welke acties van REST ga je gebruiken? In hoeverre blijft het read-only (GET)? Een API heeft bij REST een GET. Om de data te inserten zal er ook POST/PUT/DELETE (en wellicht Patch/Head) ontwikkelt moeten worden. Houden we eraan vast dat er voor één type data, maar één bron is die insert/update gebruikt. Zal het niet snel een uitwisseling worden van applicaties die zowel GET als POST  gebruiken?
+8)	Documentatie van de API. Hoe kunnen Client ontwikkelaars de API onderzoeken.
+
+ 
+Vaak bevatten API Management tools ook een API Gateway. Een gateway is een laag bovenop de API’s die voor generieke ontsluiting van de data zorgt. Dit zorgt ervoor dat een organisatie zelf de regie kan houden, ook al zijn er meerdere API’s van externe leveranciers of standaard applicaties waar geen invloed op is. Naast een gateway gaat het API management over alle zaken rondom de API. Wie krijgt toegang tot de applicatie, wat gebeurt er als er iets mis gaat? Hoe regel je load balancing? De logging, rollback, gebruiksstatistieken etc? Kan de applicatie dit zelf of gebruik je hier een extern tool voor? 
+Momenteel vindt de overgrote meerderheid van interfacing plaats via Sonic als middleware. In enkele gevallen wordt er gebruik gemaakt van directe interfaces (db links, scripts). API’s zouden een derde manier van interfacen bieden. Dit heeft voordelen met name bij de ontwikkeling van mobiele en webapplicaties. De eerste vraag die beantwoord moet worden is, gaan we deze manier van interfaces gebruiken? Het is dan niet meer vanzelfsprekend dat de interfacing via Sonic verloopt.
+De andere vraag is wie het API Management uitvoert. Gaan we dit intern of extern doen? Bij laatstgenoemde zal je heldere en strikte afspraken moeten hebben over het ontwikkelen en beheren van API’s. Eerst zal dan gecontroleerd en getest moeten worden of de middelen hiervoor toereikend zijn. Als je de regie te allen tijde wilt behouden in het kader van snelheid van beheer, business continuity en flexibiliteit bij het werken met meerdere API’s, dan is het belangrijk de kennis en kunde binnen de organisatie te beleggen en een API Management tool aan te schaffen.  
+Conclusie
+
+Er zijn twee vragen die centraal staan. Gaan we API’s gebruiken als vorm van interfacing en zo ja hoe gaan we dit inregelen? Op basis van de huidige markt ontwikkelingen en moderne applicaties lijkt het logisch om API’s te gaan toepassen. Als de inzet van API’s succesvol is dan zal het management hierop cruciaal worden. Het is ook raadzaam om van tevoren te bepalen hoe we dit gaan inregelen. Welke data zal een applicatie via een API ontsluiten? Wordt dit management door DetailResult intern gedaan of juist niet? Gaan we een API Management tool aanschaffen of gebruiken we andere middelen? 
+ 
+Bijlagen
+API van SnakewareCMS
+
+SnakewareCMS heeft een goede relatie met DetailResult en staat bekend als een betrouwbare en flexibele partij. Zij bieden, zoals gebruikelijk bij webapplicaties, een publieke API aan. Momenteel is Sonic de enige die gebruikt maakt van deze API. Het idee is deze publieke API uit te breiden en ook rechtstreeks te laten aanroepen door andere applicaties. 
+De vraag is, laten we alleen een API bij de webshop ontwikkelen of breiden we deze ook uit voor andere data en hoe richten we API management in?
+Door het rechtstreeks aanroepen van de API, zonder aparte API management laag, kan er sneller ontwikkelt worden en zijn er mindere componenten ertussen nodig. De vraag is in hoeverre je bij het opstellen en beheren van een API afhankelijk wilt zijn van een derde partij. De data is immers veel breder dan de website en de applicatie is niet meer op zich zelf staand, maar heeft interactie met andere applicaties. 
+Ook is de vraag in hoeverre de continuïteit gewaarborgd blijft. Hoeveel medewerkers kunnen aanpassingen doorvoeren? Zijn deze resources altijd beschikbaar? Wat gebeurt er als de API niet meer beschikbaar is? Hoe kan DetailResult de regie behouden en het beheer uitvoeren? Denk hierbij ook aan de recente incidenten, zoals tussen AFAS en iWelcome, waarbij PRINS bijna een dag niet beschikbaar was en de trage performance van de  Snakeware database. DetailResult kon vanuit beheer weinig betekenen en de communicatie verliep stroef. 
+Als twee externe partijen rechtstreeks met elkaar moeten schakelen, is er een afhankelijkheid waarop beheer lastig is uit te voeren. Toch kan het gebruik van API bij Snakeware ook de snelheid verhogen en het aantal technische componenten verminderen. Hieronder staan een aantal van voor- en nadelen opgesomd bij het volledig uitbesteden van alle API taken:
+Voordeel	Nadeel
+Één platform van data, verzekert consistente gebruikerservaring. Stamdata, orderdata en klantdata bij elkaar.	Afhankelijkheid van één partij. Partijen moet direct met elkaar schakelen. Dit betekent dat ze voldoende resources en technische know-how moet hebben en er een goede relaties moet zijn met deze partij.
+Transport via internet: een technologieonafhankelijke manier van interfacen die aansluit bij moderne web applicaties	Architectuur, API Management laag, API laag en Applicatie zijn niet gescheiden. Minder flexibel bij overstappen. Partijen moeten gekoppeld worden
+Geen middleware (adapter, vertaling, routering) nodig, geen derde integratiepartij.	Extra onderhoud: Queueing, load balancing, security, throttling (latency) moet in API laag worden toegevoegd. Beheer en integratie hebben hier minder zicht op. Een API heeft meestal meer calls dan vanaf de GUI gegenereerd worden!
+ 
+REST API: Voor- en nadelen
+Voordelen
+Één van de belangrijkste voordelen van REST is dat het gebruik maakt van internetstandaarden. Hiermee is het technologie onafhankelijk. Dit maakt het niet alleen onafhankelijk van infrastructuur, maar ook van programmeertalen. Een aanroep kan vanuit een .Net applicatie gedaan worden op een REST API met daarachter een Java applicatie. Omdat de URI via het internet gebruikt kan de hardware resources overal worden geplaatst en opgeschaald. 
+Zo zie je dat voor user interfaces een website/webapp de belangrijkste standaard is en voor data interfaces is dit REST. Mendix, dat op de achtergrond simpelweg Java is, heeft bijvoorbeeld bewust gekozen om JMS niet te ondersteunen, maar alleen SOAP en REST (REST is native sinds Mendix 6). Ook bijvoorbeeld Sonic en APEX hebben ondersteuning voor REST. 
+REST is ook populair, omdat het in basis een aantal acties bevat, namelijk GET, POST, PUT en DELETE die snel in te bouwen zijn en goed aansluiten bij de database laag. Er kunnen ook meerdere applicaties op dezelfde API aangesloten worden. Meerdere applicaties kunnen bijvoorbeeld een artikel op vragen. Een aanroep is bijvoorbeeld http://detailresult.nl/api/artikel?type=basis. Deze geeft de basis informatie terug. Een andere applicatie kan een uitgebreider verzoek doen. 
+Doordat REST één van de belangrijkste manieren van interfacen is geworden, is een andere voordeel betere tooling en samenwerking tussen tools (hoewel sommige zaken nog in de kinderschoenen staan). Deze tools werken meestal ook via het internet, zodat derde partijen hier makkelijk bij kunnen en, via links, zelf ontdekken hoe dit in elkaar steekt.
+ 
+Nadelen
+Net als bij het maken van een database of programma vereist het opzetten van een API veel werk en tuning. Net als bij eerder genoemde technieken, is het verkeerd opzetten later een probleem als zaken niet modulair en consistent zijn. Het nadeel is zelfs nog groter, omdat er meerdere applicaties mee verbonden zijn. Het is geen één op één koppeling, maar de koppeling tussen applicatie en API is wel sterker dan bij bijvoorbeeld interfacing via Sonic.
+ “REST does not help you organize things. It forces you to use API supported by server-side library you are using. You can organize your application the same way (or better) when you are using non-REST approach. It all depends on how well you organize and document your application. REST will not magically make your application better.”
+REST staat er ook om bekend dat het geen duidelijke definities biedt voor acties en foutcodes. Bijvoorbeeld wanneer je POST en PUT moet gebruiken. Buiten GET, POST, PUT en DELETE zijn er ook andere acties, zoals PATCH en TRACE, maar die zijn vaak niet geïmplementeerd en kan je dus ook niet zomaar gebruiken. Ditzelfde geldt deels ook voor de HTPP code:
+“Consider, for example, when we might use the 200 OK response code. Should we use it to indicate the successful update of a record, or should we use 201 Created? It seems we really should use a code like 250 Updated but that code doesn’t exist. And can anyone out there explained to me what 417 Expectation failed really means?” 
+Doordat er niet een heel strikte standaard is, levert het opstellen en debuggen meer tijd op. Een ander nadeel is dat een API als webservice weinig meer biedt dan het uitwisselen van data. Voor het loggen, bewerken, caching, bufferen enzovoorts is additionele tooling nodig in de vorm van een API Management platform.
+
+ 
+Interfacing: ESB vs API
+
+De voordelen en nadelen van een API zijn in grote mate gelijk aan die van middleware (MQ/ESB). Toch zijn ze conceptueel verschillend. Middleware richt zich op een éénduidige manier van het uitwisselen van berichten. Deze worden in de ESB aangepast aan de ontvanger. Dit gebeurt zowel op inhoudelijk (bericht formaat) als op technisch niveau (protocol, eventueel via adaptoren).
+Middleware (ESB) voorbeeld
+ 
+
+
+Bij een API is het internet het technische transport. Bij een update zal de aanbieder van de API (webserivce) de afhandeling verzorgen en bij het opvragen zal de ontvanger dit doen. 
+API Management (Gateway) voorbeeld
+
+ 
+
+Dit verschuift ook de manier van interfacen:
+“Over the last ten to fifteen years, most of the problems we were trying to solve involved connecting system A to system B. This is integration. The problems most companies are trying to solve today involve time to market for new ideas, and reaching and connecting new devices, new partners, and new market segments.
+We need more agility to react to fast-changing conditions. We need visibility.  These aren't integration problems. But, because we have been solving integration problems for years, it is almost muscle memory to try and view today's exposure and consumption problems as yesterday's integration problems.
+If you focus on integration, you will sacrifice agility and consumability.”
+De verwarring met ESB komt vaak ook omdat er voor API management tools/gateways nodig zijn die ook als een stukje middleware fungeren:
+“The reason you're getting the concepts jumbled up is that the vendors are selling them in a package. But they are definitely separate concepts.
+An API Gateway provides a central access point for managing, monitoring, and securing access to your publicly exposed web services. It would also allow you to consolidate services across disparate endpoints as if they were all coming from a single host. For example let's say you had ten different service endpoints that were all part of a single "suite" of services. Rather than informing consumers of your service to use service1.yourcompany.com for one service and service2.yourcompany.com for another and so forth, you can instead have them all point to api.yourcompany.com/service1 or api.yourcompany.com/service2 and the gateway would be responsible for redirecting the requests to the appropriate endpoints.
+An ESB is an internal "Bus" that allows applications and services to communicate with each other in an uncoupled fashion. All applications can hook into the bus and they can receive any message that interests them when published by another application. They can also publish their own messages that another application may listen for and respond to. The applications are not responsible for connecting with each other directly, they publish their messages to the bus and all interested parties listen and react.
+Logically the API Gateway is not a replacement for an ESB but rather an enhancement for a service oriented architecture.” (http://softwareengineering.stackexchange.com/questions/264280/differences-between-api-gateways-and-esbs)
+Synchroon vs asynchroon
+Het normaal patroon van berichtenuitwisseling is bij een MQ/ESB asynchroon. Dit betekent dat een bericht één richting op gaat en er niet wordt gewacht op een bericht terug van de service. Alle berichten onafhankelijk en naast elkaar worden uitgewisseld. Bij API’s zie je dat het normale patroon sprake is van synchroon uitwisselen, waarbij communicatie beide kanten op loopt. In dat geval wordt eerst gewacht op een response, voordat de volgende actie wordt uitgevoerd. Overigens kan een ESB ook synchoon verlopen en API’s assychroon. Het één zie je eenvoudigweg vaker voorkomen dan bij de ander.
+
+
+
+
+ 
+API op CRUD applicaties
+
+Een valkuil die je veel ziet is dat je webservice rechtstreeks afleidt vanuit de database. Databases zijn via SQL grotendeels CRUD (Create, Read, Update, Delete) gebaseerd. Dit wordt in veel gevallen rechtstreeks vertaald naar de webservice:
+Falling for the trap of thing that it is about crud (database) services
+CRUD services leads and promoted to the database as a service kind of thinking (e.g. ADO.NET data services) which as I explained in another post last year is a bad idea since:
+1.	It circumvents the whole idea about "Services" - there's no business logic.
+2.	It is exposing internal database structure or data rather than a thought-out contract.
+3.	It encourages bypassing real services and going straight to their data.
+4.	It creates a blob service (the data source).
+5.	It encourages minuscule demi-serices (the multiple "interfaces" of said blob) that disregard few of the fallacies of distributed computing.
+6.	It is just client-server in sheep's clothing. 
+The main theme of this and the previous post is that if we try to drag REST to the same old, same old stuff we always did we wouldn’t really get that many benefits. In fact, the “old” ways of doing that stuff are probably more suitable for the job anyway since they have been in use for a while now. and they are “tried and tested”  (“You can’t win an argument with an idiot, he’ll just drag you down to his level and beat you with experience” …). REST is just  a different paradigm that RPC, ACID transactions and CRUD.”
+Kortom een API is veel meer gericht op het makkelijk beschikbaar maken van functies voor de clients dan op het rechtstreeks afleiden van functies uit de database. Daarnaast is REST/API niet één-op-één te vertalen vanuit CRUD:
+REST API vs Crud
+Verb	CRUDdy Candidate	Actually
+GET	SELECT (Read) 	Get a representation of a resource. While it is very similar to SELECT it also has a few features beyond an out-of-the-box SELECT e.g. by using If-Modified-Since (and similar modifiers) you might get an empty reply.
+Delete	Delete	Maps well
+PUT	Update 	Put looks like an update but it isn’t since: 
+1. You have to provide a complete replacement for the resource (again similar to update but not quite) 
+2. You can use PUT to create a resource (when the URI is set by the client) 
+POST	Insert	It can be used to create a   but it should be a child/subordinate  one. Furthermore, it can be used to provide partial update to a resource (i.e. not resulting in a new URI) 
+OPTIONS	?	Get the available ways to continue considering the current state or the resource
+HEAD	?	Get the headers or metadata about the resource (which you would otherwise GET) 
+
+
+API Management en Gateway
+
+Hieronder een overzicht van applicaties die of een server rol aannemen met daarop een API of client die de API aanroepen. Hiertussen is een API Managment geplaatst inclusief een Gateway, zodat er sprake is van loosely-coupling en de client als ware één API aanroept:	
+ 
+
+
+
+
+
+
+
+
+
 
 
