@@ -1,4 +1,4 @@
-* [Introductie](https://github.com/skin27/integratie/wiki/)
+* [Introductie](https://github.com/skin27/integratie/wiki/introductie)
 * [Deel 1: Integratie](https://github.com/skin27/integratie/wiki/integratie)
 * [Deel 2: Concepten](https://github.com/skin27/integratie/wiki/concepten)
 * [Deel 3: Proces](https://github.com/skin27/integratie/wiki/proces)
