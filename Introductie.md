@@ -1,9 +1,8 @@
 Google, Whatsapp en Excel. Zomaar wat voorbeelden van technologiën waar we allemaal wel bekend mee zijn. Uitleg niet nodig.
 
-Andere technologieën, zoals tcp, blockchain en machine learning hebben de meeste wel van gehoord. Maar hoe ze precies werken? Toch zijn het technologieën waar we al niet meer zonder kunnen. Het is net als de motor van een auto. De meeste weten niet hoe het werkt, maar we maken er wel dagelijks gebruik van. De eerste categorie leunt vaak op de tweede.
+Over andere technologieën, zoals tcp, blockchain en machine learning hebben de meeste wel gehoord. Maar hoe ze precies werken? Toch zijn het stuk voor stuk technologieën waar we al niet meer zonder kunnen. Het is net als de motor van een auto. De meeste weten niet hoe het werkt, maar we maken er wel dagelijks gebruik van. 
 
-Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is, maar we ongemerkt veel mee te maken krijgen. Het is dus niet altijd de stille motor op de achtergrond, maar helpt het bedrijven ketens te bouwen die uniek voor een bedrijf zijn. Er meer over te weten, helpt ook om het optimaal in te zetten.
-
+Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is, maar we ongemerkt toch veel mee te maken krijgen. Het is dus niet zondermeer de stille motor op de achtergrond, maar het helpt bedrijven ketens te bouwen die uniek voor hen zijn. Er meer over te weten, helpt ook om het optimaal in te zetten. Er zijn zoveel platformen, componenten en producten dat daar een overzicht vaak ontbreekt.
 
 ## Mantra's en KISS
 
