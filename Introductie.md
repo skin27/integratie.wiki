@@ -5,7 +5,7 @@ Andere technologieën, zoals tcp, blockchain en machine learning hebben de meest
 Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is, maar we ongemerkt veel mee te maken krijgen. Het is dus niet altijd de stille motor op de achtergrond, maar helpt het bedrijven ketens te bouwen die uniek voor een bedrijf zijn. Er meer over te weten, helpt ook om het optimaal in te zetten.
 
 
-## Mantra's
+## Mantra's en KISS
 
 Een bekend mantra is “The right tool for the right job”. Als een IT’er een manager ziet die alles met Excel wil oplossen, gaan zijn haren rechtovereind staan. En hoewel vrijwel niets zo flexibel als een spreadsheet is, kent het zijn grenzen. Eigenlijk zijn IT’ers niet anders en zie je dat database beheerder alles door de bril van een database ziet, een applicatiebeheerder alles wil scripten in bash en een programmeur als met code wilt oplossen. Het mantra is er dan ook vooral voor om om je bril eens af te zetten en buiten de begane paden te treden. Het is voor iedere professional een ontdekkingstocht om zijn eigen gereedschapskist te vullen. 
 
