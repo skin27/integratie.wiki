@@ -2,7 +2,10 @@ Google, Whatsapp en Excel. Zomaar wat voorbeelden van technologiën waar we alle
 
 Over andere technologieën, zoals tcp, blockchain en machine learning hebben de meeste wel gehoord. Maar hoe ze precies werken? Toch zijn het stuk voor stuk technologieën waar we al niet meer zonder kunnen. Het is net als de motor van een auto. De meeste weten niet hoe het werkt, maar we maken er wel dagelijks gebruik van. 
 
-Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is, maar we ongemerkt toch veel mee te maken krijgen. Het is dus niet zondermeer de stille motor op de achtergrond, maar het helpt bedrijven ketens te bouwen die uniek voor hen zijn. Er meer over te weten, helpt ook om het optimaal in te zetten. Er zijn zoveel platformen en producten dat een overzicht vaak ontbreekt. Meeste boeken zijn of vanuit het perspectief van zo'n platform/product geschreven (en aardig gekleurd) of al enigszins verouderd, zoals [Principles of data integration](http://research.cs.wisc.edu/dibook/) uit 2012. Daarom dit boek.
+Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is, maar we ongemerkt toch veel mee te maken krijgen. Het is dus niet zondermeer de stille motor op de achtergrond, maar het helpt bedrijven ketens te bouwen die uniek voor hen zijn. Er meer over te weten, helpt ook om het optimaal in te zetten. Er zijn zoveel platformen en producten dat een overzicht vaak ontbreekt. Meeste boeken zijn of vanuit het perspectief van zo'n platform/product geschreven (en aardig gekleurd) of al enigszins verouderd, zoals [Principles of data integration](http://research.cs.wisc.edu/dibook/) uit 2012. 
+
+Daarom dit boek.
+
 
 ## Mantra's en KISS
 
