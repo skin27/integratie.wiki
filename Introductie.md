@@ -7,9 +7,7 @@ Data integratie is ook vaak een achtergrond proces die voor veel mensen vaag is,
 
 ## Mantra's
 
-Een bekend mantra is “The right tool for the right job”. Als een IT’er een manager ziet die alles met Excel wil oplossen, gaan zijn haren rechtovereind staan. En hoewel vrijwel niets zo flexibel als een spreadsheet is, kent het zijn grenzen. Nu zullen de meeste managers niets tegen efficiënter te werken hebben, maar als het over handige constructies in Java gaat en allerlei afkortingen ter sprake komen dan haken ze snel af. "Het moet gewoon werken verdomme!"
-
-Eigenlijk zijn IT’ers niet anders en zie je dat database beheerder alles door de bril van een database ziet, een applicatiebeheerder alles wil scripten in bash en een programmeur als met code wilt oplossen. Het mantra is er dan ook vooral voor om om je bril eens af te zetten en buiten de begane paden te treden. Het is voor iedere professional een ontdekkingstocht om zijn eigen gereedschapskist te vullen. 
+Een bekend mantra is “The right tool for the right job”. Als een IT’er een manager ziet die alles met Excel wil oplossen, gaan zijn haren rechtovereind staan. En hoewel vrijwel niets zo flexibel als een spreadsheet is, kent het zijn grenzen. Eigenlijk zijn IT’ers niet anders en zie je dat database beheerder alles door de bril van een database ziet, een applicatiebeheerder alles wil scripten in bash en een programmeur als met code wilt oplossen. Het mantra is er dan ook vooral voor om om je bril eens af te zetten en buiten de begane paden te treden. Het is voor iedere professional een ontdekkingstocht om zijn eigen gereedschapskist te vullen. 
 
 In sommige gevallen bevat een gereedschapskist de standaard gereedschappen. In dit geval is het mantra simpel. Stel je gaat een hondenhok bouwen. Als basismateriaal heb je spijkers en planken. Je pakt dan de zaag om het maat te zagen en een hamer om de spijkers er in te slaan. Maar wat als je opeens loodgieterswerk moet doen dan zijn er opeens allerlei maten en soorten buizen en heb je pijpsnijders en soldeermateriaal nodig.
 
