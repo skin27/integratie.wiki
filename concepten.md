@@ -163,7 +163,7 @@ Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit é�
 Een API Gateway ontkoppelt API's. Al het verkeer tussen de API of eenvoudigweg het aanroepen van API's gaat langs de deze gateway. De API Gateway zorgt daarbij voor security, load balancing, caching en throtteling. Meer over het onderwerp API's is te vinden in het laatste hoofdstuk van dit deel. 
  	
  
-# Broker
+## Broker
 
 Een broker is een middleware component waarop producer berichten kunnen plaatsen en consumers berichten kunnen ontvangen. Een gateway is alleen een doorgeefluik tussen twee componenten. De management geeft wel aan hoeveel en naar wie iets gaat, maar niet wat en hoe. Hiervoor kan er een broker tussen worden geplaatst die een brug vormt tussen A en B. Het is een belangrijk component die applicaties van elkaar ontkoppelt. Je zou het kunnen vergelijken met een distributiecentrum.
 De broker laag regelt zowel een generiek endpoint, een generiek protocol en vaak ook caching en buffering van messages. In basis zijn er twee soorten endpoints
@@ -351,6 +351,8 @@ PUT	Update 	Put looks like an update but it isn’t since:
 POST	Insert	It can be used to create a   but it should be a child/subordinate  one. Furthermore, it can be used to provide partial update to a resource (i.e. not resulting in a new URI) 
 OPTIONS	?	Get the available ways to continue considering the current state or the resource
 HEAD	?	Get the headers or metadata about the resource (which you would otherwise GET) 
+
+[next](https://github.com/skin27/integratie/wiki/proces)
 
 
 
