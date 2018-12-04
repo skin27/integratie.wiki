@@ -1,0 +1,2 @@
+
+Op deze pagina kunnen bevindingen, opmerkingen, aanvullingen en ideeën worden geplaatst. Zet je naam er bij en maak vervolgens een nieuw kopje (h2) aan. Deze kunnen dan in overleg in het boek worden 'geïntegreerd'.
