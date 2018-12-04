@@ -20,4 +20,5 @@
 |QoS    |Quality Of Service     |     |
 |RPC    |Remote Procedure Call |     |
 |XML    |eXtensible Markup Language     |     |
+|XMPP    |eXtensible Messaging and Presence Protocol     |     |
 |YAML|YAML Ain't Markup Language     |     |
