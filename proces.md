@@ -55,4 +55,4 @@ De laatste fase is als het integratieplatform niet meer gebruikt wordt. Het kan 
 * Wat voor data format wordt gebruikt (CSV, XML)
 * Is er een validatie schema voor het data format?
 
-
+[next](https://github.com/skin27/integratie/wiki/ontwikkelingen)
