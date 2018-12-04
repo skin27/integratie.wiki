@@ -13,6 +13,10 @@ Wanneer een dataverzameling wordt opgeslagen (meestal in tekstbestand) dan betre
 
 Een data bericht is een data verzameling dat onderweg is. Je kan het beste vergelijken met een pakket dat onderweg is. Een data berichten is meestal onderweg in een network. Het heeft een inhoud dat vaak als data bestand kan opgeslagen en vaak een verpakking/envelope met daarin meta-gegevens, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders.
 
+### Data interface
+
+Een interface is het snijpunt waar twee componenten samenkomen. Bij een user interface is waar de gebruiker de applicatie bedient. Bij een data interface is dat waar twee systemen verbonden worden. Bij een directe koppeling zit hier geen of wellicht een component tussen. Bij ontkoppelde systemen kan de data interface uit veel schakels bestaan (ook wel een data flow of data proces). Een data interface is dan het gehele pad waarover data berichten lopen.
+
 ### Data formaten
 
 Wanneer je de feiten van een data verzameling volgens een vaste structuur opslaat dan spreken we van een data formaat. Voorbeeld zijn CSV, XML en JSON. In basis zijn data formaten tekst. Vervolgens worden deze geordende volgens een aantal regels:
