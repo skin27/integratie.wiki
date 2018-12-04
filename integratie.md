@@ -4,7 +4,7 @@ Het Syrische gezin Mohammad is gevlucht naar Nederland. Nu moeten zij hun weg vi
 
 Als je aan integratie denkt, dan denk je wellicht aan buitenlanders die integreren in de Nederlandse samenleving. Hoewel hier veel debat en zorgen over zijn, zijn mensen wat integratie betreft heel flexibel. Wanneer we spreken van integratie tussen systemen dan is dit niet zo. Stel je zet programmatuur uit het ene systeem in het andere dan zal het systeem onmiddellijk crashen. Bij programmatuur luistert dit namelijk ontzettend nauw, één vreemd teken kan een applicatie al laten vastlopen. Twee verschillende systemen, bijvoorbeeld AFAS en SAP, kunnen dus niet op magische wijze met elkaar samenwerken. 
 
-Bij data integratie is er daarom altijd overbrugging nodig. Het kan heel specifiek betekenen dat een extern component geïntegreerd wordt, zodat het als één systeem te gebruiken is. In brede zin spreken we over alle overbruggingstechieken om data met elkaar uit te wisselen. In dit boek spreken we in brede zin over data integratie. Het belangrijkste kenmerk van deze vorm van data integratie, is dat er altijd sprake is van **dataverkeer** tussen componenten. Een component is bijvoorbeeld een systeem, applicatie, server, database, url enzovoorts. Als data tussen zulke componenten stroomt spreekt men in het Engels ook wel over _Data in motion_ of _Data in transit_. Er zijn drie manieren waarop data tussen componenten kan stromen:
+Bij data integratie is er daarom altijd overbrugging nodig. Het kan heel specifiek betekenen dat een extern component geïntegreerd wordt, zodat het als één systeem te gebruiken is. In brede zin spreken we over alle overbruggingstechieken om data met elkaar uit te wisselen. In dit boek spreken we in brede zin over data integratie. Het belangrijkste kenmerk van deze vorm van data integratie, is dat er altijd sprake is van _dataverkeer_ tussen componenten. Een component is bijvoorbeeld een systeem, applicatie, server, database, url enzovoorts. Als data tussen zulke componenten stroomt spreekt men in het Engels ook wel over _Data in motion_ of _Data in transit_. Er zijn drie manieren waarop data tussen componenten kan stromen:
 
 1. Versturen
 
@@ -33,7 +33,7 @@ Zolang de data nog in applicatie A is, is de data _in rest_, maar zodra uitwisse
 
        Producer --> Data --> Consumer
 
-In het eerste hoofdstuk zijn er drie wijze van integreren besproken, namelijk versturen, ophalen en interactie. Anneke kan het initiatief nemen, omdat ze weet dat Safwan appeltaart lekker vindt en brengt de taart naar hem toe. In het geval van sturen spreken we van een push-mechanisme. Het kan ook zijn dat Safwan dat taart ophaalt. In dit geval spreken we van een pull-mechanisme. Er kan ook overleg ontstaan, zo kan de buurvrouw vragen of hij van appeltaart houdt, als die bevestiging er is, kan ze taart gaan bakken en appje sturen als deze klaar. Safwan kan ten slotte de taart ophalen en de buurvrouw bedanken (als de taart lekker is).
+In het eerste hoofdstuk zijn er drie wijze van integreren besproken, namelijk versturen, ophalen en interactie. Anneke kan het initiatief nemen, omdat ze weet dat Safwan appeltaart lekker vindt en brengt de taart naar hem toe. In het geval van sturen spreken we van een push-mechanisme. Het kan ook zijn dat Safwan de taart ophaalt. In dit geval spreken we van een pull-mechanisme. Er kan ook overleg ontstaan, zo kan de buurvrouw vragen of hij van appeltaart houdt, als die bevestiging er is, kan ze taart gaan bakken en een appje sturen als deze klaar is. Safwan kan ten slotte de taart ophalen en de buurvrouw bedanken (als de taart lekker is ten minste).
 
 Nu is er bij mensen iets bijzonders aan de hand. Het zijn sociale wezens. Anneke is op de hoogte van wat Safwan lekker vindt. Bij systemen is dit niet zo. Data overdracht moet geïnitieerd worden. Bij push initieert de producer, bij pull initieert de consumer. 
 
@@ -41,11 +41,11 @@ Nu kennen Safwan en Anneke elkaar al erg goed. Ze wonen naast elkaar. Anneke hee
 
 Maar hoe is het nu met de ingrediënten van de taart? Anneke is niet allerlei boeren langsgegaan om appels, graan en suiker te halen. De graanboeren leveren graan aan de fabrikant die er meel van maakt en die brengt deze weer naar het distributie centrum, waarna een vrachtwagen het tenslotte samen met de appels en suiker bij de supermarkt aflevert. Daar koopt Anneke alle benodigdheden voor de taart. Er zitten dus tussen boer en consument allerlei logistieke schakels. Als dit niet het geval zou zijn, zou je bij wijze van spreken naar de fabriek in China moeten gaan om je iPhone op te halen.
 
-Bij data integratie zijn er zo allerlei schakels bedacht die uitvoerig in deel 2 besproken worden. Dit kan zowel schakels op technisch als functioneel niveau zijn. Het central punt is dat producer en consumer van elkaar worden ontkoppelt, zodat applicaties een deel van de distributie van data kunnen uitbesteden. 
+Bij data integratie zijn er zo allerlei schakels bedacht die uitvoerig in deel 2 besproken worden. Dit kunnen zowel schakels op technisch als functioneel niveau zijn. Het centrale punt is dat producer en consumer van elkaar worden ontkoppelt, zodat applicaties een deel van de distributie van data kunnen uitbesteden. 
 
 ## Waarom niet gewoon direct?
 
-In 2011 onderzocht het Parool het imago van makelaars. Dat was niet al te best, een snelle jongen in pak op scooter met te hoge provisies, arrogante houding en gebrekkige kennis. De beroepsgroep is, zo is het idee, eigenlijk overbodig. Tegenwoordig is het imago niet veel beter, maar makelaars worden nog altijd ingeschakeld. In de praktijk is het kopen van een huis toch vaak een emotionele aangelegen. De makelaars leiden dit in goede banen. Ze fungeren als intermediair, in het Engels brokers. Ze kennen de lokale markt, stellen de prijs vast, regelen de administratie enzovoorts. Bij data integratie kan je ook (message) brokers tussen applicaties zetten. En ook hier kan het idee van overhead ontstaan. Uiteindelijk moet toch alleen een bestandje van A naar B?
+In 2011 onderzocht het Parool het imago van makelaars. Dat was niet al te best, een snelle jongen in pak op een scooter met te hoge provisies, arrogante houding en gebrekkige kennis. De beroepsgroep is, zo is het idee, eigenlijk overbodig. Tegenwoordig is het imago niet veel beter, maar makelaars worden nog altijd ingeschakeld. In de praktijk is het kopen van een huis toch vaak een emotionele aangelegen. De makelaars leiden dit in goede banen. Ze fungeren als intermediair, in het Engels brokers. Ze kennen de lokale markt, stellen de prijs vast, regelen de administratie enzovoorts. Bij data integratie kan je ook (message) brokers tussen applicaties zetten. En ook hier kan het idee van overhead ontstaan. Uiteindelijk moet toch alleen een bestandje van A naar B?
 
 In de praktijk komt er toch vaak meer bij kijken. Stel applicatie A zet bestanden neer in een map en applicatie B heeft een script die deze bestanden ophaalt en inleest. Het script is speciaal gemaakt voor deze data interface. Dat wil zeggen er is een afspraak gemaakt over de directory, de naam van het bestand en het script converteert het bestand naar iets wat applicatie B begrijpt. In de praktijk worden vaak aan één kant maatwerk geleverd om de systemen op elkaar af te stemmen. 
 
@@ -57,7 +57,8 @@ _When you want to integrate two systems, you soon find out that integration was 
 
 _For example an application created for customer relation management is designed around managing customers. The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface._
 _This is all logical, but what if another application needs some customer related data as well?_
-_When it's still easy..._
+
+**_When it's still easy..._**
 
 _A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. Now both have no well-defined data interface, so how do we exchange data?_
 _What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models._
@@ -68,13 +69,12 @@ _So one custom module and a fileshare needed to be created, so what the problem?
 
 _**More possibilities**_
 
-_In our example we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform._
+_In our example we have two systems and one type of message. What when there is another system that manages data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform._
 _With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 flows._
 
 _More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale._
-_Integratie platform_
 
-Samengevat ontstaan de volgende issues:
+Als we bovenstaande opsommen dan ontstaan er de volgende issues:
 
 **1. Interoperabiliteit**
 
@@ -117,7 +117,9 @@ Als er niets met de inhoud van data gebeurt dan spreken we van technische integr
 
 Technische integratie is echter niet altijd zo eenvoudig. Stel applicatie A is een legacy systeem wat op een AS400 platform draait. Elke nacht om 1 uur zet het duizenden bestanden klaar in een FTP directory. Applicatie B is webapplicatie in de cloud. Hoe gaan deze nu data met elkaar uitwisselen?
 
-Nu is het zo dat applicatie A berichten op een FTP locatie kan neerzetten. Daarentegen biedt applicatie B een REST API aan. Er zijn dus wel integratieprocollen beschikbaar, namelijk FTP en REST (HTTP), maar deze matchen niet. Er is dan een extra integratie module nodig. Denk bijvoorbeeld dat een kraan de containers van het containerschip in de haven plaats, daar worden ze tijdens opgeslagen, waarna ze weer verder wordt vervoerd door een vrachtwagen. Bij data integratie kan een module tussen applicatie A en B worden geplaatst:
+Nu is het zo dat applicatie A berichten op een FTP locatie kan neerzetten. Daarentegen biedt applicatie B een REST API aan. Er zijn dus wel integratieprocollen beschikbaar, namelijk FTP en REST (HTTP), maar deze matchen niet. Er is dan een extra integratie module nodig. Denk bijvoorbeeld aan de kraan die containers van het containerschip op de havenkant plaatst. Daar worden ze vervolgens tijdelijk opgeslagen, waarna ze weer verder wordt vervoerd door een vrachtwagen. 
+
+Bij data integratie kan een module tussen applicatie A en B worden geplaatst:
 
 `A (FTP) --> Integratie Module (Adapter) --> B (HTTP)`
 
@@ -142,14 +144,14 @@ Er zijn veel manier van functionele integratie, zoals
 
 ## Integratie platform
 
-Net als er niet alleen één vervoersmiddel is voor alle logistieke vraagstukken, is er niet één integratie component die alles oplossen. Er zijn wel integratie componenten die als producten in de markt worden gezet, maar dat is vaak maar één schakel in de totaaloplossing. Vaak zie je dat zulke producten samengevoegd worden tot een productie suite. Dit is een integratie platform.
+Net als er niet alleen één vervoersmiddel is voor alle logistieke vraagstukken, is er niet één integratie component die de oplossing is voor alle integratie vraagstukken. Er zijn wel integratie componenten die als product in de markt worden gezet, maar dat is vaak maar één schakel in de totaaloplossing. Vaak zie je dat zulke producten samengevoegd worden tot een productie suite. Zo'n totaaloplossing noemen we een integratie platform.
 
-Een integratie platform is dus een verzamelnaam voor een platform waarmee integratievraagstukken kunnen worden opgelost. Dit kunnen zowel technische als functionele integratie vraagstukken zijn. Vaak zie je dat bij een volwassen platform componenten worden aangeboden. Wat deze meeste platformen kennen is dat zowel middelen voor het maken van integraties (design time) als het draaien van integraties hebben (run time). Toch blijft integratie platform een breed begrip, welke componenten en technieken er worden gebruikt is heel erg verschillend. Deze combinatie is vaak wat een integratie platform uniek maakt en onderscheidt van de concurrenten.
+Een integratie platform is dus een verzamelnaam voor een platform waarmee integratievraagstukken kunnen worden opgelost. Dit kunnen zowel technische als functionele integratie vraagstukken zijn. Vaak zie je dat bij een volwassen platform componenten worden aangeboden. Wat deze meeste platformen kenmerkt is dat het zowel middelen voor het maken van integraties (design time) als het draaien van integraties (run time) bevat. Toch is integratie platform een breed begrip, welke componenten en technieken er worden gebruikt is heel erg verschillend. Deze combinatie is vaak wat een integratie platform uniek maakt en onderscheidt van de concurrenten.
 
 Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie platformen zijn opgekomen met het ontstaan van applicatielandschappen. De eerste integratieplatformen zijn vooral gecreëerd door software bedrijven die propetiary software maakten. Hier zie je al in de jaren negentig een beweging toe. Bedoeld om voornamelijk on premisse in een applicatielandschap te draaien. Gezien de lange tijd dat ze bestaan, hebben ze componenten voor een veel tal aan integratievraagstukken met goede ondersteuning aan technologieën en protocollen.
 
 Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van open source besturingssystemen (bijv. Linux) of database (bijv. MySQL). Ze richten zich soms ook op specifieke component, zoals een adapter op broker en waren niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden. 
 
-Een andere beweging is dat er integratieplatform specifiek als cloud oplossing worden aangebod. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platform aan populariteit winnen. 
+Een andere beweging is dat er integratieplatform specifiek als cloud oplossing worden aangebod. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
 
 [next](https://github.com/skin27/integratie/wiki/integratie)
