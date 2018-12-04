@@ -34,17 +34,25 @@ Low-code ontwikkel omgeving proberen bij de creatie van applicatie, de code zove
 
 ## Containerization & Serverless
 
-We hebben Docker al meerdere keren besproken. Docker is een goede basis bouwblok om integratie module als microservices te bouwen. Je kan modules hebben die technisch integratie (gateway/brokers) vervullen en modules die functionele integratie vervullen (DataFlow/ESB/API). Het idee is dat deze modules in a cluster, zoals Docker Swarm of nog populairder [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) worden opgenomen. Er zullen dus applicatie modules in het cluster zijn en integratie modules. Door middel van infrastructure-as-a-service en service discovery worden nieuwe modules automatisch opgenomen in het cluster. Op de applicatielaag is deze [serverless](https://en.wikipedia.org/wiki/Serverless_computing).
+We hebben Docker al meerdere keren besproken. Docker is een goede basis bouwblok om integratie module als microservices te bouwen. Je kan modules hebben die technisch integratie (gateway/brokers) vervullen en modules die functionele integratie vervullen (DataFlow/ESB/API). Het idee is dat deze modules in a cluster, zoals Docker Swarm of nog populairder [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) worden opgenomen. Er zullen dus applicatie modules in het cluster zijn en integratie modules. Door middel van infrastructure-as-a-service en service discovery worden nieuwe modules automatisch opgenomen in het cluster. Op de applicatielaag is deze [serverless](https://en.wikipedia.org/wiki/Serverless_computing). De IT'ers die met deze modules werken weten niet wat voor hardware er achter zit. Deze kan automatisch schalen. Het kan nog een stap verder gaan door ook op software niveau automatisch integratie modules/schakels er tussen en bij te plaatsen.
 
 ## Standaardisatie en data knooppunten
 
 Een andere beweging is verdere mate van standaardisatie van data formaten. Denk hierbij aan HL7, GS1, Arts en dergelijke. Hier zijn het voornamelijk standaardisatie organisaties die uitwisseling willen vergemakkelijken. In de praktijk zijn er vaak zoveel mogelijkheden, zodat een standaard die door een sector gedragen wordt nog lijvig is en daar ook lastig te implementeren. Binnen standaardisatie van formaten is er ook niet veel standaardisatie tussen formaten of enigheid of de bouwblokken. Wel zie je dat bedrijven en instellingen hier op inspreken en als knooppunten fungeren. Denken aan wigo4it en stichting inlichtingen bureau voor gemeentes of verwerkers van EDI berichten.
+
+## Quic
+
+Het internet is oorspronkelijk ontwikkelt bij de Amerikaanse defensie. Doel was een robuust decentraal netwerk te bouwen die nog steeds werkt, als een deel uitvalt bijvoorbeeld bijvoorbeeld door een aanval of door een aanslag. Deze is oorspronkelijk opgebouwd op basis van het TCP protocol. Dit protocol breekt data op in kleine pakketten die door meerdere netwerklagen gaan en zet deze bij de client weer bij elkaar. Deze data pakketten kunnen dynamisch meerdere routes afleggen tot het geconsumeer wordt. Bovenop het TCP is later HTTP protocol gebruikt om websites te draaien. Inmiddels is dit zo gegroeid dat het tegen de beperkingen aan loopt. Er is daarom behoefte aan veiliger en robuuster internet. Deze zijn iniatieven op het TCP protocol te vervangen door het QUIC protocol en HTTP door HTTP/3. Nu is dat een boek op zich, wat overigens al geschreven is en [hier](https://http3-explained.haxx.se/en/) te lezen is. Wel is de verwachting dat toekomstige integratie modules, zoals brokers, van Quic gebruik gaan maken.
+
+Daarnaast is het de vraag of het idee van robuuste datapakketten die via verschillende routes op plaats van bestemming komen, ook in de applicatielaag kan worden verwezenlijkt. Dus als één integratiemodule niet kan worden bereikt dat deze door een andere module kan worden verwerkt.
 
 ## Streaming en Reactive
 
 We kennen streaming voornamelijk van streaming media en diensten als Netflix. Hier hoef je niet eerst de media te downloaden voor het te consumeren. Bij integratie gaat het om een stroom van data die al geconsumeert (en gebruikt wordt) voordat het geheel is binnen. Deels kan dit al worden bereikt door data in kleine gedeeltes op te delen en op basis van events te triggeren.
 
 # Het ideaal plaatje
+
+Er is natuurlijk geen ideaal plaatje, omdat die vaak van de use case afhankelijk is en de realiteit weerbarstig is. Toch kan een ideale integratie beter verwezenlijkte door de juiste mix van bovengenoemde nieuwe ontwikkelingen. Het is magie.
 
 
 
