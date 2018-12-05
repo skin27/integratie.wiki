@@ -111,7 +111,7 @@ Om systemen op elkaar af te stemmen is er vaak maatwerk nodig. In het voorbeeld 
 
 Er zijn veel oplossingen om goederen te verplaatsen. Dit kan bijvoorbeeld per vliegtuig, trein of schip. Ook hebben we kranen en voorheftrucks om goederen op de vervoersmiddelen te plaatsen. Kenmerkend is dat ze niets met de inhoud van de goederen doen, ze verplaatsen het alleen maar en zorgen dat de afstand wordt overbrugd. Kortom een _transportmiddel_. 
 
-Transportmiddelen zijn vrij praktisch. Je kan namelijk pakketjes in de zee gooien, maar de kans is groter dat het zinkt dan dat het op de plaats van bestemming komt. Een containerschip vaart netjes de de oceaan over van Singapore naar Rotterdam. In de haven vindt er overslag plaats en blijft de goederen tijdelijk in magazijn tot dat het op de uiteindelijke plaats van bestemming komt.
+Transportmiddelen zijn vrij praktisch. Je kan namelijk pakketjes in de zee gooien, maar de kans is groter dat het zinkt dan dat het op de plaats van bestemming komt. Een containerschip vaart netjes de de oceaan over van Singapore naar Rotterdam. In de haven vindt er overslag plaats, de goederen blijven dan tijdelijk in een magazijn tot dat het op de uiteindelijke plaats van bestemming komt.
 
 Als er niets met de inhoud van data gebeurt dan spreken we van technische integratie. Er wordt gezorgd dat data van A naar B komt. Net als dat er tussen Singapore en Rotterdam een grote oceaan ligt, zijn er tussen applicatie ook vaak barrières. Er zijn namelijk enorm veel technologieën om een applicatie te maken. Gelukkig zijn er allerlei protocollen bedacht die dit overkomt. Een bekende is FTP (File Transfer Protocol). Als applicatie A een bestand neerzet op een FTP directory, kan een andere applicatie daar de data ophalen. De barrière is geslecht.
 
@@ -123,11 +123,11 @@ Bij data integratie kan een module tussen applicatie A en B worden geplaatst:
 
 `A (FTP) --> Integratie Module (Adapter) --> B (HTTP)`
 
-Deze module is de brug tussen de twee protocollen, zodat de applicatie toch gegevens kunnen uitwisselen. Deze functionaliteit wordt vaak een adapter genoemd. In dit geval FTP naar HTTP adapter. Nu zet applicatie de bestanden ’s nachts in één keer plaats. Wat als applicatie even niet beschikbaar is of de bestanden niet zo snel kan verwerken. In dit geval kan er een buffer tussen worden (tijdelijke opslag) worden geplaatst
+Deze module is de brug tussen de twee protocollen, zodat de applicatie toch gegevens kunnen uitwisselen. Deze functionaliteit wordt vaak een adapter genoemd. In dit geval FTP naar HTTP adapter. Nu zet de applicatie de bestanden ’s nachts in één keer neer. Wat als de ontvangende applicatie even niet beschikbaar is of de bestanden niet zo snel kan verwerken. In dit geval kan er een buffer tussen worden (tijdelijke opslag) worden geplaatst
 
 `A (FTP) --> Integratie Module (Adapter) --> Integratie Module (Buffer) --> Integratie Module (Adapter) B (HTTP)`
 
-Net als bij logistieke distributie kan er meerdere schakels tussen producer en consumer worden geplaatst.
+Net als bij logistieke distributie kunnen er meerdere schakels tussen producer en consumer worden geplaatst.
 
  
 # Functionele integratie
@@ -142,7 +142,7 @@ Er zijn veel manier van functionele integratie, zoals
 * Transformeren
 * Valideren
 
-## Integratie platform
+# Integratie platform
 
 Net als er niet alleen één vervoersmiddel is voor alle logistieke vraagstukken, is er niet één integratie component die de oplossing is voor alle integratie vraagstukken. Er zijn wel integratie componenten die als product in de markt worden gezet, maar dat is vaak maar één schakel in de totaaloplossing. Vaak zie je dat zulke producten samengevoegd worden tot een productie suite. Zo'n totaaloplossing noemen we een integratie platform.
 
@@ -150,7 +150,7 @@ Een integratie platform is dus een verzamelnaam voor een platform waarmee integr
 
 Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie platformen zijn opgekomen met het ontstaan van applicatielandschappen. De eerste integratieplatformen zijn vooral gecreëerd door software bedrijven die propetiary software maakten. Hier zie je al in de jaren negentig een beweging toe. Bedoeld om voornamelijk on premisse in een applicatielandschap te draaien. Gezien de lange tijd dat ze bestaan, hebben ze componenten voor een veel tal aan integratievraagstukken met goede ondersteuning aan technologieën en protocollen.
 
-Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van open source besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter op broker, en waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden. 
+Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van open source besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat en Talend). 
 
 Een andere beweging is dat er integratieplatform specifiek als cloud oplossing worden aangebod. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
 
