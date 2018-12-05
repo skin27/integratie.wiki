@@ -18,11 +18,11 @@ Wanneer een dataverzameling wordt opgeslagen (meestal in een tekstbestand) dan b
 
 ### Data berichten	
 
-Een data bericht is een data verzameling dat onderweg is. Je kan het het beste vergelijken met een pakket dat onderweg is. Een data bericht is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan worden opgeslagen en vaak headers, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd. Headers zijn als ware de sticker op het pakket of de enveloppe van brief.
+Een data bericht is een data verzameling dat onderweg is. Je kan het het beste vergelijken met een pakket dat onderweg is. Een data bericht is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan worden opgeslagen en vaak headers, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd. Headers zijn als ware de sticker op het pakket of de enveloppe van een brief.
 
 ### Data interface
 
-Een interface is het snijpunt waar twee componenten samenkomen. Bij een user interface is dat het punt waar de gebruiker de applicatie bedient. Bij een data interface is dat waar twee systemen verbonden zijn. Bij een directe koppeling zit hier geen (of wellicht één) middleware component tussen. Bij ontkoppelde systemen kan de data interface uit veel schakels bestaan. Dit wordt ook wel een data flow of data proces genoemd. Een data interface is dan het gehele pad van schakels (middleware componenten) waarover data berichten lopen.
+Een interface is het snijpunt waar twee componenten samenkomen. Bij een user interface is dat het punt waar de gebruiker de applicatie bedient. Bij een data interface is dat waar twee systemen verbonden zijn. Bij een directe koppeling zit hier geen (of wellicht één) middleware component tussen. Bij ontkoppelde systemen kan de data interface uit vele schakels bestaan. Dit wordt ook wel een data flow of data proces genoemd. Een data interface is dan het gehele pad van schakels (middleware componenten) waarover data berichten lopen.
 
 ### Data formaten
 
@@ -65,9 +65,9 @@ Een waarde staat in een element of attribuut. In eerste instantie lijkt XML veel
 ```
 
 Bij HTML zijn de tags al voorgedefinieerd om te worden geïnterpreteerd door een browser. De tag ```
-<b>``` betekent bijvoorbeeld dat de tekst er tussen vetgedrukt dient te worden. De tag ```<br>``` betekent een enter. Toch is een HTML document niet perse een well-formed XML document, omdat bijvoorbeeld de tag ```<br>``` helemaal niet afgesloten hoeft te worden. Er is ooit het plan geweest om HTML wel aan de regels van XML te laten doen (XHTML), maar dat heeft zich niet doorgezet in de browsermarkt. 
+<b>``` betekent bijvoorbeeld dat de tekst er tussen vetgedrukt dient te worden. De tag ```<br>``` betekent een enter. Toch is een HTML document niet persé een well-formed XML document, omdat bijvoorbeeld de tag ```<br>``` helemaal niet afgesloten hoeft te worden. Er is ooit het plan geweest om HTML wel aan de regels van XML te laten doen (XHTML), maar dat heeft zich niet doorgezet in de browsermarkt. 
 
-Één van de belangrijkste kenmerken van XML is dat het uitbreidbaar (eXtensible) is. Je kan dus zelf bepalen hoe je tags definieert. Stel ik wil een taart XML maken, dan is het prima om XML zelf op te stellen:
+Één van de belangrijkste kenmerken van XML is dat het uitbreidbaar (eXtensible) is. Je kan dus zelf bepalen hoe je tags definieert. Stel ik wil een taart XML maken, dan is het prima om deze XML zelf op te stellen:
 
 ```xml
 <taartjes>
@@ -86,7 +86,9 @@ Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je ee
 </taartjes>
 ```
 
-Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
+Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
+
+Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
 
 ```xml
 <cakes>
@@ -98,7 +100,7 @@ Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. Er
 
 **JSON**
 
-Net als XML is JSON (Javascript Object Notation) een data formaat voor gestructureerde data die door mensen en systemen kan worden geschreven en gelezen. Gezien Javascript de belangrijkste taal is voor websites zie je dat laatste jaren dat JSON enorm aan populariteit heeft gewonnen. Veelal zie je het als data formaat tussen backend (op de server) en front end (in de browser) van een webapplicatie. Tegenwoordig zie je dit ook meer verschijnen als formaat voor uitwisseling tussen systemen. 
+Net als XML is JSON (Javascript Object Notation) een data formaat voor gestructureerde data die door mensen en systemen kan worden geschreven en gelezen. Gezien Javascript de belangrijkste taal is voor websites zie je de laatste jaren dat JSON enorm aan populariteit heeft gewonnen. Veelal zie je het als data formaat tussen backend (op de server) en front end (in de browser) van een webapplicatie. Tegenwoordig zie je dit ook meer verschijnen als formaat voor uitwisseling tussen systemen. 
 
 ```json
 {
@@ -116,7 +118,7 @@ Er zijn nog enkele alternatieven data formaten:
 * **[YAML](http://yaml.org/)** - Een data formaat die probeert om de benodigde syntax te minimaliseren. Het wordt veel gebruikt voor de configuratie van systemen en minder in data integratie.
 * **[Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview)** - Een data formaat ontwikkelt  door Google.
 * **[AXON](https://intellimath.bitbucket.io/axon/)** - AXON staat voor An eXtended Object Notation. Een data formaat voor het vastleggen en uitwisselen van objecten, documenten en data. Het poogt het beste van JSON, XML and YAML te combineren.
-* **[MARK](https://github.com/henry-luo/mark)** - MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar probeert te verenigen. 
+* **[MARK](https://github.com/henry-luo/mark)** - MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar te verenigen. 
 
 Hoewel de bovenstaande formaten in sommige opzichten superieur zijn ten op zichte van gangbare data formaten, ontbreekt het vaak in de ondersteuning van programmeertalen, applicatiesystemen en tools.
     
@@ -133,7 +135,7 @@ Een endpoint is een bestemming waarop data kan worden geplaatst of opgehaald. Vo
  
 ### Quality Of Service
  
-De meeste middleware ondersteunen een "quality of service" (QoS). De QoS geeft aan wat de mate is van aflevergarantie. Bekende niveaus zijn:
+De meeste middleware ondersteunen een "quality of service" (QoS). De QoS geeft aan wat de mate van aflevergarantie is. Bekende niveaus zijn:
 
 * Exactly once
 * At least once
@@ -151,7 +153,7 @@ Bij Request/Reply wordt er altijd een antwoord verwacht. De applicatie die verst
 
 ### Synchroon vs Assycnhroon
 
-Er zijn twee manieren waarop berichten worden afgehandeld bij request/reply. Bij synchroon wordt gewacht op het antwoord (response). Je ziet dit vooral bij webapplicatie. Iemand drukt op een website op de knop betalen, het bericht gaat naar de backend en als de betaling voldaan is gaat er een reply bericht terug. De gebruiker heeft de taart betaald.
+Er zijn twee manieren waarop berichten worden afgehandeld bij request/reply. Bij synchroon wordt gewacht op het antwoord (response). Je ziet dit vooral bij webapplicaties. Iemand drukt op een website op de knop betalen, het bericht gaat naar de backend en als de betaling voldaan is gaat er een reply bericht terug. De gebruiker heeft de taart betaald.
 
 Bij asynchroon wordt er niet gewacht op de antwoord. Stel je wilt weten waar de taart het goedkoopste is en surft naar een vergelijkingssite. Deze website doet een verzoek bij drie verschillende externe partijen. Wellicht krijg de website geen antwoord of niet snel genoeg antwoord van de eerste, maar wel van de tweede en derde. In dit geval kan hij die laatste twee al tonen op de website.
 
@@ -183,7 +185,7 @@ In de simpelste vorm is een file gateway een adapter tussen twee componenten. Ee
 In simpele situaties, lage berichten volumes of veel invloed op technologie kan een adapter afdoende zijn. Zodra het aantal adaptoren en berichtvolumes toenemen, ontstaat er de behoefte aan centraal management en monitoring. In dit geval zijn er adapter frameworks of  MFT (Managed File Transfers). Zij bieden drie functionaliteiten:
 
 1. Veelheid aan protocollen en formaten
-2. Centrale configuratie & configuratie
+2. Centrale configuratie & management
 3. Monitoring
 
 Voorbeelden: 
@@ -207,7 +209,7 @@ Voorbeelden: Amazon API Gateway, Kong Gateway, Apigee, 3Scale, Tyk
 
 #### B2B Netwerk. 
 
-Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, EDIFact, GS1 gebruikt. 
+Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, Edifact en GS1 gebruikt. 
 
  
 ## Broker
@@ -223,7 +225,7 @@ Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementa
 
 ### JMS Broker
 
-Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar client in andere programmeertalen zijn schaars.
+Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar clients in andere programmeertalen zijn schaars.
 
 Voorbeelden: ActiveMQ, Artemis, WebsphereMQ, RocketMQ, SonicMQ
 
@@ -265,7 +267,7 @@ Zie: https://en.wikipedia.org/wiki/Flow-based_programming
 Voorbeelden: 
 
 * [Apache Nifi](https://nifi.apache.org/)
-* [Node-Read ](https://nodered.org/)
+* [Node-Red ](https://nodered.org/)
 
 Apache Nifi en Node-Red zijn beide open source projecten. Nifi kent zijn oorsprong bij de Amerikaanse veiligheidsdienst NSA en Node-Red is vanuit IBM ontwikkelt.
 
@@ -281,11 +283,11 @@ De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en
 
 ### BRE
 
-Business Rules Engine voeren op geautomatiseerde regels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
+Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
 
 ### BPM
 
-Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatig en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
+Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
 
 ### ETL 
 
