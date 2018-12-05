@@ -21,4 +21,6 @@
 |RPC    |Remote Procedure Call |     |
 |XML    |eXtensible Markup Language     |     |
 |XMPP    |eXtensible Messaging and Presence Protocol     |     |
+|XSLT    |eXtensible Stylesheet Language Transformations    |     |
 |YAML|YAML Ain't Markup Language     |     |
+
