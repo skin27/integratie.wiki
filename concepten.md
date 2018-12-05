@@ -1,74 +1,73 @@
-Nu is het tijd voor de technische deep dive. We zoomen daarbij eerst in op de kleinste eenheid: data. Vervolgens zoomen we weer uit naar middleware. Het grootste ruimte in dit deel is besteed aan een overview van allerlei type middleware componenten. Aan het einde zou je je in elke integratiediscussie kunnen mengen.
+Nu is het tijd voor de technische deep dive. We zoomen daarbij eerst in op de kleinste eenheid: data. Vervolgens zoomen we weer uit naar middleware. De meeste ruimte in dit deel is besteed aan een overview van allerlei type middleware componenten. Aan het einde zou je je in elke integratiediscussie kunnen mengen.
 
 
 # Data
 
-De buurvrouw bracht gisteren een lekkere taart. Het brengen op zich was natuurlijk niet het interessante. Dat begon pas toen de taart werd aangesneden en opgegeten . Wanneer wordt het nu bij data interessant? 
+De buurvrouw bracht gisteren een lekkere taart. Het brengen op zich was natuurlijk niet het interessantste. Dat begon pas toen de taart werd aangesneden en opgegeten. Wanneer wordt het nu bij data interessant? 
 
-Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten die heen en weer gaat heeft ook een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen data gebruiken en interpreteren. Ze eten als ware de data. 
+Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten die heen en weer gaat heeft ook een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen die data kunnen gebruiken en interpreteren. Ze eten als ware de data. 
 
-Alle verschillende manier om met data om te gaan dienen het doel om van data informatie te maken. Er zijn echter veel manieren om data te categoriseren en aan te duiden. 
+Alle verschillende manieren om met data om te gaan dienen het doel om van data informatie te maken. Er zijn echter veel manieren om data te categoriseren en aan te duiden. 
 
 ### Data verzameling
 
-Een verzameling data kan enerzijds duiden op gegevens die bij elkaar horen. Bijvoorbeeld al gegevens van order. Het kan anderzijds ook de verzameling van alle gegevens betekenen, bijvoorbeeld de orderdata van de laatste jaren. 	
-
+Een verzameling data kan enerzijds duiden op gegevens die bij elkaar horen. Bijvoorbeeld alle gegevens van een specifieke order. Het kan anderzijds ook de verzameling van alle gegevens betekenen, bijvoorbeeld de orderdata van de laatste jaren. 	
 ### Data bestanden
 
-Wanneer een dataverzameling wordt opgeslagen (meestal in een tekstbestand) dan betreft het een data bestand. Een data bestand heeft een fysieke plaats een systeem.
+Wanneer een dataverzameling wordt opgeslagen (meestal in een tekstbestand) dan betreft het een data bestand. Een data bestand heeft een fysieke plaats op een systeem.
 
 ### Data berichten	
 
-Een data bericht is een data verzameling dat onderweg is. Je kan het beste vergelijken met een pakket dat onderweg is. Een data berichten is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan opgeslagen en vaak een verpakking/envelope met daarin meta-gegevens, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd.
+Een data bericht is een data verzameling dat onderweg is. Je kan het het beste vergelijken met een pakket dat onderweg is. Een data bericht is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan worden opgeslagen en vaak headers, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd. Headers zijn als ware de sticker op het pakket of de enveloppe van brief.
 
 ### Data interface
 
-Een interface is het snijpunt waar twee componenten samenkomen. Bij een user interface is dat het punt waar de gebruiker de applicatie bedient. Bij een data interface is dat waar twee systemen verbonden worden. Bij een directe koppeling zit hier geen of wellicht geen middleware component tussen. Bij ontkoppelde systemen kan de data interface uit veel schakels bestaan (ook wel een data flow of data proces). Een data interface is dan het gehele pad van schakels (middleware componenten) waarover data berichten lopen.
+Een interface is het snijpunt waar twee componenten samenkomen. Bij een user interface is dat het punt waar de gebruiker de applicatie bedient. Bij een data interface is dat waar twee systemen verbonden zijn. Bij een directe koppeling zit hier geen (of wellicht één) middleware component tussen. Bij ontkoppelde systemen kan de data interface uit veel schakels bestaan. Dit wordt ook wel een data flow of data proces genoemd. Een data interface is dan het gehele pad van schakels (middleware componenten) waarover data berichten lopen.
 
 ### Data formaten
 
-Wanneer je de feiten van een data verzameling volgens een vaste structuur opslaat dan spreken we van een data formaat. De meest bekende data formaten binnen integratie zijn CSV, XML en JSON. In basis zijn data formaten tekst. Vervolgens worden deze geordende volgens een aantal regels.
+Wanneer je de feiten van een data verzameling volgens een vaste structuur opslaat dan spreken we van een data formaat. De meest bekende data formaten binnen integratie zijn CSV, XML en JSON. In basis zijn data formaten tekst. De tekst is geordend volgens een aantal vaste regels.
 
-Omdat tekstbestanden niet technologie afhankelijk zijn, zie je dat deze veel gebruikt worden voor het uitwisselen van gegevens. De data formaten standaardiseren die wijze waarop de data wordt gestructureerd, zodat deze makkelijk verwerkt kunnen worden. Het zijn als ware de _containers_ die door schepen, treinen enzovoorts vervoert worden. De belangrijkste worden hier besproken.
+Omdat tekstbestanden niet technologie afhankelijk zijn, zie je dat deze veel gebruikt worden voor het uitwisselen van gegevens. De data formaten standaardiseren de wijze waarop de data wordt gestructureerd, zodat deze makkelijk verwerkt kunnen worden. Het zijn als ware de _containers_ die door schepen, treinen enzovoorts vervoert worden. De belangrijkste worden hier besproken.
 
 **CSV**
 
-CSV staat voor Comma-Separated Values. Waardes zijn door een komma gescheiden, maar het kan ook door een andere teken zijn. Het zou beter "Delimeter Separated Values" kunnen heten, maar dat is niet het geval. Het is, zoals de scheidingsteken al aangeven, een erg los formaat in een simpele tabelstructuur. Het voordeel van CSV is dat je alleen waardes weergeeft, waardoor je veel data op een klein stuk kwijt kan. Het formaat is helaas niet erg strikt en daarom soms lastig te gebruiken voor data integratie. Door welk teken worden de waardes gescheiden? Hoeveel regels staan er maximaal in een bericht? Bevat het bericht headers? Daarnaast is lastig leesbaar door mensen en beperkt voor complexere structuren.
+CSV staat voor Comma-Separated Values. Waardes zijn door een komma gescheiden, maar het kan ook door een andere teken zijn. Het zou beter "Delimeter Separated Values" kunnen heten, maar dat is niet het geval. Het is, zoals het scheidingsteken al aangeeft, een erg los formaat in een simpele tabelstructuur. Het voordeel van CSV is dat je alleen waardes weergeeft, waardoor je veel data op een klein stuk geheugen kwijt kan. Het formaat is helaas niet erg strikt en daarom soms lastig te gebruiken voor data integratie. Door welk teken worden de waardes gescheiden? Hoeveel regels staan er maximaal in een bericht? Bevat het bericht headers? Daarnaast is lastig leesbaar door mensen en beperkt voor complexere structuren.
 
 Voorbeeld:
 
 ```csv
 ordernummer,  klant, adres
-12345, Jan Jansen, stationstraat 11
+12345, Dirk Hondenvriend, Stationsstraat 11
+34523, Anneke de Vries, Dorpstraat 369a
+
 ```
 
-Om CSV bestanden makkelijker te bewerken, zoals transformatie en validaties worden deze vaak eerst om gezet in het XML formaat.
+Om CSV bestanden makkelijker te bewerken, worden deze vaak eerst om gezet in het XML formaat.
 
 **XML**
 
-XML is een gestructureerde tekst format, waarbij je ingewikkelde structuren kan weergeven die zowel door mensen als machines gelezen kunnen worden. Als een tekst bestand aan de regels van XML voldoen dan is de XML well-formed. De belangrijkste regels zijn dat een XML één root element heeft en elk element een begin en eind tag heeft:
+XML is een gestructureerde tekst formaat, waarbij je ingewikkelde structuren kan weergeven die zowel door mensen als machines gelezen kunnen worden. Als een tekstbestand aan de regels van XML voldoet dan is de XML well-formed. De belangrijkste regels zijn dat een XML één root element heeft en elk element een begin en eind tag heeft:
 
 ```xml
-   root>
+   <root>
        <element attribuut=”waardeX”>waardeY</element>
    </root>
 ```
 
-Een waarde staat in een element of attribuut. In eerste instantie lijkt XML veel op HTML, gezien de ook van tags gebruik maakt:
+Een waarde staat in een element of attribuut. In eerste instantie lijkt XML veel op HTML, gezien deze ook van tags gebruik maakt:
 
 ```html
 <html>
-          <b>tekst</b>
-           <br>
+   <b>tekst</b>
+   <br>
 <html>
 ```
 
-Bij html zijn de tags al voor gedefinieerd om te worden geïnterpreteerd door een browser. De tag ```html
-<b>``` betekent bijvoorbeeld dat de tekst er tussen vetgedrukt dient te worden. De tag ```html
-<br>``` betekent een enter. Toch is een html document niet perse een well-formed XML, omdat bijvoorbeeld de ```html
-<br>``` helemaal niet afgesloten hoeft te worden. Er ooit het plan geweest om HTML wel aan de regels van XML te laten doen (XHTML), maar dat heeft zich niet doorgezet in de browsermarkt. 
+Bij HTML zijn de tags al voorgedefinieerd om te worden geïnterpreteerd door een browser. De tag ```
+<b>``` betekent bijvoorbeeld dat de tekst er tussen vetgedrukt dient te worden. De tag ```<br>``` betekent een enter. Toch is een HTML document niet perse een well-formed XML document, omdat bijvoorbeeld de tag ```<br>``` helemaal niet afgesloten hoeft te worden. Er is ooit het plan geweest om HTML wel aan de regels van XML te laten doen (XHTML), maar dat heeft zich niet doorgezet in de browsermarkt. 
 
-Één van de kenmerken van XML, is dat het eXtensible is. Je kan dus zelf bepalen hoe je tags definieert. Stel ik wil een taart XML maken, dan is het prima om XML zelf op te stellen:
+Één van de belangrijkste kenmerken van XML is dat het uitbreidbaar (eXtensible) is. Je kan dus zelf bepalen hoe je tags definieert. Stel ik wil een taart XML maken, dan is het prima om XML zelf op te stellen:
 
 ```xml
 <taartjes>
@@ -77,7 +76,7 @@ Bij html zijn de tags al voor gedefinieerd om te worden geïnterpreteerd door ee
 </taartjes>
 ```
 
-Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je een schema opstellen, wat voor jouw systeem een geldig XML is. In dit zogenoemde XSD (XML Schema Definition) bepaal je zelf de voorwaarden voor de tags. Op welke plek moet de jarige voorkomen. Is dit een tekst veld en heeft het maximale lengte? Als je vervolgens een bestelling voor het bakken van een taart krijgt, kan je controleren of dit in het afgesproken formaat is.
+Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je een schema opstellen, wat voor jouw systeem een geldig XML is. In dit zogenoemde XSD (XML Schema Definition) bepaal je zelf de voorwaarden voor de tags. Op welke plek moet de tag <jarige> voorkomen? Is dit een tekstveld? Wat is de maximale lengte? Als je vervolgens een bestelling voor het bakken van een taart krijgt, kan je controleren of dit in het afgesproken formaat is.
 
 ```xml
 <taartjes>
@@ -87,40 +86,50 @@ Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je ee
 </taartjes>
 ```
 
-Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. Er zijn nog een hoop technieken die met XML overweg kunnnen. Belangrijkste bij integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is. XSLT transformeert deze dan naar:
+Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
 
 ```xml
-<tarts>
+<cakes>
       <number>2</number>
-      <cake>app</cake>
+      <cake>Apple pie</cake>
       <name>Albert</name>
-</ tarts>
+</cakes>
 ```
-
 
 **JSON**
 
 Net als XML is JSON (Javascript Object Notation) een data formaat voor gestructureerde data die door mensen en systemen kan worden geschreven en gelezen. Gezien Javascript de belangrijkste taal is voor websites zie je dat laatste jaren dat JSON enorm aan populariteit heeft gewonnen. Veelal zie je het als data formaat tussen backend (op de server) en front end (in de browser) van een webapplicatie. Tegenwoordig zie je dit ook meer verschijnen als formaat voor uitwisseling tussen systemen. 
 
+```json
+{
+   "number": "2",
+   "cake": "app",
+   "name": "Albert"
+}
+```
+
+
 ### Alternatieve data formaten
 
 Er zijn nog enkele alternatieven data formaten:
 
-**[YAML](http://yaml.org/)** - Een data formaat die probeert om de benodigde syntax te minimaliseren. Het wordt veel gebruikt voor de configuratie van systemen en minder in data integratie.
-**[Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview)** Een data formaat ontwikkelt  door Google
-**[AXON](https://intellimath.bitbucket.io/axon/)** - AXON staat voor eXtended Object Notation (AXON). Een data formaat voor het vastleggen en uitwisselen van objecten, documenten en data. Het poogt het best van JSON, XML and YAML te combineren.
-**[MARK](https://github.com/henry-luo/mark)** MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar te verenigen. 
+* **[YAML](http://yaml.org/)** - Een data formaat die probeert om de benodigde syntax te minimaliseren. Het wordt veel gebruikt voor de configuratie van systemen en minder in data integratie.
+* **[Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview)** - Een data formaat ontwikkelt  door Google.
+* **[AXON](https://intellimath.bitbucket.io/axon/)** - AXON staat voor An eXtended Object Notation. Een data formaat voor het vastleggen en uitwisselen van objecten, documenten en data. Het poogt het beste van JSON, XML and YAML te combineren.
+* **[MARK](https://github.com/henry-luo/mark)** - MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar probeert te verenigen. 
 
-Hoewel de bovenstaande formaten in sommige opzichten superieur zijn ten op zicht van gangbare data formaten, ontbreekt het vaak in de ondersteuning van programmeertalen, applicatiesystemen en tools.
+Hoewel de bovenstaande formaten in sommige opzichten superieur zijn ten op zichte van gangbare data formaten, ontbreekt het vaak in de ondersteuning van programmeertalen, applicatiesystemen en tools.
     
          
 # Middleware
 
-Middleware is software die tussen andere software in staat. Binnen applicatie integratie zijn het de componenten die de berichtenverkeer regelen tussen verschillende applicaties. Het is mogelijk om één middleware component als centraal component tussen alle applicaties te plaatsen. Het is ook mogelijk om meerdere kleinere middleware componenten die decentraal data uitwisselen. In dit geval ontstaat er een schakels van middleware componenten. Dit is soms nodig omdat elke middleware component zijn eigen functie heeft. Een aantal concepten zie je terug bij meerdere type middleware componenten. De meest gangbare type middleware zijn de MOM (Message Orientated Middleware) die data berichten gebruiken voor uitwisseling en verwerking van gegevens. De meeste brokers, gateway, api’s en service busses zijn message orientated.
+Middleware is software die tussen andere software in staat. Binnen applicatie integratie zijn het de componenten die het berichtenverkeer regelen tussen verschillende applicaties. Het is mogelijk om één middleware component als centraal component tussen alle applicaties te plaatsen. Het is ook mogelijk om meerdere kleinere middleware componenten die decentraal data uitwisselen. 
+
+Veelal is er een combinatie van centrale en decentrale middleware componenten in gebruik. In dit geval ontstaan er schakels van middleware componenten. Dit is soms nodig omdat elke middleware component zijn eigen functie heeft. Een aantal concepten zie je terug bij meerdere type middleware componenten. De meest gangbare type middleware zijn de MOM (Message Orientated Middleware) die data berichten gebruiken voor uitwisseling en verwerking van gegevens. De meeste brokers, gateway, API’s en ESB zijn message orientated.
 
 ### Endpoint
 
-Een endpoint is een bestemming waarop data kan worden geplaatst of opgehaald. Voorbeeld van zulke bestemmingen zijn directories, url of een queue.
+Een endpoint is een bestemming waarop data kan worden geplaatst of opgehaald. Voorbeelden van zulke bestemmingen zijn directories, url of een queue.
  
 ### Quality Of Service
  
@@ -130,52 +139,52 @@ De meeste middleware ondersteunen een "quality of service" (QoS). De QoS geeft a
 * At least once
 * Best Effort
 
-Exactly once geeft aan dat er precies één bericht wordt afgeleverd, terwijl At least once bijvoorbeeld het kan voorkomen dat een bericht twee keer wordt afgeleverd. Meestal is Exactly once het wenselijke niveau. Het komt vaak met een performance trade off. Hoe hoger de QoS des te meer checks er middleware component moet doen om deze garantie te kunnen waar maken. De verwerkingssnelheid is daarom lager.
+Exactly once geeft aan dat er precies één bericht wordt afgeleverd, terwijl het bij At least once kan voorkomen dat een bericht twee keer wordt afgeleverd. Meestal is Exactly once het wenselijke niveau. Het komt vaak met een performance trade off. Hoe hoger de QoS des te meer checks het middleware component moet doen om deze garantie te kunnen waar maken. De verwerkingssnelheid is daarom lager.
 
 ### Fire/Forget 
 
-Een middleware component kan op verschillende manieren worden aangeroepen. De eenvoudigste is Fire and Forget. Dit betekent dat de producer van de data het databericht verstuurt, maar verder niets mee doet. Je ziet dit vooral met event-driven systemen. Er is bijvoorbeeld een wijziging aangebracht in een systeem. Een nieuwe taart bijvoorbeeld. Het systeem geeft dit door aan middleware component, maar er wordt verder niets mee gedaan. Wellicht dat de data bij verschillende andere systemen terecht komt, misschien gebeurt er niets mee. Het kan nog wel zijn dat er bevestiging van middleware komt dat deze het bericht ontvangen heeft, maar er komt geen inhoudelijk antwoord.
+Een middleware component kan op verschillende manieren worden aangeroepen. De eenvoudigste is Fire and Forget. Dit betekent dat de producer van de data het databericht verstuurt, maar er verder niets mee doet. Je ziet dit vooral met event-driven systemen. Er is bijvoorbeeld een wijziging aangebracht in een systeem. Een nieuwe taart bijvoorbeeld. Het systeem geeft dit door aan een middleware component en is dan klaar. Wellicht dat de data bij verschillende andere systemen terecht komt, misschien gebeurt er niets mee, misschien gaat het ergens fout. Het versturende kan het allemaal niet schelen. Het kan nog wel zijn dat er bevestiging van middleware komt dat deze het bericht ontvangen heeft, maar er komt geen inhoudelijk antwoord.
 
 ### Request/Reply
 
-Bij Request/Reply wordt er altijd een antwoord verwacht. Bij het vorige antwoord kan er een officieel bevestiging dat het bericht door de ontvanger is verwerkt. Het kan ook zijn dat de producer van het bericht maar een zeer beperkte aantal gegevens heeft. In dit geval doet hij een verzoek en de response ontvangt deze meer gegevens  terug. 
+Bij Request/Reply wordt er altijd een antwoord verwacht. De applicatie die verstuurd kan een officieel bevestiging terug krijgen dat het bericht door de ontvanger is verwerkt. Het kan ook zijn dat de producer van het bericht maar een zeer beperkte aantal gegevens heeft. In dit geval doet hij een verzoek voor meer gegevens en in de response ontvangt hij deze. 
 
 ### Synchroon vs Assycnhroon
 
-Er zijn twee manier waarop berichten worden afgehandeld bij request/reply. Bij synchroon wordt gewacht op het antwoord. Je ziet dit vooral bij webapplicatie. Iemand drukt op een website op de knop betalen, het bericht gaat naar de backend en als de betaling voldoen is gaat er bericht terug. De gebruiker heeft de taart betaald. Bij asynchroon wordt er niet gewacht op de response. Stel je wilt weten waar de taart het goedkoopste is, je doet een verzoek bij drie verschillende externe partijen. Wellicht krijg je geen antwoord of snel genoeg antwoord van de eerste, maar wel van de tweede en derde. In dit geval kan je die al tonen op de website.
+Er zijn twee manieren waarop berichten worden afgehandeld bij request/reply. Bij synchroon wordt gewacht op het antwoord (response). Je ziet dit vooral bij webapplicatie. Iemand drukt op een website op de knop betalen, het bericht gaat naar de backend en als de betaling voldaan is gaat er een reply bericht terug. De gebruiker heeft de taart betaald.
+
+Bij asynchroon wordt er niet gewacht op de antwoord. Stel je wilt weten waar de taart het goedkoopste is en surft naar een vergelijkingssite. Deze website doet een verzoek bij drie verschillende externe partijen. Wellicht krijg de website geen antwoord of niet snel genoeg antwoord van de eerste, maar wel van de tweede en derde. In dit geval kan hij die laatste twee al tonen op de website.
 
 ### Transacties
 
-Een transactie geeft aan dat een bewerking in zijn geheel moet worden uitgevoerd. Stel een data bericht gaat langs meerdere middleware componenten die alle meerdere verwerkingsstappen uitvoeren tot dat deze op plek van de consumer komen. Het geheel wordt dan beschouwd als transactie. Kenmerkend is dat als ergens in het proces er een fout optreedt, alles weer terug naar het beginpunt wordt hersteld. Net als een hoge quality-of-service kan transactionele integratie veel resources vergen.
+Een transactie geeft aan dat een bewerking in zijn geheel moet worden uitgevoerd. Stel een data bericht gaat langs meerdere middleware componenten tot dat deze bij de consumer komt. Het geheel wordt dan beschouwd als één transactie. Kenmerkend is dat als er ergens iets in het proces fout gaat, alles weer terug naar het beginpunt wordt hersteld. Net als een hoge quality-of-service kan transactionele integratie veel resources vergen.
 
 
 # Technische integratie
 
-Technische integratie bevat middleware componenten zich niet met de inhoud van data bezig houden.
+Technische integratie bevat middleware componenten die data transporteren zonder zich met de inhoud bezig te houden.
 
 ## RPC
 
-Remote procedure calls zorgen dat systemen een externe (remote) functie laten uitvoeren. Doordat systemen elkaar processen uitvoeren, is er sprake van integratie tussen meerdere systemen. Dit is eigenlijk traditionele manier om systemen met elkaar te integreren, maar in moderne tijd is hier ook gebruik gemaakt van XML of JSON om programmeertaal onafhankelijk instructie te kunnen sturen. Een RPC call wordt geïnitieerd door een client die een functie op een remote server aanroept en uitvoert. Hierbij kunnen er ook parameters en data worden meegestuurd. In tegenstelling van het uitvoeren van processen binnen een systeem, kan een procedure vastlopen omdat het externe systeem tijdelijk niet beschikbaar is of te langzaam is.
+Remote procedure calls zorgen dat systemen een externe (remote) functie laten uitvoeren. Doordat systemen elkaars processen uitvoeren, is er sprake van integratie tussen meerdere systemen. Dit is eigenlijk de traditionele manier om systemen met elkaar te integreren. Een RPC call wordt geïnitieerd door een client die een functie op een remote server aanroept en uitvoert. Hierbij kunnen er ook parameters en data worden meegestuurd. In moderne varianten wordt vaak gebruik gemaakt van XML of JSON. In tegenstelling van het uitvoeren van processen binnen een systeem, kan een procedure vastlopen omdat het externe systeem tijdelijk niet beschikbaar is of te langzaam is.
 
 Voorbeelden: Apache Avro, Microsoft .Net Remoting, CORBA
 
 ## Gateway
 
-Een gateway is een doorgeefluik tussen twee applicaties . Het knoopt verschillen transport protocollen aan elkaar en zorgt voor uitwisselen van berichten. Je zou het kunnen gergelijken met een overslagplaats in de haven. 
+Een gateway is een doorgeefluik tussen twee applicaties. Het knoopt verschillen transportprotocollen aan elkaar en zorgt voor uitwisselen van berichten. Je zou het kunnen vergelijken met de functie van een kraan op een overslagplaats in de haven. 
 
 ### File gateway
 
-In de simpelste vorm is dit een adapter tussen twee componenten:
- 
-Een adapter zal meestal actief een bericht ophalen of brengen. Het wacht tot een bepaalde gebeurtenis en neemt aansluitend actie. Sommige adaptoren worden specifiek geschreven als brug tussen twee componenten. Andere zijn veelzijdig een kunnen allerlei transport protocollen aan. Voorbeeld hiervan zijn SFTP, HTTP, JDBC.
+In de simpelste vorm is een file gateway een adapter tussen twee componenten. Een adapter zal meestal actief een bericht ophalen of afleveren. Het wacht tot een bepaalde gebeurtenis en neemt aansluitend actie. Sommige adaptoren worden specifiek geschreven als brug tussen twee componenten. Andere zijn veelzijdig een kunnen allerlei transport protocollen aan. Bijvoorbeeld SFTP, HTTP en JDBC.
 
-File Management
+**File Management**
 
-In simpele situaties, lage berichten volumes of veel invloed op technologie kan een adapter voldoende zijn. Zodra het aantal adaptoren en berichtvolumes toenemen, komt de behoefte aan centraal management en monitoring. In dit geval zijn er adapter frameworks of  MFT (Managed File Transfers). Zij bieden drie functionaliteiten:
+In simpele situaties, lage berichten volumes of veel invloed op technologie kan een adapter afdoende zijn. Zodra het aantal adaptoren en berichtvolumes toenemen, ontstaat er de behoefte aan centraal management en monitoring. In dit geval zijn er adapter frameworks of  MFT (Managed File Transfers). Zij bieden drie functionaliteiten:
 
--	Veelheid aan protocollen en formaten
--	Centrale configuratie & configuratie
--	Monitoring
+1. Veelheid aan protocollen en formaten
+2. Centrale configuratie & configuratie
+3. Monitoring
 
 Voorbeelden: 
 
@@ -188,30 +197,33 @@ Voorbeelden:
 * Seeburger
 * Centric LISA (Cloud)
 
-Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit één van de componenten in combinatie met andere. B2B Netwerk. Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, EDIFact, GS1 gebruikt. 
+Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit één van de componenten in combinatie met andere. 
 
 ### API Gateway
 
-Een API Gateway ontkoppelt API's. Al het verkeer tussen de API of eenvoudigweg het aanroepen van API's gaat langs de deze gateway. De API Gateway zorgt daarbij voor security, load balancing, caching en throtteling. Meer over het onderwerp API's is te vinden in het laatste hoofdstuk van dit deel. 
+Een API Gateway ontkoppelt API's. Al het verkeer tussen de API of eenvoudigweg het aanroepen van API's gaat langs deze gateway. De API Gateway zorgt daarbij voor security, load balancing, caching en throtteling. Meer over het onderwerp API's is te vinden in het laatste hoofdstuk van dit deel. 
  	
 Voorbeelden: Amazon API Gateway, Kong Gateway, Apigee, 3Scale, Tyk
+
+#### B2B Netwerk. 
+
+Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, EDIFact, GS1 gebruikt. 
+
  
 ## Broker
 
-Een broker is een middleware component waarop producers berichten kunnen plaatsen en consumers berichten kunnen ophalen. Een gateway is alleen een doorgeefluik tussen twee componenten. In de management tools van file gateway wordt wel aangegeven hoeveel en naar wie iets gaat, maar niet wat en hoe. Hiervoor kan er een broker tussen worden geplaatst die een brug vormt tussen A en B. Het is een belangrijk component die applicaties van elkaar ontkoppelt. Je zou het kunnen vergelijken met een distributiecentrum.
+Een broker is een middleware component waarop producers berichten kunnen plaatsen en consumers berichten kunnen ophalen. Een gateway is alleen een doorgeefluik tussen twee componenten. In de management tools van file gateways wordt wel aangegeven hoeveel en naar wie iets gaat, maar niet hoe en wat. Hiervoor kan er een broker tussen worden geplaatst. Het is een belangrijk component die applicaties nog meer van elkaar ontkoppelt. De broker laag zorgt voor een generiek endpoint, een generiek protocol en vaak ook voor caching en buffering van berichten. Je zou het kunnen vergelijken met een distributiecentrum. 
 
-De broker laag zorgt voor een generiek endpoint, een generiek protocol en vaak ook voor caching en buffering van berichten. 
+In basis zijn er twee soorten broker endpoints:
 
-In basis zijn er twee soorten broker endpoints
+* **Queues** – Wachtrijen van berichten
+* **Topics** – Endpoint waarop berichten kunnen geplaatst, waar iedereen die geabonneerd is op dit endpoint een kopie van het bericht krijgt.
 
-	**Queues** – Wachtrijen van berichten
-        **Topics** – Endpoint waarop berichten kunnen geplaatst, waar iedereen die geabonneerd is op dit endpoint een kopie van het bericht krijgt.
-
-Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementatie van deze concepten. Voorbeeld zijn:
+Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementatie van deze concepten. Voorbeelden zijn:
 
 ### JMS Broker
 
-Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar die zijn schaars.
+Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar client in andere programmeertalen zijn schaars.
 
 Voorbeelden: ActiveMQ, Artemis, WebsphereMQ, RocketMQ, SonicMQ
 
@@ -223,7 +235,7 @@ Voorbeelden: RabbitMQ, ActiveMQ
 
 ### MSMQ
 
-MSMQ is implementatie van message queueing door Microsoft. Het is niet een full-blown broker, maar gebruikt queues (tijdelijke locatie voor opslag van berichten). Het wordt vooral gebruikt binnen Windows en door Bizztalk en .Net applicaties.
+MSMQ is een implementatie van message queueing door Microsoft. Het is niet een full-blown broker, maar gebruikt queues (tijdelijke locatie voor opslag van berichten). Het wordt vooral gebruikt binnen Windows en door Bizztalk en .Net applicaties.
 
 Voorbeeld: Bizztalk
 
@@ -235,27 +247,27 @@ Voorbeelden: Eclipse Mosquitto (ook AcitveMQ en RabbitMQ hebben ondersteuning vo
 
 ### Distributed broker
 
-Distribueerde brokers zijn ontworpen dat data in topics wordt verspreid over nodes, waardoor deze brokers erg schaalbaar zijn en veel data kunnen verwerken.
+Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar zijn en kunnen ze veel data verwerken.
 
 Voorbeelden: Apache Kafka (LinkedIn) en Apache Pulsar (Yahoo)
 
 
 # Functionele integratie
 
-Functionele integratie betreft middleware componenten zich de data inhoudelijk overbrugd.
+Functionele integratie betreft middleware componenten die data inhoudelijk overbruggen.
 
 ## DataFlow
 
-Dataflow is een stijl van integreren gebaseerd op "flow based programming". Deze stijl is gebaseerd op ideeën van J. Paul Morrison in de jaren 70. Het gaat uit van een component die databerichten verwerken in de met elkaar verbonden zijn. Elke component fungeert als een blackbox met input en output. Het is daarom een generieke manier van data processing (ook wel stream processing) die voor verschillende data integratie schakels kan worden ingezet.
+Dataflow is een stijl van integreren gebaseerd op "flow based programming". Deze stijl is bedacht door J. Paul Morrison in de jaren 70. Het gaat uit van een componenten die databerichten verwerken en dynamisch met elkaar kunnen worden verbonden. Elke component fungeert als een blackbox met input en output. Het is daarom een generieke manier van data processing (ook wel stream processing) die voor verschillende data integratie schakels kan worden ingezet.
 
 Zie: https://en.wikipedia.org/wiki/Flow-based_programming
 
-De bekendste DataFlow systemen zijn 
+Voorbeelden: 
 
-[Apache Nifi](https://nifi.apache.org/)
-[Node-Read ](https://nodered.org/)
+* [Apache Nifi](https://nifi.apache.org/)
+* [Node-Read ](https://nodered.org/)
 
-Apache Nifi en Node-Red zijn beide open source projecten. Nifi kent zijn oorsprong bij de Amerikaanse veiligheidsdient NSA en Node-Red is vanuit IBM ontwikkelt.
+Apache Nifi en Node-Red zijn beide open source projecten. Nifi kent zijn oorsprong bij de Amerikaanse veiligheidsdienst NSA en Node-Red is vanuit IBM ontwikkelt.
 
 ## ESB
 
@@ -263,9 +275,9 @@ Enterprise Service Bus is een wat verwarrende term. Het heeft niets met bussen t
 
 Er kunnen ook meerdere services achter elkaar aangeroepen worden. Afhankelijk van de implementatie/software fabrikant, spreekt men dan over processen, routes of flows. Het aantal type services en combinatie van services zijn beschreven in het boek [Enterprise Integration Patterns](https://github.com/vaquarkhan/vaquarkhan/blob/master/integration%20design%20pattern/Addison%20Wesley%20-%20Enterprise%20Integration%20Patterns%20-%20Designing%2C%20Building%20And%20Deploying%20Messaging%20Solutions%20-%20With%20Notes.pdf) van Gregor Hohpe and Bobby Woolf. 
 
-Dit boek bevat 65 patronen, zoals filter, verrijken van data. Een voorbeeld is dat het ERP systeem een bericht met artikelgegevens produceert. Dit bericht wordt verrijkt met gegevens uit het marketingsysteem. Bijvoorbeeld dat de taart een heerlijk ambachtelijk gebakken is. Vervolgens worden alle artikelen van het type “taart” naar de taartenwebshop gezet. Gezien de webshop een Engels systeem is, worden de naam in het Engels vertaald, bijvoorbeeld artikelnummer wordt articlenumber en artikelomschrijving wordt ArticleNumber.
+Dit boek bevat 65 patronen, zoals het filteren en verrijken van data. Een voorbeeld is dat het ERP systeem een bericht met artikelgegevens produceert. Dit bericht wordt verrijkt met gegevens uit het marketingsysteem. Bijvoorbeeld dat de taart heerlijk ambachtelijk gebakken is. Vervolgens worden alle artikelen van het type “taart” naar de taartenwebshop gezet. Gezien de webshop een Engels systeem is, worden de naam in het Engels vertaald, bijvoorbeeld artikelnummer wordt articlenumber en artikelomschrijving wordt ArticleNumber.
 
-De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal ESB) als onderdeel van de functionele integratie.
+De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal ESB) als onderdeel van de functionele integratie:
 
 ### BRE
 
@@ -273,17 +285,16 @@ Business Rules Engine voeren op geautomatiseerde regels uit. Omdat BRE systemen 
 
 ### BPM
 
-Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkproces vast te leggen en te automatiseren. Vaak bestaat deels uit handmatig en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt zijn er veel data handeling voor nodig of is het gekoppeld aan data systemen, zoals brokers, gateways of een ESB.
+Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatig en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
 
 ### ETL 
 
-ETL(Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit het geval voor Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
+ETL(Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
 
 
 # API
 
-Vrijwel alle grote internetondernemingen, zoals Facebook, Google en Twitter stellen hun functionaliteit beschikbaar via een API (Application Programming Interface). Daarom behandelen we dit onderwerp in een apart hoofdstuk. Bij een API kun je denken dat je eigen twitter via programmatuur kan benaderen om bijvoorbeeld je eigen tweets via de beschikbare API op te halen. Die data zou je vervolgens weer kunnen opslaan en voor heel ander functionaliteit gebruiken. API's hebben daarom zowel een technisch als functioneel component, die vaak dicht bij applicatie aan zit. Net als simpele point-to-point koppelingen is er kleinschalig geen middleware componenten voor nodig. In een grote omgeving met meerdere API's is er vaak een API Gateway nodig. Bij nog grotere omgeving er sprake een API Management die zaken als toegang en API documentatie regelt.
-
+Vrijwel alle grote internetondernemingen, zoals Facebook, Google en Twitter stellen hun functionaliteit beschikbaar via een API (Application Programming Interface). Daarom behandelen we dit onderwerp in een apart hoofdstuk. Bij een API kun je denken dat je eigen twitter account via programmatuur kan benaderen om bijvoorbeeld je tweets via de beschikbare API op te halen. Die data zou je vervolgens weer kunnen opslaan en voor heel ander functionaliteit gebruiken. API's hebben daarom zowel een technisch als functioneel component, die vaak dicht bij applicatie aan zit. Net als simpele point-to-point koppelingen zijn er bij kleinschalige implementaties geen middleware componenten nodig. In een grote omgeving met meerdere API's is er vaak een API Gateway nodig. Bij nog grotere omgeving er sprake een API Management die zaken als toegang en API documentatie regelt.
  
 ## Wat is een API?
 
@@ -404,18 +415,3 @@ OPTIONS	?	Get the available ways to continue considering the current state or th
 HEAD	?	Get the headers or metadata about the resource (which you would otherwise GET) 
 
 [next](https://github.com/skin27/integratie/wiki/proces)
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
