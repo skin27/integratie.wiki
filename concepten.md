@@ -86,7 +86,7 @@ Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je ee
 </taartjes>
 ```
 
-Als de tag aantal niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
+Als de tag <aantal> niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
 
 Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
 
@@ -249,7 +249,7 @@ Voorbeelden: Eclipse Mosquitto (ook AcitveMQ en RabbitMQ hebben ondersteuning vo
 
 ### Distributed broker
 
-Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar zijn en kunnen ze veel data verwerken.
+Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar en kunnen ze veel data verwerken.
 
 Voorbeelden: Apache Kafka (LinkedIn) en Apache Pulsar (Yahoo)
 
@@ -291,7 +291,7 @@ Business Process Management systemen zijn applicaties die workflows meestal op b
 
 ### ETL 
 
-ETL(Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
+ETL (Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
 
 
 # API
