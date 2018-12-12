@@ -26,11 +26,12 @@ Hybrid cloud is een applicatielandschap die van een mix van omgevingen gebruik m
 
 In de vorige paragraaf werd idee om integratie modules onderdeel te laten zijn van een cluster, maar hoe zit dan met een hybrid cloud? Cloud Native Application Bundle ([CNAB](https://github.com/deislabs/cnab-spec/blob/master/100-CNAB.md)) zijn een nieuw initiatief van onder andere Microsoft, VMWare, Docker en IBM die zorgt dat containers in elke type cluster kunnen draaien. Een Docker container op zich werkt overal, maar dit geldt niet altijd in verbinding met een cluster (Azure, Amazon, OpenShift). CNAB maakt dit mogelijk.
 
+Zodra de cloud provider de servers automatisch in het cluster voor je schaalt, wordt er gesproken van serverless. Soms gaat dit met behulp van functies die je kan aanroepen (OpenWhisk, Azure function en AWS Lambda). Ook deze functies zijn bouwblokken. Het is ook mogelijk om zelf serverless functies/workloads te maken met behulp van [KNative](https://github.com/knative/).
+
 
 # Flexibele Data integratie
 
 We hebben Docker al genoemd, maar daarnaast vinden er nog een aantal ontwikkelingen plaats die een meer flexibele en intelligentere manier van data integreren mogelijk maken.
-
 
 ## Quic
 
