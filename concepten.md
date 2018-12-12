@@ -174,7 +174,7 @@ Technische integratie bevat middleware componenten die data transporteren zonder
 
 Remote procedure calls zorgen dat systemen een externe (remote) functie laten uitvoeren. Doordat systemen elkaars processen uitvoeren, is er sprake van integratie tussen meerdere systemen. Dit is eigenlijk de traditionele manier om systemen met elkaar te integreren. Een RPC call wordt geïnitieerd door een client die een functie op een remote server aanroept en uitvoert. Hierbij kunnen er ook parameters en data worden meegestuurd. In moderne varianten wordt vaak gebruik gemaakt van XML of JSON. In tegenstelling van het uitvoeren van processen binnen een systeem, kan een procedure vastlopen omdat het externe systeem tijdelijk niet beschikbaar is of te langzaam is.
 
-Voorbeelden: Apache Avro, Microsoft .Net Remoting, CORBA
+Voorbeelden: [Apache Avro](https://avro.apache.org/), [Dubbo](http://dubbo.incubator.apache.org/en-us/), [Microsoft .Net Remoting](https://en.wikipedia.org/wiki/.NET_Remoting),[RMI](https://en.wikipedia.org/wiki/Java_remote_method_invocation), [CORBA](http://www.corba.org/)
 
 ## Gateway
 
@@ -194,14 +194,13 @@ In simpele situaties, lage berichten volumes of veel invloed op technologie kan 
 
 Voorbeelden: 
 
-* Assimbly Gateway
-* GoAnywhere MFT 
-* Adaptris Interlok
-* GlobalScapeEFT
-* MoveIT
-* Axway
-* Seeburger
-* Centric LISA (Cloud)
+* [Assimbly Gateway](https://github.com/assimbly/gateway)
+* [GoAnywhere MFT](https://www.goanywhere.com/managed-file-transfer)
+* [Adaptris Interlok](https://www.adaptris.com/interlok.php)
+* [GlobalScapeEFT](https://www.globalscape.com/managed-file-transfer)
+* [MoveIT](https://www.ipswitch.com/moveit)
+* [Axway](https://www.axway.com/en/products/managed-file-transfer)
+* [Seeburger](https://www.seeburger.com/nl/solutions/managed-file-transfer/)
 
 Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit één van de componenten in combinatie met andere. 
 
@@ -209,7 +208,7 @@ Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit é�
 
 Een API Gateway ontkoppelt API's. Al het verkeer tussen de API of eenvoudigweg het aanroepen van API's gaat langs deze gateway. De API Gateway zorgt daarbij voor security, load balancing, caching en throtteling. Meer over het onderwerp API's is te vinden in het laatste hoofdstuk van dit deel. 
  	
-Voorbeelden: Amazon API Gateway, Kong Gateway, Apigee, 3Scale, Tyk
+Voorbeelden: [Amazon API Gateway](https://aws.amazon.com/api-gateway/), [Kong Gateway](https://konghq.com/solutions/gateway/), [Apigee](https://apigee.com/about/cp/api-gateway), [3Scale](https://www.3scale.net/tag/api-gateway/), [Tyk](https://tyk.io/)
 
 #### B2B Netwerk. 
 
