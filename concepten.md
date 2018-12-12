@@ -92,7 +92,7 @@ Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je ee
 
 Als de tag <aantal> niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
 
-Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is XSLT (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
+Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is [XSLT](https://www.w3.org/TR/xslt/all/) (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
 
 ```xml
 <cakes>
@@ -212,7 +212,7 @@ Voorbeelden: [Amazon API Gateway](https://aws.amazon.com/api-gateway/), [Kong Ga
 
 #### B2B Netwerk. 
 
-Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als HL7, Edifact en GS1 gebruikt. 
+Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als [HL7](http://www.hl7.org/), [Edifact](https://www.edibasics.com/edi-resources/document-standards/edifact/) en [GS1](https://www.gs1.nl/) gebruikt. 
 
  
 ## Broker
@@ -230,17 +230,17 @@ Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementa
 
 Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar clients in andere programmeertalen zijn schaars.
 
-Voorbeelden: ActiveMQ, Artemis, WebsphereMQ, RocketMQ, SonicMQ
+Voorbeelden: [ActiveMQ](http://activemq.apache.org/), [Artemis](http://activemq.apache.org/artemis/), [WebsphereMQ](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q001020_.htm), [RocketMQ](https://rocketmq.apache.org/), [SonicMQ](www.aurea.com)
 
 ### AMQP Broker
 
 In tegenstelling tot JMS en MSMQ is AMQP geen implementatie, maar een protocol. Het geeft de data formaten aan waaraan een broker of applicatie moet voldoen die dit protocol implementeert. Er zijn daarom ook implementaties en clients in allerlei programmeertalen. AMQP  is over het algemeen wat uitgebreider in de mogelijkheden van queues en topics dan JMS. Voor alle verschillen, zie het artikel [understanding the differences between AMQP & JMS](http://www.wmrichards.com/amqp.pdf)
  
-Voorbeelden: RabbitMQ, ActiveMQ
+Voorbeelden: [RabbitMQ](https://www.rabbitmq.com/), [ActiveMQ](http://activemq.apache.org/)
 
 ### MSMQ
 
-MSMQ is een implementatie van message queueing door Microsoft. Het is niet een full-blown broker, maar gebruikt queues (tijdelijke locatie voor opslag van berichten). Het wordt vooral gebruikt binnen Windows en door Bizztalk en .Net applicaties.
+[MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) is een implementatie van message queueing door Microsoft. Het is niet een full-blown broker, maar gebruikt queues (tijdelijke locatie voor opslag van berichten). Het wordt vooral gebruikt binnen Windows en door Bizztalk en .Net applicaties.
 
 Voorbeeld: Bizztalk
 
@@ -248,14 +248,17 @@ Voorbeeld: Bizztalk
 
 MQTT is een lichtgewicht broker die van topics uitgaat. Het is ontworpen om zo min mogelijk bandbreedte te gebruiken, waardoor deze broker veelal in gebruik is in IOT. Bijvoorbeeld het verzamelen van data van sensoren.
 
-Voorbeelden: Eclipse Mosquitto (ook AcitveMQ en RabbitMQ hebben ondersteuning voor MQTT)
+Voorbeelden: Eclipse [Mosquitto](https://mosquitto.org/), [HiveMQ](https://www.hivemq.com) (ook ActiveMQ en RabbitMQ hebben ondersteuning voor MQTT)
 
 ### Distributed broker
 
 Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar en kunnen ze veel data verwerken.
 
-Voorbeelden: Apache Kafka (LinkedIn) en Apache Pulsar (Yahoo)
+Voorbeelden: [Apache Kafka](https://kafka.apache.org/) en [Apache Pulsar](https://pulsar.apache.org/),[NSQ](https://nsq.io/)
 
+### Apache
+
+Veel van technische middleware componenten vallen onder de Apache stichting. Ze zijn vaak open source gedoneerd en gesponsord door grote ondernemingen. Voorbeelden zijn Kafka werd ontwikkelt door LinkedIn, Apache Pulsar door Yahoo en RocketMQ door Ali Baba.
 
 # Functionele integratie
 
