@@ -165,6 +165,10 @@ Bij asynchroon wordt er niet gewacht op de antwoord. Stel je wilt weten waar de 
 
 Een transactie geeft aan dat een bewerking in zijn geheel moet worden uitgevoerd. Stel een data bericht gaat langs meerdere middleware componenten tot dat deze bij de consumer komt. Het geheel wordt dan beschouwd als één transactie. Kenmerkend is dat als er ergens iets in het proces fout gaat, alles weer terug naar het beginpunt wordt hersteld. Net als een hoge quality-of-service kan transactionele integratie veel resources vergen.
 
+### Producten
+
+Er zijn honderden software framework, libraries en producten op middleware gebied. Een bekende lijst [Capterra Integration Softare](https://www.capterra.com/integration-software/). Deze lijst bevat zowel bekende product suites tot kleine tools die zijdelings met data integratie te maken heeft. Het geeft wel een goed beeld van de hoeveelheid software in de markt. In de komende hoofdstukken worden er verschillende voorbeelden geven van software projecten bij een bepaalde middleware component. Soms is lastig te bepalen omdat er soms overlap van functionaliteiten zijn. 
+
 
 # Technische integratie
 
@@ -174,7 +178,14 @@ Technische integratie bevat middleware componenten die data transporteren zonder
 
 Remote procedure calls zorgen dat systemen een externe (remote) functie laten uitvoeren. Doordat systemen elkaars processen uitvoeren, is er sprake van integratie tussen meerdere systemen. Dit is eigenlijk de traditionele manier om systemen met elkaar te integreren. Een RPC call wordt geïnitieerd door een client die een functie op een remote server aanroept en uitvoert. Hierbij kunnen er ook parameters en data worden meegestuurd. In moderne varianten wordt vaak gebruik gemaakt van XML of JSON. In tegenstelling van het uitvoeren van processen binnen een systeem, kan een procedure vastlopen omdat het externe systeem tijdelijk niet beschikbaar is of te langzaam is.
 
-Voorbeelden: [Apache Avro](https://avro.apache.org/), [Dubbo](http://dubbo.incubator.apache.org/en-us/), [Microsoft .Net Remoting](https://en.wikipedia.org/wiki/.NET_Remoting),[RMI](https://en.wikipedia.org/wiki/Java_remote_method_invocation), [CORBA](http://www.corba.org/)
+Voorbeelden: 
+
+* [Apache Avro](https://avro.apache.org/)
+* [CORBA](http://www.corba.org/)
+* [Dubbo](http://dubbo.incubator.apache.org/en-us/)
+* [Microsoft .Net Remoting](https://en.wikipedia.org/wiki/.NET_Remoting)
+* [RMI](https://en.wikipedia.org/wiki/Java_remote_method_invocation)
+* [TARS](https://github.com/TarsCloud/Tars)
 
 ## Gateway
 
@@ -208,13 +219,19 @@ Bij kleine bedrijven is deze oplossing voldoende, bij grote bedrijven is dit é�
 
 Een API Gateway ontkoppelt API's. Al het verkeer tussen de API of eenvoudigweg het aanroepen van API's gaat langs deze gateway. De API Gateway zorgt daarbij voor security, load balancing, caching en throtteling. Meer over het onderwerp API's is te vinden in het laatste hoofdstuk van dit deel. 
  	
-Voorbeelden: [Amazon API Gateway](https://aws.amazon.com/api-gateway/), [Kong Gateway](https://konghq.com/solutions/gateway/), [Apigee](https://apigee.com/about/cp/api-gateway), [3Scale](https://www.3scale.net/tag/api-gateway/), [Tyk](https://tyk.io/)
+Voorbeelden: 
+
+* [3Scale](https://www.3scale.net/tag/api-gateway/)
+* [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
+* [Apigee](https://apigee.com/about/cp/api-gateway)
+* [Kong Gateway](https://konghq.com/solutions/gateway/)
+* [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
+* [Tyk](https://tyk.io/)
 
 #### B2B Netwerk. 
 
 Een netwerk waar een file en/of API gateway wordt aangeboden tussen organisaties. Meestal worden daarbij standaarden als [HL7](http://www.hl7.org/), [Edifact](https://www.edibasics.com/edi-resources/document-standards/edifact/) en [GS1](https://www.gs1.nl/) gebruikt. 
 
- 
 ## Broker
 
 Een broker is een middleware component waarop producers berichten kunnen plaatsen en consumers berichten kunnen ophalen. Een gateway is alleen een doorgeefluik tussen twee componenten. In de management tools van file gateways wordt wel aangegeven hoeveel en naar wie iets gaat, maar niet hoe en wat. Hiervoor kan er een broker tussen worden geplaatst. Het is een belangrijk component die applicaties nog meer van elkaar ontkoppelt. De broker laag zorgt voor een generiek endpoint, een generiek protocol en vaak ook voor caching en buffering van berichten. Je zou het kunnen vergelijken met een distributiecentrum. 
@@ -230,35 +247,81 @@ Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementa
 
 Een JMS broker is een implementatie van de JMS (Java Message Service) API. Deze library heeft ondersteuning voor zowel queues als topics. Omdat er veel integratie platformen in Java zijn gemaakt, zie je JMS Brokers veel terug. Het is een krachtige library, maar wel sterk gebonden aan Java en de implementatie van de broker. Zo heb je altijd een client library nodig om met een JMS broker te koppelen. Dit hoeft niet perse in Java te zijn, maar clients in andere programmeertalen zijn schaars.
 
-Voorbeelden: [ActiveMQ](http://activemq.apache.org/), [Artemis](http://activemq.apache.org/artemis/), [WebsphereMQ](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q001020_.htm), [RocketMQ](https://rocketmq.apache.org/), [SonicMQ](www.aurea.com)
+Voorbeelden: 
+
+* [ActiveMQ](http://activemq.apache.org/)
+* [Anypoint MQ](https://www.mulesoft.com/platform/anypoint-mq-message-queue)
+* [Artemis](http://activemq.apache.org/artemis/)
+* [FFMQ](http://timewalker74.github.io/ffmq/)
+* [Joram](https://joram.ow2.io/)
+* [RocketMQ](https://rocketmq.apache.org/)
+* [SonicMQ](www.aurea.com)
+* [Solace](https://solace.com/)
+* [WebsphereMQ](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q001020_.htm)
+
 
 ### AMQP Broker
 
 In tegenstelling tot JMS en MSMQ is AMQP geen implementatie, maar een protocol. Het geeft de data formaten aan waaraan een broker of applicatie moet voldoen die dit protocol implementeert. Er zijn daarom ook implementaties en clients in allerlei programmeertalen. AMQP  is over het algemeen wat uitgebreider in de mogelijkheden van queues en topics dan JMS. Voor alle verschillen, zie het artikel [understanding the differences between AMQP & JMS](http://www.wmrichards.com/amqp.pdf)
  
-Voorbeelden: [RabbitMQ](https://www.rabbitmq.com/), [ActiveMQ](http://activemq.apache.org/)
+Voorbeelden: 
+
+* [ActiveMQ](http://activemq.apache.org/)
+* [QPID BrokerJ](https://qpid.apache.org/components/broker-j/index.html)
+* [RabbitMQ](https://www.rabbitmq.com/)
 
 ### MSMQ
 
 [MSMQ](https://msdn.microsoft.com/en-us/library/ms711472(v=vs.85).aspx) is een implementatie van message queueing door Microsoft. Het is niet een full-blown broker, maar gebruikt queues (tijdelijke locatie voor opslag van berichten). Het wordt vooral gebruikt binnen Windows en door Bizztalk en .Net applicaties.
 
-Voorbeeld: Bizztalk
+Voorbeeld: [Bizztalk](https://www.microsoft.com/en-us/cloud-platform/biztalk)
 
 ### MQTT Broker
 
 MQTT is een lichtgewicht broker die van topics uitgaat. Het is ontworpen om zo min mogelijk bandbreedte te gebruiken, waardoor deze broker veelal in gebruik is in IOT. Bijvoorbeeld het verzamelen van data van sensoren.
 
-Voorbeelden: Eclipse [Mosquitto](https://mosquitto.org/), [HiveMQ](https://www.hivemq.com) (ook ActiveMQ en RabbitMQ hebben ondersteuning voor MQTT)
+Voorbeelden: 
+
+* Eclipse [Mosquitto](https://mosquitto.org/)
+* [HiveMQ](https://www.hivemq.com)
+* [Moquette](https://github.com/andsel/moquette)
+
+Ook ActiveMQ en RabbitMQ hebben ondersteuning voor MQTT
+
+### STOMP Broker
+
+Een STOMP broker implementeert het STOMP protocol (Simple (or Streaming) Text Oriented Message Protocol). Het is vergelijkbaar protocol met HTTP. HTTP is geïmplementeerd bovenop TCP met verschillende acties als GET en POST. Het STOMP protocol is ook bovenop TCP, maar voegt een aantal acties toe die specifiek zijn voor message orientated middleware, zoals SEND en SUBCRIBE.
+
+Voorbeelden: 
+
+* [Stampy](http://mrstampy.github.io/Stampy/)
+* [CoilMQ](https://github.com/hozn/coilmq/)
+* [Gozirra](http://www.germane-software.com/software/Java/Gozirra/) 
+
+Ook ActiveMQ en RabbitMQ hebben ondersteuning voor STOMP
 
 ### Distributed broker
 
 Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar en kunnen ze veel data verwerken.
 
-Voorbeelden: [Apache Kafka](https://kafka.apache.org/) en [Apache Pulsar](https://pulsar.apache.org/),[NSQ](https://nsq.io/)
+Voorbeelden: 
+
+* [Apache Kafka](https://kafka.apache.org/)
+* [Apache Pulsar](https://pulsar.apache.org/)
+* [Emittor](https://github.com/emitter-io/emitter)
+* [Hermes](https://github.com/allegro/hermes)
+* [NATS](https://nats.io/)
+* [Nakadi](https://github.com/zalando/nakadi)
+* [NSQ](https://nsq.io/)
+* [Sandglass](https://github.com/sandglass/sandglass)
+
 
 ### Apache
 
-Veel van technische middleware componenten vallen onder de Apache stichting. Ze zijn vaak open source gedoneerd en gesponsord door grote ondernemingen. Voorbeelden zijn Kafka werd ontwikkelt door LinkedIn, Apache Pulsar door Yahoo en RocketMQ door Ali Baba.
+De Apache stichting ondersteund door grote (software) onderneming levert Open source licenties, Rechtsondersteuning, Hosting enzovoorts. Vaak zijn de project geen kant-en-klare eindproducten, maar frameworks en libraries waar meerdere bedrijven aan werken. Deze software is vaak in backend van bedrijven als Facebook en Google actief. Soms worden door combinatie van meerdere Apache project aangevuld met tooling ook als Enterprise producten aangeboden (Red Hat en Cloudera volgen deze weg).
+
+Veel van technische middleware componenten vallen onder de Apache stichting. Meeste bekende is Apache ActiveMQ (en de beoogde opvolger ActiveMQ Artemis). ActiveMQ is een zogenoemde Multi-protocol broker, zoals in ondersteuning voor eerdere genoemde protocollen al duidelijk is geworden. Apache project zijn vaak open source gedoneerd en gesponsord door grote ondernemingen. Voorbeelden zijn Kafka werd ontwikkelt door LinkedIn, Apache Pulsar door Yahoo en RocketMQ door Ali Baba.
+
 
 # Functionele integratie
 
@@ -274,6 +337,9 @@ Voorbeelden:
 
 * [Apache Nifi](https://nifi.apache.org/)
 * [Node-Red ](https://nodered.org/)
+* [Spring Cloud Data Flow](http://cloud.spring.io/spring-cloud-dataflow/)
+* [IOFLO](https://github.com/ioflo/ioflo)
+* [Flogo](https://github.com/ioflo/ioflo)
 
 Apache Nifi en Node-Red zijn beide open source projecten. Nifi kent zijn oorsprong bij de Amerikaanse veiligheidsdienst NSA en Node-Red is vanuit IBM ontwikkelt.
 
@@ -285,20 +351,67 @@ Er kunnen ook meerdere services achter elkaar aangeroepen worden. Afhankelijk va
 
 Dit boek bevat 65 patronen, zoals het filteren en verrijken van data. Een voorbeeld is dat het ERP systeem een bericht met artikelgegevens produceert. Dit bericht wordt verrijkt met gegevens uit het marketingsysteem. Bijvoorbeeld dat de taart heerlijk ambachtelijk gebakken is. Vervolgens worden alle artikelen van het type “taart” naar de taartenwebshop gezet. Gezien de webshop een Engels systeem is, worden de naam in het Engels vertaald, bijvoorbeeld artikelnummer wordt articlenumber en artikelomschrijving wordt ArticleNumber.
 
-De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal ESB) als onderdeel van de functionele integratie:
+De term ESB raakt momenteel wat in onbruik. Meestal wordt er momenteel gewoon over Service Bus gesproken of is het onderdeel van data/integratie platform (Bijvoorbeeld Mule Anypoint).
+
+Voorbeelden: 
+
+* [CX Messenger](https://www.aurea.com/library/cx-messenger/)
+* [Mule Anypoint](https://www.mulesoft.com/platform/enterprise-integration)
+* [Open ESB](http://www.open-esb.net/)
+* [Red Hat Fuse](https://www.redhat.com/en/technologies/jboss-middleware/fuse)
+* [ServiceMix](http://servicemix.apache.org/)
+* [Shuttle ESB](https://github.com/shuttle/shuttle-esb)
+* [SAP (Netweaver) PI](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true), [Swarm ESB](https://github.com/salboaie/SwarmESB)
+* [Talend ESB](https://www.talend.com/products/application-integration/esb-open-studio/)
+* [TIBCO ActiveMatrix Service Bus](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true)
+* [WS02](https://wso2.com/integration/)
+* [Websphere Service Bus](https://www.ibm.com/support/knowledgecenter/en/SS7J6S/mapfiles/product_welcome.html)
+
+### ESB Framworks
+
+Speciale vermelding verdienen de frameworks [Apache Camel](http://camel.apache.org/) en [Spring Integration](https://spring.io/projects/spring-integration). Dit zijn frameworks, waarmee je Enterprise Integration Patterns in Java software kan inbouwen. Het dient ook als basis voor verschillende ESB producten. Camel is bijvoorbeeld een basiscomponent voor Apache ServiceMQ, Red Hat Fuse en Talend ESB.
+
+
+## Functionele integratie gerelateerde software
+
+De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal Dataflows of ESB) als onderdeel van de functionele integratie:
 
 ### BRE
 
 Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
 
+### Workflows
+
+
 ### BPM
 
 Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
+
+Voorbeelden: 
+
+* [Activiti](https://www.activiti.org/)
+* [Camunda](https://camunda.com/)
+* [jBPM](https://www.jbpm.org/)
+* [IBM BPM](https://www.ibm.com/cloud/automation-software/business-process-management?S_PKG=&cm_mmc=Search_Google-_-Hybrid+Cloud_Digital+Business+Automation-_-WW_IBN-_-+software++bpm_Broad_&cm_mmca1=000031IZ&cm_mmca2=10002492&cm_mmca7=9064803&cm_mmca8=kwd-299321881581&cm_mmca9=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_&cm_mmca10=292862654093&cm_mmca11=b&mkwid=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_|482|535998&cvosrc=ppc.google.%2Bsoftware%20%2Bbpm&cvo_campaign=000031IZ&cvo_crid=292862654093&Matchtype=b&gclid=EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE)
+* [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
+* [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
+
+
+
+### Pipelines
+
 
 ### ETL 
 
 ETL (Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
 
+Voorbeelden: 
+
+* [Apache Nifi](https://nifi.apache.org/)
+* [Apache Flume](https://flume.apache.org/index.html)
+* [GETL](https://github.com/ascrus/getl)
+* [Mare](https://github.com/mara/data-integration)
+* [Streamsets](https://streamsets.com/)
 
 # API
 
