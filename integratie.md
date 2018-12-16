@@ -138,9 +138,36 @@ Er zijn veel manier van functionele integratie, zoals
 
 * Filteren
 * Splitsen
+* Converteren
 * Verrijken
 * Transformeren
 * Valideren
+* Routeren
+
+## Filteren en splitsen
+
+Bij filteren worden bepaalde data weg gefilterd. Bij filteren worden geen velden weggelaten, maar velden (of soms het gehele bericht) met een bepaalde inhoud niet doorgestuurd. Denk bijvoorbeeld aan artikelberichten van een supermarkt. Één van de ontvangers zijn weegschalen. De klant kan appels netjes afwegen. Er kan een filter op het bericht dat alleen type artikelen voor weegschalen doorgestuurd hoeft te worden.
+
+Bij splitsen wordt één bericht in meerdere opgesplitst. Dit kan zowel vanuit technisch en functioneel oogpunt gebeuren. Een is dat verstuurder meerdere artikelen in één bericht plaatst, maar de ontvanger van één artikel per bericht uit gaat. In dit geval kan het worden opgesplitst. 
+
+## Verrijken en converteren
+
+Data berichten kunnen geconverteerd en verrijkt worden. Converteren betreft de omzetting van een data formaat naar een specifiek andere formaat. Bijvoorbeeld een XML naar JSON. Zie ook https://github.com/assimbly/docconverter
+
+Een verrijking betekent dat data met additionele data van een extern systeem wordt voorzien. Bijvoorbeeld verstuurd applicatie A een bericht met artikeldata naar applicatie B. Het bericht bevat 95 % van de gegevens, maar mis je nog data die in een applicatie C staat. Het is mogelijk twee berichten naar de ontvanger sturen. Dus één bericht met data van applicatie A en één bericht van applicatie C, waarna applicatie B deze zal moeten samenvoegen. Je kan ook het bericht van applicatie A verrijken met extra data van applicatie C. In dit geval krijgt applicatie B één compleet bericht. 
+
+Er kleeft wel een risico aan deze vorm van data integratie. Stel er komt nog een vierde applicatie D bij die alleen maar wat gegevens van applicatie A nodig heeft. Nu kan het zijn dat als de verrijking niet mogelijk is, omdat bijvoorbeeld applicatie C niet beschikbaar is. Nu krijgt applicatie B (en wellicht zelfs applicatie D) geen data.
+
+## Transformeren en valideren
+
+Bij transformeren worden de structuur en inhoud omgezet naar een andere structuur en inhoud. Dit kan technisch redenen hebben (ontvanger verwacht alle velden in hoofdletters en andere volgorde), maar ook inhoudelijk (ontvanger verwacht andere structuur en benamingen).
+
+Bij valideren wordt gecontroleerd of een bericht geldig is. Meestal wordt eerst een schema opgesteld die een bericht bepaalde structuur en eisen aan velden geeft. Als een bericht niet aan deze eisen voldoet, wordt het meestal niet afgekeurd en niet verder doorgestuurd.
+
+## Routeren
+
+Een bericht routeren is de route bepalen van een bericht. Bijvoorbeeld berichten van type X worden gestuurd naar applicatie C en D, maar type Y ook nog naar applicatie E.
+
 
 # Integratie platform
 
