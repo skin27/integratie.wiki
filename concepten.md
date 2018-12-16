@@ -122,6 +122,11 @@ Er zijn nog enkele alternatieven data formaten:
 * **[MARK](https://github.com/henry-luo/mark)** - MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar te verenigen. 
 
 Hoewel de bovenstaande formaten in sommige opzichten superieur zijn ten op zichte van gangbare data formaten, ontbreekt het vaak in de ondersteuning van programmeertalen, applicatiesystemen en tools.
+
+### Corporate Data Model
+
+Een corporate data model (CDM) is als er bedrijfsbreed de standaarden en definities worden van vastgelegd. Er ontstaan vaak binnen bedrijven allerlei termen voor hetzelfde, terwijl hetzelfde weer iets anders betekent. Een corporate data model is een standaard manier om over data te praten. Wat verstaan we onder "assortiment". Zijn dit artikelen die we bestellen bij leverancier, die we op voorraad hebben of die we verkopen in de winkel? Een corporate data model kan zulke zaken definiëren en zo één manier van communiceren opleveren. Gezien de meeste problemen vallen en staan bij goede communicatie kan een corporate data model veel opleveren ook voor 'communicatie' tussen systeem. Dit kan het aantal integratie stappen verminderen of een duidelijk tussen vertaalslag maken naar het algemene data model. Een corporate data model kan ook vertragend en bureaucratisch werken, omdat de definities moeten worden opgesteld en onderhouden. Hier geldt dan ook "Bezint, voor je eraan begint". 
+
     
 [next](https://github.com/skin27/integratie/wiki/componenten)         
 
