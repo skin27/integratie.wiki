@@ -9,6 +9,7 @@
 |[BRE](https://en.wikipedia.org/wiki/Business_rules_engine)    | Business Rule Engine    |Software voor vastleggen en automatiseren van bedrijfsregels     |
 |[CNAB](https://en.wikipedia.org/wiki/Docker_(software))    |Cloud Native Application Bundle     |Container standaard voor software in de cloud     |
 |[CORBA](https://en.wikipedia.org/wiki/Common_Object_Request_Broker_Architecture)    |Common Object Request Broker Architecture     |Standaard voor RPC middleware     |
+|[CDM](https://en.wikipedia.org/wiki/Enterprise_Data_Modeling)    | Corporate Data Model    |Bedrijfsbrede definities voor data |
 |[CSV](https://en.wikipedia.org/wiki/Comma-separated_values)    |Comma-separated values     |Data formaat     |
 |[CRM](https://en.wikipedia.org/wiki/Customer-relationship_management)    |Customer Relationship Management    |Het beheer van klanten    |
 |[CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)    |create, read, update, and delete     |De vier basis 4 voor database operaties |
