@@ -1,4 +1,17 @@
-Het integratieproces is vergelijk met het application lifecycle management proces. Het verschil is dat bij integratie
+Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. Hier zit een business in vindt Anneke. Ze trekt de stoute schoenen en begint een bakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
+
+Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te halen. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze.
+
+De processen voor data integratie hebben dezelfde functie. Je kunt een middleware software kopen, maar dit garandeert nog niet dat het werkt. De processen die hier bij betrokken zijn gangbare processen in IT, zoals:
+
+* Incident proces
+* Problem proces
+* Change proces
+* Release proces
+* Continuous Improvement proces
+* Application lifecycle management proces
+
+Bij integratie is alleen van belang met het volgende rekening te houden:
 
 * Data of databerichten centraal staan en niet applicaties.
 * Er minstens 2 partijen betrokken zijn.
