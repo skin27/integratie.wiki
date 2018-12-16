@@ -154,4 +154,6 @@ Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op
 
 Een andere beweging is dat er integratieplatform specifiek als cloud oplossing worden aangebod. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
 
+Nu is het tijd voor de technische deep dive. We zoomen daarbij eerst in op de kleinste eenheid: data (deel 2). Vervolgens zoomen we weer uit naar middleware (deel 3). Aan het einde zou je je in elke integratiediscussie kunnen mengen.
+
 [next](https://github.com/skin27/integratie/wiki/concepten)
