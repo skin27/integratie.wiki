@@ -238,51 +238,51 @@ Voorbeelden:
 * [WS02](https://wso2.com/integration/)
 * [Websphere Service Bus](https://www.ibm.com/support/knowledgecenter/en/SS7J6S/mapfiles/product_welcome.html)
 
-### ESB Framworks
+### ESB Frameworks
 
-Speciale vermelding verdienen de frameworks [Apache Camel](http://camel.apache.org/) en [Spring Integration](https://spring.io/projects/spring-integration). Dit zijn frameworks, waarmee je Enterprise Integration Patterns in Java software kan inbouwen. Het dient ook als basis voor verschillende ESB producten. Camel is bijvoorbeeld een basiscomponent voor Apache ServiceMQ, Red Hat Fuse en Talend ESB.
+Speciale vermelding verdienen de frameworks, zoals [Apache Camel](http://camel.apache.org/), [Spring Integration](https://spring.io/projects/spring-integration) en [zato](https://zato.io/). Dit zijn frameworks, waarmee je Enterprise Integration Patterns in software kan inbouwen. Het dient ook als basis voor verschillende ESB producten. Camel is bijvoorbeeld een basiscomponent voor Apache ServiceMQ, Red Hat Fuse en Talend ESB.
 
+> ## Gerelateerde software
 
-## Functionele integratie gerelateerde software
+> De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal Dataflows of ESB) als onderdeel van de functionele integratie:
 
-De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal Dataflows of ESB) als onderdeel van de functionele integratie:
+> ### BRE
 
-### BRE
+> Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
 
-Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
+> ### Workflows
 
-### Workflows
+> Workflows zijn net als data flows een serie van stappen die worden uitgevoerd. Bij workflows kan dit door een mens of systeem zijn. Meestal is dit een taak (hoeveelheid) werk dat wordt uitgevoerd. Vaak wordt deze taak genoteerd in een data formaat, zoals XML. Hierdoor kan een bepaald deel van een workflow door een data flow worden uitgevoerd. 
 
+> #### BPM
 
-### BPM
+> Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
 
-Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
+> Voorbeelden: 
 
-Voorbeelden: 
-
-* [Activiti](https://www.activiti.org/)
-* [Camunda](https://camunda.com/)
-* [jBPM](https://www.jbpm.org/)
-* [IBM BPM](https://www.ibm.com/cloud/automation-software/business-process-management?S_PKG=&cm_mmc=Search_Google-_-Hybrid+Cloud_Digital+Business+Automation-_-WW_IBN-_-+software++bpm_Broad_&cm_mmca1=000031IZ&cm_mmca2=10002492&cm_mmca7=9064803&cm_mmca8=kwd-299321881581&cm_mmca9=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_&cm_mmca10=292862654093&cm_mmca11=b&mkwid=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_|482|535998&cvosrc=ppc.google.%2Bsoftware%20%2Bbpm&cvo_campaign=000031IZ&cvo_crid=292862654093&Matchtype=b&gclid=EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE)
-* [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
-* [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
-
-
-
-### Pipelines
+> * [Activiti](https://www.activiti.org/)
+> * [Camunda](https://camunda.com/)
+> * [jBPM](https://www.jbpm.org/)
+> * [IBM BPM](https://www.ibm.com/cloud/automation-software/business-process-management?S_PKG=&cm_mmc=Search_Google-_-Hybrid+Cloud_Digital+Business+Automation-_-WW_IBN-_-+software++bpm_Broad_&cm_mmca1=000031IZ&cm_mmca2=10002492&cm_mmca7=9064803&cm_mmca8=kwd-299321881581&cm_mmca9=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_&cm_mmca10=292862654093&cm_mmca11=b&mkwid=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_|482|535998&cvosrc=ppc.google.%2Bsoftware%20%2Bbpm&cvo_campaign=000031IZ&cvo_crid=292862654093&Matchtype=b&gclid=EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE)
+> * [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
+> * [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
 
 
-### ETL 
+> ### Pipelines
 
-ETL (Extract, Transform and Load) zijn een aantal fases om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
+> Pipelines zijn gerelateerd aan processen en workflows, maar heeft als verschil dat er altijd een resultaat is. Bijvoorbeeld een software build of deployment (Continuous Delivery Pipeline). Meestal wordt een pipeline gestart door een mens of een gebeurtenis en worden een aantal (lineaire) stappen doorlopen. 
 
-Voorbeelden: 
+> #### ETL 
 
-* [Apache Nifi](https://nifi.apache.org/)
-* [Apache Flume](https://flume.apache.org/index.html)
-* [GETL](https://github.com/ascrus/getl)
-* [Mare](https://github.com/mara/data-integration)
-* [Streamsets](https://streamsets.com/)
+> ETL (Extract, Transform and Load) is een voorbeeld van pipeline voor data. Het zijn een aantal stappen om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
+
+> Voorbeelden: 
+
+> * [Apache Nifi](https://nifi.apache.org/)
+> * [Apache Flume](https://flume.apache.org/index.html)
+> * [GETL](https://github.com/ascrus/getl)
+> * [Mare](https://github.com/mara/data-integration)
+> * [Streamsets](https://streamsets.com/)
 
 # API
 
@@ -374,36 +374,10 @@ If you focus on integration, you will sacrifice agility and consumability.”
 
 De verwarring met ESB komt vaak ook omdat er voor API management tools/gateways nodig zijn die ook als een stukje middleware fungeren:
 
-“The reason you're getting the concepts jumbled up is that the vendors are selling them in a package. But they are definitely separate concepts. An API Gateway provides a central access point for managing, monitoring, and securing access to your publicly exposed web services. It would also allow you to consolidate services across disparate endpoints as if they were all coming from a single host. For example let's say you had ten different service endpoints that were all part of a single "suite" of services. Rather than informing consumers of your service to use service1.yourcompany.com for one service and service2.yourcompany.com for another and so forth, you can instead have them all point to api.yourcompany.com/service1 or api.yourcompany.com/service2 and the gateway would be responsible for redirecting the requests to the appropriate endpoints.
+> The reason you're getting the concepts jumbled up is that the vendors are selling them in a package. But they are definitely separate concepts. An API Gateway provides a central access point for managing, monitoring, and securing access to your publicly exposed web services. It would also allow you to consolidate services across disparate endpoints as if they were all coming from a single host. For example let's say you had ten different service endpoints that were all part of a single "suite" of services. Rather than informing consumers of your service to use service1.yourcompany.com for one service and service2.yourcompany.com for another and so forth, you can instead have them all point to api.yourcompany.com/service1 or api.yourcompany.com/service2 and the gateway would be responsible for redirecting the requests to the appropriate endpoints.
 
-An ESB is an internal "Bus" that allows applications and services to communicate with each other in an uncoupled fashion. All applications can hook into the bus and they can receive any message that interests them when published by another application. They can also publish their own messages that another application may listen for and respond to. The applications are not responsible for connecting with each other directly, they publish their messages to the bus and all interested parties listen and react.
-Logically the API Gateway is not a replacement for an ESB but rather an enhancement for a service oriented architecture.” (http://softwareengineering.stackexchange.com/questions/264280/differences-between-api-gateways-and-esbs)
+> An ESB is an internal "Bus" that allows applications and services to communicate with each other in an uncoupled fashion. All applications can hook into the bus and they can receive any message that interests them when published by another application. They can also publish their own messages that another application may listen for and respond to. The applications are not responsible for connecting with each other directly, they publish their messages to the bus and all interested parties listen and react.
+> Logically the API Gateway is not a replacement for an ESB but rather an enhancement for a service oriented architecture. [differences-between-api-gateways-and-esbs](http://softwareengineering.stackexchange.com/questions/264280/differences-between-api-gateways-and-esbs)
  
-### API op CRUD applicaties
-
-Een valkuil die je veel ziet is dat je webservice rechtstreeks afleidt vanuit de database. Databases zijn via SQL grotendeels CRUD (Create, Read, Update, Delete) gebaseerd. Dit wordt in veel gevallen rechtstreeks vertaald naar de webservice
-
-"Falling for the trap of thing that it is about crud (database) services
-CRUD services leads and promoted to the database as a service kind of thinking (e.g. ADO.NET data services) which as I explained in another post last year is a bad idea since:
-
-1.	It circumvents the whole idea about "Services" - there's no business logic.
-2.	It is exposing internal database structure or data rather than a thought-out contract.
-3.	It encourages bypassing real services and going straight to their data.
-4.	It creates a blob service (the data source).
-5.	It encourages minuscule demi-serices (the multiple "interfaces" of said blob) that disregard few of the fallacies of distributed computing.
-6.	It is just client-server in sheep's clothing. 
-The main theme of this and the previous post is that if we try to drag REST to the same old, same old stuff we always did we wouldn’t really get that many benefits. In fact, the “old” ways of doing that stuff are probably more suitable for the job anyway since they have been in use for a while now. and they are “tried and tested”  (“You can’t win an argument with an idiot, he’ll just drag you down to his level and beat you with experience” …). REST is just  a different paradigm that RPC, ACID transactions and CRUD.”
-
-Kortom een API is veel meer gericht op het makkelijk beschikbaar maken van functies voor de clients dan op het rechtstreeks afleiden van functies uit de database. Daarnaast is REST/API niet één-op-één te vertalen vanuit CRUD:
-REST API vs Crud
-Verb	CRUDdy Candidate	Actually
-GET	SELECT (Read) 	Get a representation of a resource. While it is very similar to SELECT it also has a few features beyond an out-of-the-box SELECT e.g. by using If-Modified-Since (and similar modifiers) you might get an empty reply.
-Delete	Delete	Maps well
-PUT	Update 	Put looks like an update but it isn’t since: 
-1. You have to provide a complete replacement for the resource (again similar to update but not quite) 
-2. You can use PUT to create a resource (when the URI is set by the client) 
-POST	Insert	It can be used to create a   but it should be a child/subordinate  one. Furthermore, it can be used to provide partial update to a resource (i.e. not resulting in a new URI) 
-OPTIONS	?	Get the available ways to continue considering the current state or the resource
-HEAD	?	Get the headers or metadata about the resource (which you would otherwise GET) 
 
 [next](https://github.com/skin27/integratie/wiki/proces)
