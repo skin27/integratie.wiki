@@ -38,6 +38,7 @@
 |[SOAP](https://en.wikipedia.org/wiki/SOAP)    |Simple Object Access Protocol |Specificatie voor implementatie van webservices     |
 |[SQL](https://en.wikipedia.org/wiki/SQL)    |Structured Query Language |Taal voor relationele databases    |
 |[SSL](https://en.wikipedia.org/wiki/Transport_Layer_Security)    |Secure Sockets Layer |Cryptographisch protocol voor veilige data uitwisseling (voorloper TLS)    |
+|[STOMP](https://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol)    |Streaming Text Oriented Messaging Protocol |Protocol voor het versturen van tekst berichten    |
 |[TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)    |Transmission Control Protocol  |Network protocol voor het internet      |
 |[TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security)    |Transport Layer Security |Cryptographisch protocol voor veilige data uitwisseling    |
 |[URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)    |Uniform Resource Identifier |Locatieadres voor een protocol    |
