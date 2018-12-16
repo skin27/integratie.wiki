@@ -51,28 +51,28 @@ In de praktijk komt er toch vaak meer bij kijken. Stel applicatie A zet bestande
 
 Al met het al is het de meest intuïtieve weg om van A naar B te gaan in een rechtstreekse lijn. Maar dit is één interface tussen twee applicaties. Als de omgeving slechts een paar applicaties kent die enkele bestanden uitwisselen is hier niets mis mee. Maar wat gebeurt er als het aantal applicaties, koppelingen en het aantal gegevens groeit? 
 
-Hieronder een stuk uit de integratie module [Assimbly](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages) over de problemen die dan ontstaan:
+Hieronder een stuk uit de documentatie van de integratie module [Assimbly](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages) over de problemen die dan ontstaan:
 
-_When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind._
+> When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind.
 
-_For example an application created for customer relation management is designed around managing customers. The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface._
-_This is all logical, but what if another application needs some customer related data as well?_
+> For example an application created for customer relation management is designed around managing customers. The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface.
+> This is all logical, but what if another application needs some customer related data as well?
 
-**_When it's still easy..._**
+> **When it's still easy...**
 
-_A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. Now both have no well-defined data interface, so how do we exchange data?_
-_What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models._
+> A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. Now both have no well-defined data interface, so how do we exchange data?
+> What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models.
 
-_Another aspect is that the data needs to be transported from one application to another. In this case the CRM system could have a daily export to a fileshare on the webshop server. The custom module of the webshop can now import the exported data into its database._
+> Another aspect is that the data needs to be transported from one application to another. In this case the CRM system could have a daily export to a fileshare on the webshop server. The custom module of the webshop can now import the exported data into its database.
 
-_So one custom module and a fileshare needed to be created, so what the problem?_
+> So one custom module and a fileshare needed to be created, so what the problem?
 
-_**More possibilities**_
+> **More possibilities**
 
-_In our example we have two systems and one type of message. What when there is another system that manages data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform._
-_With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 flows._
+> In our example we have two systems and one type of message. What when there is another system that manages data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform.
+> With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 flows.
 
-_More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale._
+> More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
 
 Als we bovenstaande opsommen dan ontstaan er de volgende issues:
 
