@@ -179,7 +179,7 @@ Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie p
 
 Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van open source besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat en Talend). 
 
-Een andere beweging is dat er integratieplatform specifiek als cloud oplossing worden aangebod. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
+Een andere beweging is het integratieplatform als cloud oplossing. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
 
 Nu is het tijd voor de technische deep dive. We zoomen daarbij eerst in op de kleinste eenheid: data (deel 2). Vervolgens zoomen we weer uit naar middleware (deel 3). Aan het einde zou je je in elke integratiediscussie kunnen mengen.
 
