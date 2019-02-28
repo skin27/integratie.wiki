@@ -51,14 +51,48 @@ Low-code ontwikkelomgevingen proberen bij de creatie van een applicatie, de code
 
 ## Standaardisatie en data knooppunten
 
-Een andere beweging is verdere mate van standaardisatie van data formaten. Denk hierbij aan HL7, GS1, Arts en dergelijke. Hier zijn het voornamelijk standaardisatie organisaties die uitwisseling willen vergemakkelijken. In de praktijk zijn er vaak zoveel mogelijkheden, zodat een standaard die door een sector gedragen wordt nog lijvig is en daar ook lastig te implementeren. Binnen standaardisatie van formaten is er ook niet veel standaardisatie tussen formaten of enigheid of de bouwblokken. Wel zie je dat bedrijven en instellingen hier op inspreken en als knooppunten fungeren. Denken aan wigo4it en stichting inlichtingen bureau voor gemeentes of verwerkers van EDI berichten.
+Een andere beweging is verdere mate van standaardisatie van data formaten. Denk hierbij aan HL7, GS1, Arts en dergelijke. Hier zijn het voornamelijk standaardisatie organisaties die uitwisseling willen vergemakkelijken. In de praktijk zijn er vaak zoveel mogelijkheden, zodat een standaard die door een sector gedragen wordt nog lijvig is en daar ook lastig te implementeren. Binnen standaardisatie van formaten is er ook niet veel standaardisatie tussen formaten of enigheid of de bouwblokken. Wel zie je dat bedrijven en instellingen hier op inspreken en als knooppunten fungeren. Denken aan wigo4it en stichting inlichtingen bureau voor gemeentes of verwerkers van EDI berichten. De Nederlandse overheid heef inmiddels een [forum](https://www.forumstandaardisatie.nl/) opgericht om dit te promoten.
+
+Een volgende stap zou zijn een gestandaardiseerde unit voor data uitwisseling. Een voorbeeld is [RDF](https://nl.wikipedia.org/wiki/Resource_Description_Framework) die als metamodel kan dien voor allerlei. Het voordeel is dan dat als je basis van bijvoorbeeld HL7 in de zorg kent ook de basis van GS1 kent. Naast de inhoudelijke standaardisatie is er ook standaardisatie van identiteit, autorisatie en authenticatie. Een voorbeeld is het afsprakenstelsel iShare. 
+
+#Infobrain
+##Keten van gestandaardiseerde eenheden.
+
+Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: welk deel van mijn hersenen gebruik ik, wat het pad is dat mijn gedachten hebben afgelegd en welke zenuwcellen zijn erbij betrokken. Stel je voor dat je dat zou moeten doen. Dat je eerst moet specificeren welke neuronen, synapsen en dendrides deel uitmaken van één gedachte. Bedenk dat een brein gemiddeld 100 miljard neuronen heeft. Dit zou betekenen:
+
+a) Een gedachte zou veel tijd kosten om te specificeren
+b) We hebben minder tijd om na te denken
+c) Het denken zou moeilijk zijn om te veranderen
+
+Dit is natuurlijk heel onnatuurlijk, maar dit is precies het geval voor bedrijfsprocessen. Bedrijfsprocessen zijn erg statisch. Managers, bedrijfsanalisten, architecten, procesontwerpers en integratie specialisten proberen de stukken te maken om processen te bouwen. Vervolgens verbinden ontwikkelaars, systeemingenieurs, integratiespecialisten en beheerders deze tot één bedrijfsproces.
+
+Er is al lang een beweging van om van monolieten naar kleinere componenten te gaan die in de loop van de tijd kunnen evolueren. Denk aan low-code technieken, integratiemodules, containers, microservices, API's enzovoorts. Componenten die bedrijven als Amazon en Netflix al intensief gebruiken om te reageren op veranderingen in de markt. Op het niveau van breinprocessen is er echter nog geen één.
+
+Hoe doet het brein dat? Eerst gebruikt het miljarden generieke cellen (neuronen) die met elkaar zijn verbonden via dendrieten en synapsen. Er zijn hersengebieden die gespecialiseerd zijn in het verwerken van bepaalde soorten gedachten en terwijl we denken dat paden worden versterkt. Zou dit ook voor organisaties mogelijk zijn? Kan het bedrijf ogenblikkelijk denken?
+
+Toekomstige technologieën zoals quantum computers, blockchain en AI maken deze informatieverwerking zeker tot realiteit. Maar hoe ver komen we al met de huidige technologieën? Het is goed om aan internet te denken. Het internet is ontworpen als een fouttolerant netwerkprotocol. TCP / IP-gebruik voor deze verschillende lagen:
+
+1. De koppelingslaag (de fysieke netwerkapparatuur die wordt gebruikt voor het onderling verbinden van knooppunten en servers)
+2. De internetlaag (verbindt hosts met elkaar op verschillende netwerken)
+3. De transportlaag (zorgt voor alle host-naar-host communicatie)
+4. De applicatielaag (om communicatie tussen applicaties op een netwerk te verzekeren)
+
+Gegevens worden onderverdeeld in kleine pakketten die in de bestemming van de gegevens zijn ingebouwd. Het internet is niet op de hoogte van wat de gegevens betekenen. Dus zelfs wanneer je internet gebruikt om gegevens te delen, moet je zorgen met behulp van integratie dat het enen systeem begrijpt en begrijpt.
+
+Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan het bedrijf worden uitgedrukt en dit moet worden geïnterpreteerd in een gestandaardiseerd bedrijfsproces om de toepassing of zelfs organisaties te doorkruisen. Hiervoor hebben we niet alleen lagen nodig, maar ook een keten.
+
+## De lagen
+
+1) Hostniveau: dit is het niveau waarop een organisatie haar functies heeft geclusterd. Deze functies kunnen geclusterd worden in Kubernetes of in de cloud (Bijvoorbeeld Azure, Amazon AWS, Google Cloud).
+2) Containerniveau: de gestandaardiseerde eenheid voor software die kan worden geïmplementeerd en in een cluster kan worden uitgevoerd
+3) Toepassingsniveau: de eenheid die een bepaald type functie vervult
+4) Informatieniveau: een metadata-model dat vertelt welke soort functie en informatie wordt gedeeld.
+
+Als het bedrijf X nu vraagt: "Mag ik artikelinformatie van bedrijf Y?". Deze vraag dient geïnterpreteerd te worden en vevolgens omgezet naar gestandaardiseerde keten. Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie container zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
+ 
+Het concept wat het dichtst in de buurt komt, is dataflow-programmering, zoals geïmplementeerd door IBM Node-Red of Apache Nifi. In het "infobrain" concept is het doorgeven van informatie echter onafhankelijk van software of organisaties. Het creëert on-the-fly ketens op gestandaardiseerde eenheden.
 
 
 # Het ideaal plaatje
 
-Er is natuurlijk geen ideaal plaatje, omdat die vaak van de use case afhankelijk is en de realiteit weerbarstig is. Toch kan een ideale integratie beter verwezenlijkt worden door de juiste mix van bovengenoemde nieuwe ontwikkelingen. Deze magie wordt het nieuwe normaal.
-
-
-
-
-
+Er is natuurlijk geen ideaal plaatje, omdat die vaak van de use case afhankelijk is en de realiteit weerbarstig is. Toch kan een ideale integratie beter verwezenlijkt worden door de juiste mix van bovengenoemde nieuwe ontwikkelingen. Deze magie wordt dan weer het nieuwe normaal.
