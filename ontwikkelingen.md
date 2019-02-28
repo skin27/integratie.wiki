@@ -14,7 +14,7 @@ In het dierenrijk zijn ze wat dit betreft al verder. Bijen vliegen in zwermen do
 
 Een analogie die al langer in software wordt gebruikt is _lego_. Het laat je met eenvoudige bouwstenen complexe constructies bouwen. Uiteraard beginnend met instructies, maar ten slotte kunnen creatieve gebruikers allerlei eigen constructies bedenken en bouwen. Aan lego blokken zit ook een andere kant. Immers een beperkte set bouwblokken en materialen kan ook beperkend zijn en het is soms lastig te vertalen naar de praktijk. In software wil je bouwblokken die een zekere flexibiliteit bieden en naadloos op elkaar aansluiten.
 
-Een andere analogie die tegenwoordig veel wordt gebruikt zijn containers. Containers ontkoppelen bijvoorbeeld de goederen van het transportmiddel en standaardiseren het formaat. Een container of deze nu op een containerschip, een vrachtwagen of een trein, ze hebben allemaal dezelfde afmetingen. Van de buitenkant weten we niet wat er in zit. In data integratie hebben data formaten al enigszins deze functie. Maar het gangbare voorbeeld binnen software is tegenwoordig natuurlijk [Docker](https://en.wikipedia.org/wiki/Docker_(software)) containers. Docker is een lichtgewicht laag (die in seconden is op te starten), waar in je software componenten plaatst. Het grote voordeel is dat dezelfde Docker container overal werkt, in plaats van 'het werkt wel op mijn computer'. Doordat Docker containers makkelijk zijn aan te maken en te starten, is het niet ongebruikelijk dat er honderden containers in een cluster draaien en met elkaar samenwerken. 
+Een andere analogie die tegenwoordig veel wordt gebruikt zijn containers. Containers ontkoppelen bijvoorbeeld de goederen van het transportmiddel en standaardiseren het formaat. Een container of deze nu op een containerschip, een vrachtwagen of een trein, ze hebben allemaal dezelfde afmetingen. Van de buitenkant weten we niet wat er in zit. In data integratie hebben data formaten al enigszins deze functie. Maar het gangbare voorbeeld binnen software is tegenwoordig natuurlijk [Docker](https://en.wikipedia.org/wiki/Docker_(software)) containers. Docker is een lichtgewicht laag (die in seconden is op te starten), waar in je software componenten plaatst. Het grote voordeel is dat dezelfde Docker container overal werkt, in plaats van 'het werkt op mijn computer'. Doordat Docker containers makkelijk zijn aan te maken en te starten, is het niet ongebruikelijk dat er honderden containers in een cluster draaien en met elkaar samenwerken. 
 
 Het is ook geen wonder dat in analogie met de eerdere analogie van een zwerm bijen een Docker cluster wordt vermarkt onder de term Docker Swarm. Docker is in elk geval een goede basisbouwblok voor integratie. Een integratie module werkt dan als [microservice](https://microservices.io/). Je kan containers hebben die de technische integratie (gateway/brokers) rol vervullen en modules die de functionele integratie rol vervullen (DataFlow/ESB/API). Het idee is dat deze modules in het cluster, zoals Docker Swarm of nog populairder [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) worden opgenomen. 
 
@@ -70,27 +70,27 @@ Er is al lang een beweging van om van monolieten naar kleinere componenten te ga
 
 ## Paketten
 
-Hoe doet het brein dat? Eerst gebruikt het miljarden generieke cellen (neuronen) die met elkaar zijn verbonden via dendrieten en synapsen. Er zijn hersengebieden die gespecialiseerd zijn in het verwerken van bepaalde soorten gedachten en terwijl we denken dat paden worden versterkt. Zou dit ook voor organisaties mogelijk zijn? Kan het bedrijf ogenblikkelijk denken?
+Hoe doet het brein dat? Ten eerste gebruikt het miljarden generieke cellen (neuronen) die met elkaar zijn verbonden via dendrieten en synapsen. Ten tweede zijn er hersengebieden die gespecialiseerd zijn in het verwerken van bepaalde soorten informatie. Ten derde worden door bepaalde gedachte, bepaalde routes in het brein versterkt. Zou dit ook voor organisaties mogelijk zijn? Kan een bedrijf spontaan denken?
 
-Toekomstige technologieën zoals quantum computers, blockchain en AI maken deze informatieverwerking zeker tot realiteit. Maar hoe ver komen we al met de huidige technologieën? Het is goed om aan internet te denken. Het internet is ontworpen als een fouttolerant netwerkprotocol. TCP / IP-gebruik voor deze verschillende lagen:
+Toekomstige technologieën zoals quantum computers, blockchain en AI maken deze informatieverwerking zeker tot realiteit. Maar hoe ver komen we al met de huidige technologieën? Het is goed om aan internet te denken. Het internet is ontworpen als een fault-tolerant netwerkprotocol. TCP/IP gebruikt hiervoor verschillende lagen:
 
 1. De koppelingslaag (de fysieke netwerkapparatuur die wordt gebruikt voor het onderling verbinden van knooppunten en servers)
 2. De internetlaag (verbindt hosts met elkaar op verschillende netwerken)
 3. De transportlaag (zorgt voor alle host-naar-host communicatie)
 4. De applicatielaag (om communicatie tussen applicaties op een netwerk te verzekeren)
 
-Gegevens worden onderverdeeld in kleine pakketten die in de bestemming van de gegevens zijn ingebouwd. Het internet is niet op de hoogte van wat de gegevens betekenen. Dus zelfs wanneer je internet gebruikt om gegevens te delen, moet je zorgen met behulp van integratie dat het enen systeem begrijpt en begrijpt.
+Gegevens worden onderverdeeld in kleine pakketten die op plaats van bestemming weer worden samengevoegd. Het internet is niet op de hoogte van wat de gegevens betekenen. Dus zelfs wanneer je internet gebruikt om gegevens te delen, moet je zorgen met behulp van integratie dat het ene systeem begrijpt het andere begrijpt.
 
 Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan het bedrijf worden uitgedrukt en dit moet worden geïnterpreteerd in een gestandaardiseerd bedrijfsproces om de toepassing of zelfs organisaties te doorkruisen. Hiervoor hebben we niet alleen lagen nodig, maar ook een keten.
 
-## Lagen
+## Lagen en ketens
 
 1) Hostniveau: dit is het niveau waarop een organisatie haar functies heeft geclusterd. Deze functies kunnen geclusterd worden in Kubernetes of in de cloud (Bijvoorbeeld Azure, Amazon AWS, Google Cloud).
 2) Containerniveau: de gestandaardiseerde eenheid voor software die kan worden geïmplementeerd en in een cluster kan worden uitgevoerd
 3) Toepassingsniveau: de eenheid die een bepaald type functie vervult
 4) Informatieniveau: een metadata-model dat vertelt welke soort functie en informatie wordt gedeeld.
 
-Als het bedrijf X nu vraagt: "Mag ik artikelinformatie van bedrijf Y?". Deze vraag dient geïnterpreteerd te worden en vevolgens omgezet naar gestandaardiseerde keten. Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie container zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
+Als het bedrijf X nu vraagt: "Mag ik artikelinformatie van bedrijf Y?". Deze vraag dient geïnterpreteerd te worden en vevolgens omgezet naar een gestandaardiseerde keten. Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie containers zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
  
 Het concept wat het dichtst in de buurt komt, is dataflow-programmering, zoals geïmplementeerd door IBM Node-Red of Apache Nifi. In het "infobrain" concept is het doorgeven van informatie echter onafhankelijk van software of organisaties. Het creëert on-the-fly ketens op gestandaardiseerde eenheden.
 
