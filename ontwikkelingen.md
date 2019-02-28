@@ -55,18 +55,20 @@ Een andere beweging is verdere mate van standaardisatie van data formaten. Denk 
 
 Een volgende stap zou zijn een gestandaardiseerde unit voor data uitwisseling. Een voorbeeld is [RDF](https://nl.wikipedia.org/wiki/Resource_Description_Framework) die als metamodel kan dien voor allerlei. Het voordeel is dan dat als je basis van bijvoorbeeld HL7 in de zorg kent ook de basis van GS1 kent. Naast de inhoudelijke standaardisatie is er ook standaardisatie van identiteit, autorisatie en authenticatie. Een voorbeeld is het afsprakenstelsel iShare. 
 
-#Infobrain
-##Keten van gestandaardiseerde eenheden.
+# Infobrain
+## Keten van gestandaardiseerde eenheden.
 
 Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: welk deel van mijn hersenen gebruik ik, wat het pad is dat mijn gedachten hebben afgelegd en welke zenuwcellen zijn erbij betrokken. Stel je voor dat je dat zou moeten doen. Dat je eerst moet specificeren welke neuronen, synapsen en dendrides deel uitmaken van één gedachte. Bedenk dat een brein gemiddeld 100 miljard neuronen heeft. Dit zou betekenen:
 
-a) Een gedachte zou veel tijd kosten om te specificeren
-b) We hebben minder tijd om na te denken
-c) Het denken zou moeilijk zijn om te veranderen
+1. Een gedachte zou veel tijd kosten om te specificeren
+2. We hebben minder tijd om na te denken
+3. Het denken zou moeilijk zijn om te veranderen
 
 Dit is natuurlijk heel onnatuurlijk, maar dit is precies het geval voor bedrijfsprocessen. Bedrijfsprocessen zijn erg statisch. Managers, bedrijfsanalisten, architecten, procesontwerpers en integratie specialisten proberen de stukken te maken om processen te bouwen. Vervolgens verbinden ontwikkelaars, systeemingenieurs, integratiespecialisten en beheerders deze tot één bedrijfsproces.
 
 Er is al lang een beweging van om van monolieten naar kleinere componenten te gaan die in de loop van de tijd kunnen evolueren. Denk aan low-code technieken, integratiemodules, containers, microservices, API's enzovoorts. Componenten die bedrijven als Amazon en Netflix al intensief gebruiken om te reageren op veranderingen in de markt. Op het niveau van breinprocessen is er echter nog geen één.
+
+## Paketten
 
 Hoe doet het brein dat? Eerst gebruikt het miljarden generieke cellen (neuronen) die met elkaar zijn verbonden via dendrieten en synapsen. Er zijn hersengebieden die gespecialiseerd zijn in het verwerken van bepaalde soorten gedachten en terwijl we denken dat paden worden versterkt. Zou dit ook voor organisaties mogelijk zijn? Kan het bedrijf ogenblikkelijk denken?
 
@@ -81,7 +83,7 @@ Gegevens worden onderverdeeld in kleine pakketten die in de bestemming van de ge
 
 Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan het bedrijf worden uitgedrukt en dit moet worden geïnterpreteerd in een gestandaardiseerd bedrijfsproces om de toepassing of zelfs organisaties te doorkruisen. Hiervoor hebben we niet alleen lagen nodig, maar ook een keten.
 
-## De lagen
+## Lagen
 
 1) Hostniveau: dit is het niveau waarop een organisatie haar functies heeft geclusterd. Deze functies kunnen geclusterd worden in Kubernetes of in de cloud (Bijvoorbeeld Azure, Amazon AWS, Google Cloud).
 2) Containerniveau: de gestandaardiseerde eenheid voor software die kan worden geïmplementeerd en in een cluster kan worden uitgevoerd
