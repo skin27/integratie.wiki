@@ -86,7 +86,7 @@ Omdat elke applicatie uniek is met eigen technologie, is het vrijwel onmogelijk 
 
 **3. Afhankelijkheid** 
 
-Bedrijven maken tegenwoordig gebruik van applicaties on premisse. Daarnaast draaien er applicaties in de cloud en zijn ze verbonden met externe applicaties. De ene applicatie kan sneller data verwerken als de andere. Ook kan een applicatie tijdens offline zijn. Koppel je direct, dan zijn de gevolgen ook direct zichtbaar.
+Bedrijven maken tegenwoordig gebruik van applicaties on premisse. Daarnaast draaien er applicaties in de cloud en zijn ze verbonden met externe applicaties. De ene applicatie kan sneller data verwerken als de andere. Ook kan een applicatie tijdelijk offline zijn. Koppel je direct, dan zijn de gevolgen ook direct zichtbaar.
 
 **4. Schaalbaarheid**
 
