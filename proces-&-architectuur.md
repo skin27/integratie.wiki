@@ -46,6 +46,29 @@ Om een data interface goed te implementeren is vaak handig een checklist te gebr
 * Wat voor data format wordt gebruikt (CSV, XML)
 * Is er een validatie schema voor het data format?
 
+# Design
+
+Op basis van de requirement vanuit de checklist kan er een ontwerp van de data interface gemaakt worden. Een goed design volgt een aantal vaste elementen, zodat het ontwerp tegelijkertijd de documentatie vormt. In basis staat hier een bericht centraal.
+
+1. Bericht
+
+Functionele beschrijving van het bericht
+
+2. Producer 
+
+Beschrijving van de producers en protocollen die zij gebruiken
+
+Connectiviteit van één of meerdere bronapplicatie
+
+
+3. Proces
+
+De processtappen voor de verwerking van het bericht. Daarnaast ook wel software modules/containers/groepen de verwerking doorvoeren.
+
+4. Consumer
+
+Beschijving van de doelapplicaties (consumers) en de protocollen die ze gebruiken.
+
 
 # Fases
 
@@ -114,7 +137,26 @@ De taken in releaseproces zoals versiebeheer, releases, tailoren en deployen hor
 
 Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren van releases. Het aankondigen geeft aan dat wanneer de release plaats vind en welke systemen er worden geraakt. Het toetsen gebeurt meestal door specialisten in bijvoorbeeld een Change Management/Advisory Board om de impact te bepalen en de afstemming met andere wijzigingen. Het publiceren geeft meestal aan dat de wijziging actief is en link naar de documentatie.
 
-#Architectuur
+
+# Architectuur
+
+"The world is (more and more) connected." is phrase die tegenwoordig vaak voorbij komt. De vraag hoe deze is connected is een architectuur vraag. Ook de vraag hoe met steeds meer verbindingen om gaan is een vraag van architectuur.
+
+Voordat we overgaan op de verschillende architectuuroplossingen gaan we eerst terug in de tijd. Gegevensoverdracht heeft al vroeg in de ontwikkeling van computers plaatsgevonden. Al in het begin van de jaren 60 onderzochten wetenschappers manier om computers met elkaar te laten communiceren. Meeste in oogspringende project was [ARPANET](https://en.wikipedia.org/wiki/ARPANET), waar het internet met email (1971) en FTP (1973) uit zijn voortgekomen. De ontwikkelingen richten zich echter nog erg op netwerken. Andere ontwikkelingenen waren opkomst besturingsystemen (Unix, DoS, OS400), databases (Oracle) en programmeertalen.
+
+Op basis van deze technologieën begonnen bedrijven applicaties te bouwen op mainframes. Er was vaak nog geen standaardapplicaties beschikbaar, dus bedrijven bouwen alles in een grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien.  In de jaren negentig begonnen op bepaalde gebieden standaardapplicaties te ontstaan. Zo kochten bedrijven steeds meer externe appliaties. Niet alleen meer applicaties, maar ook meerdere protocollen en programmeertalen doken op. Met behulp van database links, scripting en adapters werden de meeste applicaties rechtstreeks aan elkaar gekoppeld. Deze vormden een brug tussen de applicaties.
+
+Met steeds meer applicaties ontstond er een applicatielandschap. Voor organisaties was het wel van belang dat de verschillende applicaties in landschap als één geheel werken. Hierin zie een belangrijke stap naar data integratie. Data die niet door rechtstreekse bruggen, maar de transport en infrastructuur met elkaar wordt verbonden. Zoals er veel verkeersmiddelen (boot, vliegtuig, auto, vrachtwagen) en infrastructuur (wegen, spoorlijnen, vliegvelden) zo ontstonden er ook data integratie concepten en oplossingen.
+
+Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die één functionaliteit of business rule kunnen uitvoeren. De reden hierachter is simpel de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen, herbruikbaar en schaalbaar zijn.
+
+
+
+
+
+
+
+
 
 
 [next](https://github.com/skin27/integratie/wiki/ontwikkelingen)
