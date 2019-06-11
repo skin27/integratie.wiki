@@ -380,4 +380,4 @@ De verwarring met ESB komt vaak ook omdat er voor API management tools/gateways 
 > Logically the API Gateway is not a replacement for an ESB but rather an enhancement for a service oriented architecture. [differences-between-api-gateways-and-esbs](http://softwareengineering.stackexchange.com/questions/264280/differences-between-api-gateways-and-esbs)
  
 
-[next](https://github.com/skin27/integratie/wiki/proces)
+[next](https://github.com/skin27/integratie/wiki/proces-&-architectuur)
