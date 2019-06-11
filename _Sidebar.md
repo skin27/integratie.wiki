@@ -2,7 +2,7 @@
 * [Deel 1: Integratie](https://github.com/skin27/integratie/wiki/integratie)
 * [Deel 2: Concepten](https://github.com/skin27/integratie/wiki/concepten)
 * [Deel 3: Componenten](https://github.com/skin27/integratie/wiki/componenten)
-* [Deel 4: Proces & Architectuur](https://github.com/skin27/integratie/wiki/proces)
+* [Deel 4: Proces & Architectuur](https://github.com/skin27/integratie/wiki/proces-&-architectuur)
 * [Deel 5: Ontwikkelingen](https://github.com/skin27/integratie/wiki/ontwikkelingen)
 * [Afkortingen](https://github.com/skin27/integratie/wiki/afkortingen)
 * [Links](https://github.com/skin27/integratie/wiki/links)
