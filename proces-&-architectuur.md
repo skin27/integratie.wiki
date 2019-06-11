@@ -148,9 +148,21 @@ Op basis van deze technologieën begonnen bedrijven applicaties te bouwen op mai
 
 Met steeds meer applicaties ontstond er een applicatielandschap. Voor organisaties was het wel van belang dat de verschillende applicaties in landschap als één geheel werken. Hierin zie een belangrijke stap naar data integratie. Data die niet door rechtstreekse bruggen, maar de transport en infrastructuur met elkaar wordt verbonden. Zoals er veel verkeersmiddelen (boot, vliegtuig, auto, vrachtwagen) en infrastructuur (wegen, spoorlijnen, vliegvelden) zo ontstonden er ook data integratie concepten en oplossingen.
 
-Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die één functionaliteit of business rule kunnen uitvoeren. De reden hierachter is simpel de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen, herbruikbaar en schaalbaar zijn.
+Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die één functionaliteit of business rule kunnen uitvoeren. De reden hierachter is simpel de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen. De interfaces dienen overzichtelijk, herbruikbaar en schaalbaar zijn.
 
+## EAI
 
+EAI (Enterprise application integration) is concept waarbij point-to-point koppelingen vervangen worden door middleware. Allereerst beperk je daarmee het aantal verbinden:
+
+"If integration is applied without following a structured EAI approach, point-to-point connections grow across an organization. Dependencies are added on an impromptu basis, resulting in a complex structure that is difficult to maintain. This is commonly referred to as spaghetti, an allusion to the programming equivalent of spaghetti code. For example:
+
+The number of connections needed to have fully meshed point-to-point connections, with n points, is given by ( n 2 ) = n ( n − 1 ) 2 {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} (see binomial coefficient). Thus, for ten applications to be fully integrated point-to-point, 10 × 9 2 = 45 {\displaystyle {\tfrac {10\times 9}{2}}=45} {\displaystyle {\tfrac {10\times 9}{2}}=45} point-to-point connections are needed."
+
+EAI zorgt dat iedere applicatie van de juiste data wordt voorzien. De data is zo consistent en er hoeft niet telkens een aparte interface wordt opgesteld. Door middleware is het duidelijk hoe de data loopt. Toch is implementatie lastig omdat je centrale project management en coördinatie van alle data integratie moet doen. Ook leidt deze stijl tot het rondsturen van veel kopieën van je data.
+
+## SOA
+
+## Microservices
 
 
 
