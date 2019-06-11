@@ -162,7 +162,15 @@ EAI zorgt dat iedere applicatie van de juiste data wordt voorzien. De data is zo
 
 ## SOA
 
+In de architectuurstijl SOA, service-orientated architecture, draait zoals de naam als zegt alles om services. Services, zijn software modules, die zoveel mogelijk onafhankelijk en los staan andere software. Omdat ze meestal beschikbaar zijn via netwerken, zoals internet, spreekt men meestal over web services. Elke web service heeft een definitie van de data interface hoe deze moet worden aangeroepen. In tegenstelling tot EAI gaat het niet om het synchroniseren van data, maar meer om het opvragen en verwerken van data.
+
+Vaak zijn de uitleggen over SOA nogal technisch. Laten van ons voorbeeld uitgaan van de banketbakkerij. Anneke heeft verschillende banketbakkers in dienst. In SOA, ga je er van uit dat ze elkaar haten. Anneke laat ze daarom alleen het hoog nodige communiceren en geeft elke banketbakkerij een eigen rol. Een bakker maakt het deeg, een bakker maakt het beslag, een bakker maakt taarten en andere maakt de versiering. Anneke geeft tegen de deegmaker aan dat hij deeg moet maken en ergens neer zetten, de beslag maker doet dit ook. De taartmaker neemt dit als input voor de taart en zet deze ergens neer. De laatste bakker krijgt de hele taart en versiert deze alvorens deze in de vitrine te leggen.
+
+In het voorbeeld zagen we dat de elke banketbakker zijn eigen taak had met duidelijke procedure waar het input en output moest zetten. Een service in SOA is ook een op zich zelf staande module. Voordeel van het concept is dat je service kan herbruiken. Je kan het deeg ook herbruiken voor gebak of brood bijvoorbeeld. Je moet alleen weten waar de deeg staat (de interface definitie, de service is zelf een black-box) en dat niet strikts met elkaar verbonden zijn (de koks weten niet wat de andere doen). Amazon AWS (Amazon Web Services) zijn een bekende implementatie van dit principe. Toch zijn er ook veel implementaties mislukt, omdat niet het hele applicatielandschap hier op aan sloot en de service orkestratie snel complex werden. Vaak werd deze in een ESB laag boven op de services/applicaties gezet.
+ 
 ## Microservices
+
+Microservices borduurt voort op de SOA architectuurstijl. Het maakt daarbij expliciet niet gebruik van een ESB laag, maar gaat uit van standaard netwerkprotocollen (HTTP/REST)
 
 
 
