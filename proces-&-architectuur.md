@@ -1,17 +1,74 @@
-Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. Hier zit een business in vindt Anneke. Ze trekt de stoute schoenen en begint een bakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
+Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. "Hier zit een business in", denkt Anneke. Ze trekt de stoute schoenen en begint een eigen banketbakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
 
-Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te halen. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze.
+Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te trekken. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze.
 
-De processen voor data integratie hebben dezelfde functie. Je kunt een middleware software kopen, maar dit garandeert nog niet dat het werkt. De processen die hier bij betrokken zijn gangbare processen in IT, zoals:
+Kortom een banketbakkerij moet ingericht worden en de processen vastgesteld. Grote data integratie projecten hebben dezelfde voorwaarden, namelijk requirements, processen en architectuur. Je kunt integratie software kopen, maar dit garandeert nog niet dat het voldoet aan eisen en wensen van de klant. 
 
-* Incident proces
-* Problem proces
-* Change proces
-* Release proces
-* Continuous Improvement proces
-* Application lifecycle management proces
+# Requirements
 
-# Checklist voor aanvraag van een data interface
+Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheiden meestal tussen de implementatie van integratie software en data interfaces gebouwd met de software. Belangrijkste is hier af te stemmen met de klant en verwachtingen helder krijgen.
+
+## Checklist implementatie
+
+_Huidige situatie:_
+
+* Welke informatiestromen zijn er nu tussen de verschillende systemen (diagram?)
+  * Is er een diagram van de infrastructuur en netwerk?
+  * Welke aanbevelingen zijn er met betrekking tot het netwerk / infrastructuur?
+  * Welke informatiestromen zijn gewenst (bijvoorbeeld masterdata / studenten registratie)?
+  * Is er documentatie beschikbaar?
+  * Welke software wordt er nu gebruikt.
+* Architectuur richtlijnen
+  * Stijl (EAI/SOA/Microservices)
+  * Push/pull
+  * Batch/Scheduled of Event-Driven/Real-time
+  * Synchrone of asynchrone communicatie
+  * Standaard van gebruikte protocollen 
+  * Standaard voor gebruikte data formaat
+  * Canoniek datamodel
+* Bedrijfsprocessen
+* Welke processen zijn er
+* Hoe zijn / kunnen deze worden geautomatiseerd
+* Welke inzichten zijn gewenst met betrekking tot tracking / tracing
+* Integratie omgeving
+  * Koppelingen
+  * Analyse van het aantal / complexiteit
+  * Type transformaties
+  * Technische implementatie en verbeteringen (eventueel introductie van een Canonical formaat)
+  * Toekomstige koppelingen
+* Technische Kennis
+  * Welke kennis is aanwezig?
+  * Welke kennis is gewenst?
+  * Hoe ziet de invulling van begeleiding er uit
+  * Voorstel voor kennis verbetering
+
+_Nieuwe situatie:_
+
+* Wat is je rol/verantwoordelijkheid van het systeem (wat versta je onder integratie)?
+  * Hoe moet deze data worden beveiligd of worden geautoriseerd?
+  * Hoe wordt er met beveiliging omgegaan?
+  * Welke security mogelijkheden biedt het systeem?
+  * Hoe gevoelig is het systeem?
+  * Hoe kan worden omgegaan met autorisaties en wijzigingen hierop?
+  * Kan er een vorm van single-sign on worden gebruikt?
+* Is het wenselijk een BI / Datawarehouse systeem te hebben, hoe moet dit worden ontsloten
+* Wat zijn de aantal berichten nu en toekomst
+* Welke hardware/Cloud?
+* Wat zijn de specificaties van het systeem?
+   * Hardware
+   * Software
+   * OTAP
+   * Availibility
+* Performance eisen (real time/near real time)
+   * Exception handling / logging
+   * Monitoring / beheer
+   * Testing
+   * Continouos Delivery (Release/Deployment)
+
+* Wat is de gewenste situatie/roadmap voor de implementatie?
+ 
+
+## Checklist data interface
 
 Bij integratie is alleen van belang met het volgende rekening te houden:
 
@@ -20,7 +77,7 @@ Bij integratie is alleen van belang met het volgende rekening te houden:
 
 Om een data interface goed te implementeren is vaak handig een checklist te gebruik voor de versturende (producer) en ontvangende (consumer) van de data
 
-## Checklist Producer
+_Producer_
 
 * Zijn er één of meerdere systemen die bron van data zijn (de producers)
 * Hoe heet het systeem? (applicatie, datawarehouse, server, url)
@@ -33,7 +90,7 @@ Om een data interface goed te implementeren is vaak handig een checklist te gebr
 * Wat voor data format wordt gebruikt (CSV, XML)
 * Is er een validatie schema voor het data format?
 
-## Checklist Consumer
+_Consumer_
 
 * Zijn er één of meerdere systemen die doelvan data zijn (de producers)
 * Hoe heet het systeem? (applicatie, datawarehouse, server, url)
@@ -59,7 +116,6 @@ Functionele beschrijving van het bericht
 Beschrijving van de producers en protocollen die zij gebruiken
 
 Connectiviteit van één of meerdere bronapplicatie
-
 
 3. Proces
 
@@ -94,8 +150,20 @@ In de uitbreidingsfase wordt op de bestaande platform verder gebouwd. Een extra 
 
 De laatste fase is als het integratieplatform niet meer gebruikt wordt. Het kan zijn dat er nieuwe integratiecomponenten worden ingezet, een nieuwe architectuurstijl of een ander platform. Vaak zie dat er per databericht over wordt geschakeld.
 
+# Processen
 
-# Releaseproces
+De belangrijkste processen van integratie::
+
+* Incident proces
+* Problem proces
+* Change proces
+* Release proces
+* Continuous Improvement proces
+* Application lifecycle management proces
+
+Incident/Problem/Change proces zijn niet anders voor integratie als voor andere software. Incident herstelt verstoringen, problem lost structurele fouten/verstoringen op en change begeleid wijzigingen. Het releaseproces beschrijven we wat uitgebreider.
+
+## Releaseproces
 
 In het begin was makkelijk. Anneke bakte gewoon de taart en gaf die aan iemand. Piece of cake. Bij grote aantallen dien je leveranciers, medewerkers en klanten op elkaar af te stemmen. Ze moet goed inzicht hebben in welke fase wat gebeurd. Zomaar aan de slag te gaan is een recept voor mislukking. 
 
@@ -103,7 +171,7 @@ Bedrijven hebben vaak een groot applicatielandschap, waar overal in projecten en
 
 Het releaseproces zorgt er voor dat de code door alle verschillende fases gaat, dat in elke fase precies weet wie welke code heeft gemaakt en uitgerold.
 
-## OTAP
+### OTAP
 
 Rechtstreeks in productie interfaces aanpassen is iets wat in elk bedrijf gebeurd. Hoe groter en complexer de omgeving, hoe meer de behoefte is gefaseerd en stapsgewijs te werk te gaan. Meestal wordt er gestart met een aparte ontwikkelomgeving. Zodra er ketentesten plaatsen vinden dan wordt er vaak een aparte testomgeving en voor gebruikerstesten een acceptatieomgeving. Laatste is meestal gelijk aan productie.
 
@@ -111,29 +179,29 @@ De gangbare acroniem is hier OTAP straat (Ontwikkel, Test, Acceptatie, Productie
 
 Een goed ingerichte OTAP-straat is het halve werk. Het voorkomt issues in productie, daar waar klanten, medewerkers of beheer direct last van hebben. Het voorkomt daar veel ergernissen en kosten. Toch is een goed ingerichte OTAP-straat vanuit integratie-perspectief lastig. Vaak zie je daar er binnen applicaties verschil bestaan. Zo heeft de ene applicatie wel een acceptatieomgeving en de andere niet. Of is de rol verschillend. In dit geval zijn ketentesten lastig op te zetten.
 
-## Versiebeheer
+### Versiebeheer
 
 Versiebeheer of versioning houdt alle wijzigingen van alle code (tekstbestanden) bij. Er zijn hier twee smaken te vinden, namelijk centraal of decentraal. Bij centraal wordt de code centraal opgeslagen code wordt geupload/gedownload van een naar de server. Bekendste voorbeeld is [Subversion](https://subversion.apache.org/) (SVN). Bij decentrale versiebeheer heeft ieder een volledige kopie van de code en is er dus geen centrale server nodig. Bekendste voorbeeld is [GIT](https://git-scm.com/).
 
 Over het algemeen verschilt het versiebeheer niet zozeer van applicatieontwikkeling. Wel zie dat applicatieontwikkeling vaak een applicatie in één project is ondergebracht, terwijl bij interfaces vaak meerdere projecten (tientallen) worden gebruikt.
 
-## Releases
+### Releases
 
 De code moet uiteindelijk samengesteld worden, zodat ze kunnen worden uitgerold op een OTAP omgeving. Bij applicatieontwikkeling wordt dan broncode omgezet naar binaire code. Vaak is dit voor integratie tools of platforms niet nodig, omdat ze al op een hoger niveau opereren. Een samenstelling van de tekstbestanden is dan vaak genoeg.
 
-## Tailoring
+### Tailoring
 
 Een issue dat met name voor de connectiviteit speelt is dat sommige parameter verschillen per omgeving. Op test zullen de berichten bijvoorbeeld naar een andere URL worden gestuurd dan op productie. Uiteraard mag dit niet omgedraaid worden. Om voor de juiste omgeving de juiste parameters te kiezen wordt gebruik gemaakt van tailoring. De broncode wordt tailor-made gemaakt voor een specifieke omgeving in de OTAP-straat. 
 
-## Deployment
+### Deployment
 
 Dit bevat de daadwerkelijk installatie van de release op een specifieke omgeving in de OTAP-straat.
 
-## Build programming languages
+### Build programming languages
 
 De taken in releaseproces zoals versiebeheer, releases, tailoren en deployen horen bij elkaar. Tegenwoordig zijn er meerdere Domain-Specifieke programmeertalen ([DSL](https://en.wikipedia.org/wiki/Domain-specific_language)) die zich op deze taken richten. Meest gangbare zijn [Ant](https://ant.apache.org/), [Maven](https://maven.apache.org/) en [Gradle](https://gradle.org/).
 
-## Communication
+### Communicatie
 
 Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren van releases. Het aankondigen geeft aan dat wanneer de release plaats vind en welke systemen er worden geraakt. Het toetsen gebeurt meestal door specialisten in bijvoorbeeld een Change Management/Advisory Board om de impact te bepalen en de afstemming met andere wijzigingen. Het publiceren geeft meestal aan dat de wijziging actief is en link naar de documentatie.
 
@@ -143,6 +211,8 @@ Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren va
 "The world is (more and more) connected." is phrase die tegenwoordig vaak voorbij komt. De vraag hoe deze is connected is een architectuur vraag. Ook de vraag hoe met steeds meer verbindingen om gaan is een vraag van architectuur.
 
 Voordat we overgaan op de verschillende architectuuroplossingen gaan we eerst terug in de tijd. Gegevensoverdracht heeft al vroeg in de ontwikkeling van computers plaatsgevonden. Al in het begin van de jaren 60 onderzochten wetenschappers manier om computers met elkaar te laten communiceren. Meeste in oogspringende project was [ARPANET](https://en.wikipedia.org/wiki/ARPANET), waar het internet met email (1971) en FTP (1973) uit zijn voortgekomen. De ontwikkelingen richten zich echter nog erg op netwerken. Andere ontwikkelingenen waren opkomst besturingsystemen (Unix, DoS, OS400), databases (Oracle) en programmeertalen.
+
+## Monolitisch
 
 Op basis van deze technologieën begonnen bedrijven applicaties te bouwen op mainframes. Er was vaak nog geen standaardapplicaties beschikbaar, dus bedrijven bouwen alles in een grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien.  In de jaren negentig begonnen op bepaalde gebieden standaardapplicaties te ontstaan. Zo kochten bedrijven steeds meer externe appliaties. Niet alleen meer applicaties, maar ook meerdere protocollen en programmeertalen doken op. Met behulp van database links, scripting en adapters werden de meeste applicaties rechtstreeks aan elkaar gekoppeld. Deze vormden een brug tussen de applicaties.
 
@@ -170,7 +240,28 @@ In het voorbeeld zagen we dat de elke banketbakker zijn eigen taak had met duide
  
 ## Microservices
 
-Microservices borduurt voort op de SOA architectuurstijl. Het maakt daarbij expliciet niet gebruik van een ESB laag, maar gaat uit van standaard netwerkprotocollen (HTTP/REST)
+Microservices borduurt voort op de SOA architectuurstijl. Het maakt daarbij expliciet niet gebruik van een ESB laag, maar gaat uit van standaard netwerkprotocollen (HTTP) die door middel van (REST) API met elkaar communiceren. De onderliggende technologie (programmeertaal/database) is gericht op de functie van de applicatie, technologietrends en kennis en wensen van het implementatieteam.
+
+Elke microservice heeft 1 of enkele business functies. Doel is net als bij SOA dat de module onderhoudbaar en testbaar is. Elke module kan (meestal in een container) zelfstandig deployed worden. Veelal is de nieuwe microservice via een service registry beschikbaar voor gebruik. 
+
+Doordat elke microservices beperkte business functionaliteit, is het al snel dat er heel veel microservices nodig. De deployment, versiebeheer en registratie van nieuwe en gewijzigde services alsmede afhankelijkheden tussen services kan een microservice omgeving zeer complet maken.
+
+## Andere architectuurstijlen
+
+* Remote calls
+ * RPC (Remote Procedure Calls)
+ * CORBA (Common Object Request Broker Architecture). Een standaard voor data intergratie tussen gedistribueerde systemen. De client roept hier objecten aan bij een remote server (in plaats van procedures). De CORBA standaard is gedefinieerd door OMG.
+* MFT (Managed File Transfer)
+* EDA (Event Driven Architecture)
+ * Reactive: Stijl die van responsieve applicaties uit gaat. Als er een wijzing in een applicatie is dan start er een dataflow. Deze dataflow kan weer andere starten. Alle dataflows (ook wel event streams) verwerken data assychroon.
+[Reactive manifest](https://www.reactivemanifesto.org/)
+
+
+## Hybride
+
+In de praktijk zie je veelal een mix tussen verschillende architectuurstijlen. De oorzaak is dat steeds een andere stijl geïmplementeerd is, verschillende technologieën en use cases. De praktijk is dan een combinatie tussen architectuurstijlen, on premisse/cloud, push/pull, synchroon/asynchoon enzovoorts. 
+
+
 
 
 
