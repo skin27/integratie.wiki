@@ -1,12 +1,12 @@
 Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. "Hier zit business in", denkt Anneke. Ze trekt de stoute schoenen en begint een eigen banketbakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
 
-Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te trekken. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze.
+Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te trekken. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze. Kortom een banketbakkerij moet ingericht worden en de processen vastgesteld. 
 
-Kortom een banketbakkerij moet ingericht worden en de processen vastgesteld. Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn. Hiervoor zijn requirements, faseringen, processen en architectuur van belang. Je kunt namelijk integratie software kopen, maar dit garandeert nog niet dat het voldoet aan de eisen en wensen van de klant. Als deze zaken niet op orde zijn, eerder het tegenovergestelde. 
+Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn. Hiervoor zijn requirements, faseringen, processen en architectuur van belang. Je kunt namelijk integratie software kopen, maar dit garandeert nog niet dat het voldoet aan de eisen en wensen van de klant. Als deze zaken niet op orde zijn, eerder het tegenovergestelde...
 
 # Requirements
 
-Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop de software. Belangrijkste is de verwachtingen van de klant helder krijgen.
+Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop de software. Belangrijk is de verwachtingen van de klant helder krijgen.
 
 ## Checklist implementatie
 
@@ -208,54 +208,60 @@ Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren va
 
 # Architectuur
 
-"The world is (more and more) connected." is phrase die tegenwoordig vaak voorbij komt. De vraag hoe deze is connected is een architectuur vraag. Ook de vraag hoe met steeds meer verbindingen om gaan is een vraag van architectuur.
+"The world is (more and more) connected." is uitdrukking die tegenwoordig vaak voorbij komt. De vraag hoe deze wereld verbonden is een architectuur vraag. Ook de vraag hoe met steeds meer verbindingen om gaan is een vraag van architectuur.
 
 Voordat we overgaan op de verschillende architectuuroplossingen gaan we eerst terug in de tijd. Gegevensoverdracht heeft al vroeg in de ontwikkeling van computers plaatsgevonden. Al in het begin van de jaren 60 onderzochten wetenschappers manier om computers met elkaar te laten communiceren. Meeste in oogspringende project was [ARPANET](https://en.wikipedia.org/wiki/ARPANET), waar het internet met email (1971) en FTP (1973) uit zijn voortgekomen. De ontwikkelingen richten zich echter nog erg op netwerken. Andere ontwikkelingenen waren opkomst besturingsystemen (Unix, DoS, OS400), databases (Oracle) en programmeertalen.
 
-## Monolitisch
 
-Op basis van deze technologieën begonnen bedrijven applicaties te bouwen op mainframes. Er was vaak nog geen standaardapplicaties beschikbaar, dus bedrijven bouwen alles in een grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien.  In de jaren negentig begonnen op bepaalde gebieden standaardapplicaties te ontstaan. Zo kochten bedrijven steeds meer externe appliaties. Niet alleen meer applicaties, maar ook meerdere protocollen en programmeertalen doken op. Met behulp van database links, scripting en adapters werden de meeste applicaties rechtstreeks aan elkaar gekoppeld. Deze vormden een brug tussen de applicaties.
+## Monolithisch
 
-Met steeds meer applicaties ontstond er een applicatielandschap. Voor organisaties was het wel van belang dat de verschillende applicaties in landschap als één geheel werken. Hierin zie een belangrijke stap naar data integratie. Data die niet door rechtstreekse bruggen, maar de transport en infrastructuur met elkaar wordt verbonden. Zoals er veel verkeersmiddelen (boot, vliegtuig, auto, vrachtwagen) en infrastructuur (wegen, spoorlijnen, vliegvelden) zo ontstonden er ook data integratie concepten en oplossingen.
+Deze technologieën vormde de basis voor het bouwen van mainframe applicaties. Veelal worden hier monolithische architectuur wordt gebruikt. Er waren vaak nog geen standaardapplicaties beschikbaar, dus bedrijven bouwen alles in een grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien.  In de jaren negentig begonnen op bepaalde gebieden standaardapplicaties te ontstaan. Zo kochten bedrijven steeds meer externe applicaties. Niet alleen meer applicaties, maar ook meerdere protocollen en programmeertalen doken op. Met behulp van database links, scripting en adapters werden de meeste applicaties rechtstreeks aan elkaar gekoppeld. Deze vormden een brug tussen de applicaties.
 
-Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die één functionaliteit of business rule kunnen uitvoeren. De reden hierachter is simpel de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen. De interfaces dienen overzichtelijk, herbruikbaar en schaalbaar zijn.
+Monolithische architectuur wil zoveel dat zoveel mogelijk componenten bij elkaar worden geplaatst. Zolang er één code base is dit een uniforme wijze om je functionaliteit te bundelen. Zoals in het voorbeeld zie je dat het als snel meerdere monolithische applicaties zijn die data via direct koppelingen met elkaar uitwisselen.
+
 
 ## EAI
 
-EAI (Enterprise application integration) is concept waarbij point-to-point koppelingen vervangen worden door middleware. Allereerst beperk je daarmee het aantal verbinden:
+Met steeds meer applicaties ontstaat er een applicatielandschap. Voor organisaties is het van belang dat de verschillende applicaties in landschap als één geheel werken. Hierin zie een belangrijke stap naar data integratie. Data die niet door rechtstreekse bruggen, maar de transport en infrastructuur met elkaar wordt verbonden. Zoals er veel verkeersmiddelen (boot, vliegtuig, auto, vrachtwagen) en infrastructuur (wegen, spoorlijnen, vliegvelden) zo ontstonden er ook data integratie concepten en oplossingen.
 
-"If integration is applied without following a structured EAI approach, point-to-point connections grow across an organization. Dependencies are added on an impromptu basis, resulting in a complex structure that is difficult to maintain. This is commonly referred to as spaghetti, an allusion to the programming equivalent of spaghetti code. For example:
+EAI (Enterprise application integration) is concept waarbij point-to-point koppelingen vervangen worden door middleware. Allereerst beperk je daarmee het aantal mogelijke koppelingen:
 
-The number of connections needed to have fully meshed point-to-point connections, with n points, is given by ( n 2 ) = n ( n − 1 ) 2 {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} (see binomial coefficient). Thus, for ten applications to be fully integrated point-to-point, 10 × 9 2 = 45 {\displaystyle {\tfrac {10\times 9}{2}}=45} {\displaystyle {\tfrac {10\times 9}{2}}=45} point-to-point connections are needed."
+> If integration is applied without following a structured EAI approach, point-to-point connections grow across an organization. Dependencies are added on an impromptu basis, resulting in a complex structure that is difficult to maintain. This is commonly referred to as spaghetti, an allusion to the programming equivalent of spaghetti code. For example:
+
+> The number of connections needed to have fully meshed point-to-point connections, with n points, is given by ( n 2 ) = n ( n − 1 ) 2 {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} {\displaystyle {\tbinom {n}{2}}={\tfrac {n(n-1)}{2}}} (see binomial coefficient). Thus, for ten applications to be fully integrated point-to-point, 10 × 9 2 = 45 {\displaystyle {\tfrac {10\times 9}{2}}=45} {\displaystyle {\tfrac {10\times 9}{2}}=45} point-to-point connections are needed.
 
 EAI zorgt dat iedere applicatie van de juiste data wordt voorzien. De data is zo consistent en er hoeft niet telkens een aparte interface wordt opgesteld. Door middleware is het duidelijk hoe de data loopt. Toch is implementatie lastig omdat je centrale project management en coördinatie van alle data integratie moet doen. Ook leidt deze stijl tot het rondsturen van veel kopieën van je data.
 
 ## SOA
 
+Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die slechts één functionaliteit of business rule uitvoeren. De reden hierachter is simpel de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen. De interfaces dienen overzichtelijk, herbruikbaar en schaalbaar zijn.
+
 In de architectuurstijl SOA, service-orientated architecture, draait zoals de naam als zegt alles om services. Services, zijn software modules, die zoveel mogelijk onafhankelijk en los staan andere software. Omdat ze meestal beschikbaar zijn via netwerken, zoals internet, spreekt men meestal over web services. Elke web service heeft een definitie van de data interface hoe deze moet worden aangeroepen. In tegenstelling tot EAI gaat het niet om het synchroniseren van data, maar meer om het opvragen en verwerken van data.
 
-Vaak zijn de uitleggen over SOA nogal technisch. Laten van ons voorbeeld uitgaan van de banketbakkerij. Anneke heeft verschillende banketbakkers in dienst. In SOA, ga je er van uit dat ze elkaar haten. Anneke laat ze daarom alleen het hoog nodige communiceren en geeft elke banketbakkerij een eigen rol. Een bakker maakt het deeg, een bakker maakt het beslag, een bakker maakt taarten en andere maakt de versiering. Anneke geeft tegen de deegmaker aan dat hij deeg moet maken en ergens neer zetten, de beslag maker doet dit ook. De taartmaker neemt dit als input voor de taart en zet deze ergens neer. De laatste bakker krijgt de hele taart en versiert deze alvorens deze in de vitrine te leggen.
+Vaak zijn de uitleggen over SOA nogal technisch. Laten van ons voorbeeld uitgaan van de banketbakkerij. Anneke heeft verschillende banketbakkers in dienst. In SOA, ga je er van dat die bakkers niet collegiaal zijn. Anneke laat ze daarom alleen het hoog nodige communiceren en geeft elke banketbakkerij een eigen rol. Eén bakker maakt het deeg, één bakker maakt het beslag, één bakker maakt taarten en de laatste maakt de versiering. Anneke geeft tegen de deegmaker aan dat hij deeg moet maken en ergens neer zetten, de beslag maker doet dit ook. De taartmaker neemt dit als input voor de taart en zet deze ergens neer. De laatste bakker krijgt de hele taart en versiert deze alvorens deze in de vitrine te leggen.
 
-In het voorbeeld zagen we dat de elke banketbakker zijn eigen taak had met duidelijke procedure waar het input en output moest zetten. Een service in SOA is ook een op zich zelf staande module. Voordeel van het concept is dat je service kan herbruiken. Je kan het deeg ook herbruiken voor gebak of brood bijvoorbeeld. Je moet alleen weten waar de deeg staat (de interface definitie, de service is zelf een black-box) en dat niet strikts met elkaar verbonden zijn (de koks weten niet wat de andere doen). Amazon AWS (Amazon Web Services) zijn een bekende implementatie van dit principe. Toch zijn er ook veel implementaties mislukt, omdat niet het hele applicatielandschap hier op aan sloot en de service orkestratie snel complex werden. Vaak werd deze in een ESB laag boven op de services/applicaties gezet.
+In het voorbeeld zagen we dat de elke banketbakker zijn eigen taak had met duidelijke procedure waar het de input vandaan haalt en de output moet neerzetten. Een service in SOA is ook een op zich zelf staande module. Voordeel van het concept is dat je service kan herbruiken. Je kan het deeg ook herbruiken voor gebak of brood bijvoorbeeld. Je moet alleen weten waar de deeg staat (de interface definitie, de service is zelf een black-box) en niet strikt met elkaar verbonden zijn (de koks weten niet wat de andere doen). Amazon AWS (Amazon Web Services) zijn een bekende implementatie van dit principe. Toch zijn er ook veel implementaties mislukt, omdat niet het hele applicatielandschap hier op aan sloot en de service orkestratie snel complex werden. 
+
+Om de service te implementeren en te managen wordt vaak een ESB laag gemaakt waar de services kunnen communiceren en op elkaar afgestemd worden.
  
 ## Microservices
 
-Microservices borduurt voort op de SOA architectuurstijl. Het maakt daarbij expliciet niet gebruik van een ESB laag, maar gaat uit van standaard netwerkprotocollen (HTTP) die door middel van (REST) API met elkaar communiceren. De onderliggende technologie (programmeertaal/database) is gericht op de functie van de applicatie, technologietrends en kennis en wensen van het implementatieteam.
+Microservices borduurt voort op de SOA architectuurstijl. Het maakt daarbij expliciet niet gebruik van een ESB laag, maar gaat uit van standaard netwerkprotocollen (HTTP) die door middel van (REST) API met elkaar communiceren. De onderliggende technologie (programmeertaal/database) is gericht op de functie van de applicatie, technologietrends en kennis en wensen van het implementatieteam. Om de API's te beheren wordt vaak van een gateway of management tooling gebruik gemaakt.
 
-Elke microservice heeft 1 of enkele business functies. Doel is net als bij SOA dat de module onderhoudbaar en testbaar is. Elke module kan (meestal in een container) zelfstandig deployed worden. Veelal is de nieuwe microservice via een service registry beschikbaar voor gebruik. 
+Elke microservice heeft 1 of enkele business functies. Doel is net als bij SOA dat deze module onderhoudbaar en testbaar is. Elke module kan (meestal in een container) zelfstandig deployed worden. Veelal is de nieuwe microservice daarna via een service registry beschikbaar voor gebruik. 
 
-Doordat elke microservices beperkte business functionaliteit, is het al snel dat er heel veel microservices nodig. De deployment, versiebeheer en registratie van nieuwe en gewijzigde services alsmede afhankelijkheden tussen services kan een microservice omgeving zeer complet maken.
+Doordat elke microservices beperkte business functionaliteit bevat, zijn er al snel veel microservices nodig. De deployment, versiebeheer en registratie van nieuwe en gewijzigde services alsmede afhankelijkheden tussen services kan hierom zeer complex worden.
 
 ## Andere architectuurstijlen
 
 * Remote calls
- * RPC (Remote Procedure Calls)
+     Server-clients waarbij applicaties elkaar veelal zonder middleware elkaars functies, procedures of objecten aanroepen.
+ * RPC (Remote Procedure Calls). Aanroep van procedures.
  * CORBA (Common Object Request Broker Architecture). Een standaard voor data intergratie tussen gedistribueerde systemen. De client roept hier objecten aan bij een remote server (in plaats van procedures). De CORBA standaard is gedefinieerd door OMG.
-* MFT (Managed File Transfer)
+* MFT (Managed File Transfer): Managed File Transfer: Het overzetten (transfer) en synchroniseren van databestanden. Richt zich met name op veiligheid en betrouwbaar, als grote volumes. Vaak zijn applicaties zelf voor import/export.
 * EDA (Event Driven Architecture)
- * Reactive: Stijl die van responsieve applicaties uit gaat. Als er een wijzing in een applicatie is dan start er een dataflow. Deze dataflow kan weer andere starten. Alle dataflows (ook wel event streams) verwerken data assychroon.
-[Reactive manifest](https://www.reactivemanifesto.org/)
-
+   Architectuur stijl die uitgaat van events (gebeurtenissen). An event-driven system gaat uit van event emitters (or agents), event consumers (or sinks) en event channels. Emitters/Agents moeten een gebeurtenis (een toestand veranderd) detecteren en juiste data verzamelen. De event consumer krijgt het resultaat en moet eventueel een reactie op de input geven. De event channel zorgen voor de interface tussen emitter en consumer.
+ * Reactive: Event-Driven Stijl die van responsieve applicaties uit gaat. Als er een wijzing in een applicatie is dan start er een dataflow. Deze dataflow kan weer andere starten. Alle dataflows (ook wel event streams) verwerken data asynchroon. [Reactive manifest](https://www.reactivemanifesto.org/)
 
 ## Hybride
 
