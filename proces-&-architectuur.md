@@ -1,12 +1,12 @@
-Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. "Hier zit een business in", denkt Anneke. Ze trekt de stoute schoenen en begint een eigen banketbakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
+Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. "Hier zit business in", denkt Anneke. Ze trekt de stoute schoenen en begint een eigen banketbakkerij. Uiteraard is er van alles nodig: een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. 
 
 Maar Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moeten worden instrueert. Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om vaste kwaliteit voor haar bestaande fans en nieuwe klanten te trekken. Zo ontstaat er een succesvolle bakkerij met een professionele werkwijze.
 
-Kortom een banketbakkerij moet ingericht worden en de processen vastgesteld. Grote data integratie projecten hebben dezelfde voorwaarden, namelijk requirements, processen en architectuur. Je kunt integratie software kopen, maar dit garandeert nog niet dat het voldoet aan eisen en wensen van de klant. 
+Kortom een banketbakkerij moet ingericht worden en de processen vastgesteld. Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn. Hiervoor zijn requirements, faseringen, processen en architectuur van belang. Je kunt namelijk integratie software kopen, maar dit garandeert nog niet dat het voldoet aan de eisen en wensen van de klant. Als deze zaken niet op orde zijn, eerder het tegenovergestelde. 
 
 # Requirements
 
-Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheiden meestal tussen de implementatie van integratie software en data interfaces gebouwd met de software. Belangrijkste is hier af te stemmen met de klant en verwachtingen helder krijgen.
+Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop de software. Belangrijkste is de verwachtingen van de klant helder krijgen.
 
 ## Checklist implementatie
 
@@ -27,9 +27,9 @@ _Huidige situatie:_
   * Standaard voor gebruikte data formaat
   * Canoniek datamodel
 * Bedrijfsprocessen
-* Welke processen zijn er
-* Hoe zijn / kunnen deze worden geautomatiseerd
-* Welke inzichten zijn gewenst met betrekking tot tracking / tracing
+  * Welke processen zijn er?
+  * Hoe zijn / kunnen deze worden geautomatiseerd?
+  * Welke inzichten zijn gewenst met betrekking tot tracking / tracing?
 * Integratie omgeving
   * Koppelingen
   * Analyse van het aantal / complexiteit
