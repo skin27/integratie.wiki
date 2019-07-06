@@ -259,6 +259,8 @@ Doordat elke microservices beperkte business functionaliteit bevat, zijn er al s
  * RPC (Remote Procedure Calls). Aanroep van procedures.
  * CORBA (Common Object Request Broker Architecture). Een standaard voor data intergratie tussen gedistribueerde systemen. De client roept hier objecten aan bij een remote server (in plaats van procedures). De CORBA standaard is gedefinieerd door OMG.
 * MFT (Managed File Transfer): Managed File Transfer: Het overzetten (transfer) en synchroniseren van databestanden. Richt zich met name op veiligheid en betrouwbaar, als grote volumes. Vaak zijn applicaties zelf voor import/export.
+* [SCS](http://scs-architecture.org/index.html
+) (Self Contained Systems): Een architectstijl met de nadruk op Seperate-of-Concerns. Hierbij zijn alle systemen in het landschap op zich staande webapplicatie die logica, data en UI bevatten, maar niet delen met andere webapplicaties. Datauitwisseling gebeurd asynchroon 
 * EDA (Event Driven Architecture)
    Architectuur stijl die uitgaat van events (gebeurtenissen). An event-driven system gaat uit van event emitters (or agents), event consumers (or sinks) en event channels. Emitters/Agents moeten een gebeurtenis (een toestand veranderd) detecteren en juiste data verzamelen. De event consumer krijgt het resultaat en moet eventueel een reactie op de input geven. De event channel zorgen voor de interface tussen emitter en consumer.
  * Reactive: Event-Driven Stijl die van responsieve applicaties uit gaat. Als er een wijzing in een applicatie is dan start er een dataflow. Deze dataflow kan weer andere starten. Alle dataflows (ook wel event streams) verwerken data asynchroon. [Reactive manifest](https://www.reactivemanifesto.org/)
