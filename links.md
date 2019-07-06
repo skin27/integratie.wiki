@@ -22,13 +22,16 @@
 * [Seeburger](https://www.seeburger.com/nl/solutions/managed-file-transfer/)
 
 ### API Gateway
-
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
+* [Dream Factory](https://www.dreamfactory.com)
+* [Fusio](http://fusio-project.org/)
+* [Gravitee](https://gravitee.io/)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Tyk](https://tyk.io/)
+* [WS02](https://wso2.com/api-management/)
 
 ### JMS Broker
 
