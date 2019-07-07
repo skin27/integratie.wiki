@@ -83,6 +83,8 @@
 ### DataFlow
 
 * [Apache Nifi](https://nifi.apache.org/)
+* [Cloudera Data Flow](https://www.cloudera.com/products/cdf.html)
+* [Nextflow](https://github.com/nextflow-io/nextflow)
 * [Node-Red ](https://nodered.org/)
 * [Spring Cloud Data Flow](http://cloud.spring.io/spring-cloud-dataflow/)
 * [IOFLO](https://github.com/ioflo/ioflo)
@@ -90,23 +92,61 @@
 
 ### ESB
 
-* [CX Messenger](https://www.aurea.com/library/cx-messenger/)
-* [Mule Anypoint](https://www.mulesoft.com/platform/enterprise-integration)
-* [Open ESB](http://www.open-esb.net/)
-* [Red Hat Fuse](https://www.redhat.com/en/technologies/jboss-middleware/fuse)
-* [ServiceMix](http://servicemix.apache.org/)
-* [Shuttle ESB](https://github.com/shuttle/shuttle-esb)
-* [SAP (Netweaver) PI](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true), [Swarm ESB](https://github.com/salboaie/SwarmESB)
-* [Talend ESB](https://www.talend.com/products/application-integration/esb-open-studio/)
-* [TIBCO ActiveMatrix Service Bus](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true)
-* [WS02](https://wso2.com/integration/)
-* [Websphere Service Bus](https://www.ibm.com/support/knowledgecenter/en/SS7J6S/mapfiles/product_welcome.html)
+  * [Shuttle ESB](https://github.com/shuttle/shuttle-esb)
+  * [Apache Synapse](https://synapse.apache.org/)
+  * [Green Volcano ESB](https://sourceforge.net/projects/greenvulcanoesb/)
 
-### ESB Framworks
+### ESB Frameworks
 
 * [Apache Camel](http://camel.apache.org/) 
 * [Spring Integration](https://spring.io/projects/spring-integration)
 * [Zato](https://zato.io/)
+
+### Integration Platforms (ESB)
+
+* [CX Messenger](https://www.aurea.com/library/cx-messenger/)
+* [Informatica Powercenter](https://www.informatica.com/nl/products/data-integration/powercenter.html#fbid=sX8yiJE8tv9)
+* [Microsoft Biztalk](https://www.microsoft.com/en-us/cloud-platform/biztalk)
+* [Mule Anypoint](https://www.mulesoft.com/platform/enterprise-integration)
+* [Open ESB](http://www.open-esb.net/)
+* [Oracle Fusion Middleware](https://www.oracle.com/middleware/)
+* [Red Hat Fuse](https://www.redhat.com/en/technologies/jboss-middleware/fuse)
+* [ServiceMix](http://servicemix.apache.org/)
+* [SAP (Netweaver) PI](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true), [Swarm ESB](https://github.com/salboaie/SwarmESB)
+* [Software AG Webmethods](https://www.softwareag.com/corporate/products/webmethods_integration/default.html)
+* [Talend ESB](https://www.talend.com/products/application-integration/esb-open-studio/)
+* [TIBCO ActiveMatrix Service Bus](https://help.sap.com/doc/saphelp_nwpi71/7.1/en-US/0f/80243b4a66ae0ce10000000a11402f/content.htm?no_cache=true)
+* [WS02](https://wso2.com/integration/)
+* [IBM APP Connect Enterprise](https://www.ibm.com/support/knowledgecenter/en/SSTTDS_11.0.0/com.ibm.ace.home.doc/help_home.htm) (voorheen Websphere Integration Bus)
+
+### iPaas
+
+* [AppseConnect](https://www.appseconnect.com/)
+* [Amazon AWS Integration](https://aws.amazon.com/solutionspace/application-integration/)
+* [Azure Integration](https://azure.microsoft.com/en-us/product-categories/integration/) (Service Bus/Logic Apps etc)
+* [Blendr.io](https://www.blendr.io)
+* [Dell Boomi](https://boomi.com/)
+* [Cloud Elements](https://cloud-elements.com/)
+* [Cyclr](https://cyclr.com/)
+* [Devart Skyvvia](https://skyvia.com/)
+* [Elastic.io](https://www.elastic.io/)
+* [Jitterbit](https://www.jitterbit.com/)
+* [Just Transform](https://www.justransform.com/)
+* [Kloud Connectors](https://www.kloudconnectors.com/)
+* [Linx](https://linx.software/)
+* [Okta Azuqua](https://azuqua.com/)
+* [Qore Integration Engine](https://qoretechnologies.com/products/)
+* [RoboMQ.io](https://www.robomq.io/)
+* [Snaplogic](https://www.snaplogic.com)
+* [Striim](https://www.striim.com/)
+* [StreamWeaver](https://www.streamweaver.com/)
+* [Syndysis](https://syndesis.io/) (Red Hat Fuse Online)
+* [Talend Pipeline](https://www.talend.com/blog/2019/04/16/introducing-pipeline-designer-reinventing-data-integration/)
+* [Tray.io](https://tray.io)
+* [Warewolf](https://warewolf.io/)
+* [Workato](https://www.workato.com/)
+* [Zappier](https://zapier.com/)
+
 
 ### BPM
 
