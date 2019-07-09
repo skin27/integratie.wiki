@@ -88,14 +88,22 @@ Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan
 
 ## Ketens
 
+Een bedrijf kan de volgende informatiebehoefte hebben: "Mag ik de informatie van artikel X van bedrijf Y?". Hoe ziet dan de informatieketen eruit zonder dat er een bedrijfsproces ontwikkelt moeten worden? In dit geval dient de informatie over wie de data kan zien al in het bericht te zijn meegegeven.
+
+Als het internet het lichaam van de digitale wereld vormt. Hoe kunnen we dan naar deze analogie het brein vormgeven? Het beste is om nodes te vergelijken met neuronen. Een node is plek waar data wordt bewerkt en doorgestuurd. Het doorsturen kan naar één plek of meerdere zijn. Stel de applicatie zijn ons bron.
+
+Het beste is om een gestandaardiseerd bericht (GS1, EDIFACT, HL7, OpenTrip) in dataformaat, zoals JSON of XML door te geven aan een node. Een node kan een middleware component zijn, zoals in hoofdstuk 3 aangegeven. Elk bedrijf kan een node in een cluster van nodes zijn (bijvoorbeeld een Kubernetescluster in de cloud). De node bevat bijvoorbeeld een AMQP broker die bericht filtert en doorstuurt naar andere nodes. De berichten komen op de broker via een generieke authenticatie en autorisatielaag (bijvoorbeeld iShare). De data stroom zou van de ene naar de andere node versleutelt tot het op een node komt van bestemming. Daar wordt ontsleutelt en komt het bij het doel aan. De doel kan of het standaard bericht direct verwerken of er iets een node voor functionele integratie en/of node voor technische integratie. Ten slotte wordt er bevestiging bericht terug gestuurd. Deze communicatie wordt in lange termijn geheugen opgeslagen om aan te tonen.
+De nodes (hersenscellen) worden dus niet geprogrammeerd, maar zijn software bouwblokken met een specifieke functie.
+
+Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie containers zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
+ 
+Het concept wat het dichtst in de buurt komt, is dataflow-programmering, zoals geïmplementeerd door IBM Node-Red of Apache Nifi. In het "infobrain" concept is het doorgeven van informatie echter onafhankelijk van software of organisaties. Het creëert on-the-fly ketens op gestandaardiseerde eenheden.
+
 1) Hostniveau: dit is het niveau waarop een organisatie haar functies heeft geclusterd. Deze functies kunnen geclusterd worden in Kubernetes of in de cloud (Bijvoorbeeld Azure, Amazon AWS, Google Cloud).
 2) Containerniveau: de gestandaardiseerde eenheid voor software die kan worden geïmplementeerd en in een cluster kan worden uitgevoerd
 3) Toepassingsniveau: de eenheid die een bepaald type functie vervult
 4) Informatieniveau: een metadata-model dat vertelt welke soort functie en informatie wordt gedeeld.
 
-Als het bedrijf X nu vraagt: "Mag ik artikelinformatie van bedrijf Y?". Deze vraag dient geïnterpreteerd te worden en vevolgens omgezet naar een gestandaardiseerde keten. Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie containers zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
- 
-Het concept wat het dichtst in de buurt komt, is dataflow-programmering, zoals geïmplementeerd door IBM Node-Red of Apache Nifi. In het "infobrain" concept is het doorgeven van informatie echter onafhankelijk van software of organisaties. Het creëert on-the-fly ketens op gestandaardiseerde eenheden.
 
 
 # Het ideaal plaatje
