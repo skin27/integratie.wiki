@@ -84,29 +84,24 @@ Gegevens worden onderverdeeld in kleine pakketten die op plaats van bestemming w
 
 Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan het bedrijf worden uitgedrukt en dit moet worden geïnterpreteerd in een gestandaardiseerd bedrijfsproces om de toepassing of zelfs organisaties te doorkruisen. Hiervoor hebben we niet alleen lagen nodig, maar ook een keten.
 
-## Ketens
-
 Als het internet het levensader van de digitale wereld vormt, hoe ziet dan het brein eruit die data verwerkt? Naar deze analogie kunnen we hersenscellen het beste vergelijken met nodes. Een node is een schakel in de keten. Een plek waar data wordt bewerkt en doorgestuurd. Het doorsturen kan naar één plek of meerdere zijn. 
 
 Er is al lang een beweging om ketens op te delen in kleinere schakels. Denk aan low-code technieken, integratiemodules, containers, microservices, API's enzovoorts. Daarnaast is er beweging om basis technologieën, protocollen, data en business afspraken publiekelijk toegankelijk te maken. Dit enerzijds door software open source te maken en anderzijds te standaardiseren. Om bedrijfsprocessen als een gedachte te laten verlopen, dienen al deze ontwikkelingen worden ingezet.
 
-Stel een bedrijf heeft de volgende informatiebehoefte: "Alle informatie over de vlaaien van het bedrijf van Anneke?". Hoe ziet dan de informatieketen eruit zonder dat er een apart bedrijfsproces ontwikkelt moeten worden? Als start node kunnen we de applicatie waar deze informatie wordt vastgelegd. Dit kan de Master Data Management applicatie zijn van bedrijf Y
+## Een voorbeeld keten
 
+The Bakkery Group is uitgegroeid tot een keten waar ook andere bakkerijen van gebruik kunnen maken. Het levert aan groothandels en andere derde partijen. Stel een groothandel wil alles informatie van het gebakassortiment. Hoe ziet dan de informatieketen eruit zonder dat er een apart bedrijfsproces ontwikkelt moeten worden? 
 
-
-Het beste is om een gestandaardiseerd bericht (GS1, EDIFACT, HL7, OpenTrip) in dataformaat, zoals JSON of XML door te geven aan een node. Een node kan een middleware component zijn, zoals in hoofdstuk 3 aangegeven. Elk bedrijf kan een node in een cluster van nodes zijn (bijvoorbeeld een Kubernetescluster in de cloud). De node bevat bijvoorbeeld een AMQP broker die bericht filtert en doorstuurt naar andere nodes. De berichten komen op de broker via een generieke authenticatie en autorisatielaag (bijvoorbeeld iShare). De data stroom zou van de ene naar de andere node versleutelt tot het op een node komt van bestemming. Daar wordt ontsleutelt en komt het bij het doel aan. De doel kan of het standaard bericht direct verwerken of er iets een node voor functionele integratie en/of node voor technische integratie. Ten slotte wordt er bevestiging bericht terug gestuurd. Deze communicatie wordt in lange termijn geheugen opgeslagen om aan te tonen.
-De nodes (hersenscellen) worden dus niet geprogrammeerd, maar zijn software bouwblokken met een specifieke functie.
-
-Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie containers zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
- 
-Het concept wat het dichtst in de buurt komt, is dataflow-programmering, zoals geïmplementeerd door IBM Node-Red of Apache Nifi. In het "infobrain" concept is het doorgeven van informatie echter onafhankelijk van software of organisaties. Het creëert on-the-fly ketens op gestandaardiseerde eenheden.
+Als start node kunnen we de applicatie waar deze informatie wordt vastgelegd. Dit kan de Master Data Management applicatie zijn van The Bakkery Group. Het gehele assortiment, artikelnummers, ingrediënten en informatie over verpakkingen wordt hier in vastgelegd. Het beste is dat het artikel volgens de internationale standaard GS1 wordt vastgelegd. Per artikel wordt in standaard dataformaat, zoals JSON of XML, door gegeven aan een node. Een node kan een middleware component zijn, zoals in hoofdstuk 3 aangegeven. 
 
 1) Hostniveau: dit is het niveau waarop een organisatie haar functies heeft geclusterd. Deze functies kunnen geclusterd worden in Kubernetes of in de cloud (Bijvoorbeeld Azure, Amazon AWS, Google Cloud).
 2) Containerniveau: de gestandaardiseerde eenheid voor software die kan worden geïmplementeerd en in een cluster kan worden uitgevoerd
 3) Toepassingsniveau: de eenheid die een bepaald type functie vervult
 4) Informatieniveau: een metadata-model dat vertelt welke soort functie en informatie wordt gedeeld.
 
+Niet alleen The Bakery Group, maar ook andere bedrijven hebben één of meerdere nodes draaien. Hoe meer data, hoe meer nodes er automatisch gestart worden. Het aantal nodes is dus gerelateerd aan het dataverbruik. Al deze nodes draaien in containers die onderdeel zijn een cluster. De node bevat bijvoorbeeld een AMQP broker die bericht filtert en doorstuurt naar andere nodes. De berichten komen op de broker via een generieke authenticatie en autorisatielaag (bijvoorbeeld [iShare](https://www.ishareworks.org/)). De data stroom zou van de ene naar de andere node versleutelt tot het op een node komt van bestemming. Daar wordt ontsleutelt en komt het bij het doel aan. De doel kan of het standaard bericht direct verwerken of er iets een node voor functionele integratie en/of node voor technische integratie. Ten slotte wordt er bevestiging bericht terug gestuurd. Deze metacommunicatie wordt in lange termijn geheugen opgeslagen om aan te tonen dat berichten zijn afgeleverd.
 
+De nodes (hersenscellen) worden dus niet geprogrammeerd, maar zijn software bouwblokken met een specifieke functie. Elk deel van de keten is een container. Delen van de keten worden vervolgens in bedrijf X en bedrijf Y automatisch opgestart in de clusters van elk bedrijf. Applicatie containers zijn modules die net als een neuron informatie consumeert, verwerkt en produceert. Andere modules zijn gespecialiseerd in de overdracht. Denk aan technische en functionele integratie modules. Een keten van informatie is gecreëerd.
 
 # Het ideaal plaatje
 
