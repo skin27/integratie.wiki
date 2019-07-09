@@ -1,6 +1,6 @@
 Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en de oude meneer Roos lusten ze graag. "Hier zit business in", denkt Anneke. Ze trekt de stoute schoenen aan en begint een eigen banketbakkerij: The Bakery Group. 
 
-Uiteraard is er nog van alles nodig. Aanmelden bij de kamer van koophandel. Een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moet worden instrueert. 
+Uiteraard is er nog van alles nodig. Eerst aanmelden bij de kamer van koophandel. Dan een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moet worden instrueert. 
 
 Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om de vaste kwaliteit voor haar bestaande fans te kunnen bieden. Ook wil ze nieuwe klanten trekken. Kortom het inrichten van de banketbakkerij en het vaststellen van de processen. Langzaamaan ontstaat er een succesvolle bakkerij met een professionele werkwijze.  
 
@@ -8,7 +8,7 @@ Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn
 
 # Requirements
 
-Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop deze software. Belangrijk is de verwachtingen van de klant helder krijgen. Handig is het om met checklist te werken. Hierdoor wordt niet alleen niets vergeten, maar geeft het ook inzicht in de complexiteit.
+Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop deze software. Belangrijk bij beide is de verwachtingen van de klant helder krijgen. Handig is het om met checklist te werken. Hierdoor wordt niet alleen niets vergeten, maar geeft het ook inzicht in de complexiteit.
 
 ## Voorbeeld Checklist implementatie
 
@@ -73,12 +73,12 @@ _Nieuwe situatie:_
 
 ## Checklist data interface
 
-Bij integratie is alleen van belang met het volgende rekening te houden:
+Bij integratie is het handig het volgende in het achterhoofd te houden:
 
-* Data of databerichten centraal staan en niet applicaties.
-* Er minstens 2 partijen betrokken zijn.
+* Data staat centraal en niet applicaties.
+* Er zijn minstens 2 partijen betrokken.
 
-Om een data interface goed te implementeren is vaak handig een checklist te gebruik voor de versturende (producer) en ontvangende (consumer) van de data
+Om een data interface goed te implementeren is vaak handig een checklist te gebruik voor de versturende (producer) en ontvangende (consumer) van de data:
 
 _Producer_
 
@@ -201,14 +201,14 @@ Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren va
 
 # Architectuur
 
-"The world is (more and more) connected." is een uitdrukking die tegenwoordig vaak voorbij komt. De vraag "hoe deze wereld verbonden is", is een architectuur vraag. Ook de vraag "hoe met steeds meer verbindingen om te gaan", is een vraag van architectuur.
+"The world is (more and more) connected." is een uitdrukking die tegenwoordig vaak voorbij komt. De vragen "hoe deze wereld verbonden is" en "hoe om te gaan met steeds meer verbindingen", zijn architectuur vragen. Er zijn verschillende stijlen ontwikkelt als antwoord op deze vragen. Voordat we overgaan op de verschillende architectuurstijlen gaan we eerst terug in de tijd. 
 
-Voordat we overgaan op de verschillende architectuuroplossingen gaan we eerst terug in de tijd. Gegevensoverdracht heeft al vroeg in de ontwikkeling van computers plaatsgevonden. Al in het begin van de jaren 60 onderzochten wetenschappers manier om computers met elkaar te laten communiceren. Het meest in het oogspringende project was [ARPANET](https://en.wikipedia.org/wiki/ARPANET), waar het internet met email (1971) en FTP (1973) uit zijn voortgekomen. De ontwikkelingen richtten zich echter nog erg op netwerken. Andere ontwikkelingen waren opkomst besturingssystemen (Unix, DoS, OS400), databases (Oracle) en programmeertalen.
+Gegevensoverdracht heeft al vroeg in de ontwikkeling van computers plaatsgevonden. Al in het begin van de jaren 60 onderzochten wetenschappers manier om computers met elkaar te laten communiceren. Het meest in het oogspringende project was [ARPANET](https://en.wikipedia.org/wiki/ARPANET), waar het internet met email (1971) en FTP (1973) uit zijn voortgekomen. De ontwikkelingen richtten zich echter nog erg op netwerken. Andere ontwikkelingen waren opkomst besturingssystemen (Unix, DoS, OS400), databases (Oracle) en programmeertalen.
 
 
 ## Monolithisch
 
-De technologieën die in de jaren 60/70 ontwikkelt werden, vormden de basis voor het bouwen van mainframe applicaties. Veelal worden hier een monolithische architectuur gebruikt. Dat wil zeggen dat alle functionaliteit in één geheel wordt geïmplementeerd. Dit kon ook vaak niet anders. Er waren nog geen standaardapplicaties beschikbaar, dus bedrijven bouwden alles in een grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien. 
+De technologieën die in de jaren 60/70 ontwikkelt werden, vormden de basis voor het bouwen van mainframe applicaties. Veelal op basis van een monolithische architectuur. Dat wil zeggen dat alle functionaliteit in één geheel wordt geïmplementeerd. Dit kon ook vaak niet anders. Er waren nog geen standaardapplicaties beschikbaar of containers, dus bouwden bedrijven alles in één grote mainframeapplicatie. Data werd vaak via een command line user interface dan wel via data import/export voor zien. 
 
 In de jaren negentig begonnen op bepaalde gebieden standaardapplicaties te ontstaan. Zo kochten bedrijven steeds meer externe applicaties. Niet alleen meer applicaties, maar ook meerdere protocollen en programmeertalen doken op. Met behulp van database links, scripting en adapters werden de meeste applicaties rechtstreeks aan elkaar gekoppeld. Deze vormden een brug tussen de applicaties.
 
@@ -229,17 +229,18 @@ EAI zorgt dat iedere applicatie van de juiste data wordt voorzien. De data is zo
 
 ## SOA
 
-Na het jaar 2000 zie je een nog steeds vergaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die slechts één functionaliteit of business rule uitvoeren. De reden hierachter is simpel, de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen. De interfaces dienen overzichtelijk, herbruikbaar en schaalbaar zijn.
+Na het jaar 2000 zie je een steeds verder gaande opsplitsing van applicaties in services (webservices/microservices), tot zelfs modules die slechts één functionaliteit of business rule uitvoeren. De reden hierachter is simpel, de mainframe en later grote standaard ERP applicaties zijn lastig te onderhouden en te wijzigingen. Door kleinere modules kunnen IT en de organisatie makkelijker evalueren. Daarbij moet specifieke functionaliteit kunnen wijzigen. De interfaces dienen overzichtelijk, herbruikbaar en schaalbaar zijn.
 
 In de architectuurstijl SOA, service-orientated architecture, draait zoals de naam als zegt alles om services. Services, zijn software modules, die zoveel mogelijk onafhankelijk en los staan andere software. Omdat ze meestal beschikbaar zijn via netwerken, zoals internet, spreekt men meestal over web services. Elke web service heeft een definitie van de data interface hoe deze moet worden aangeroepen. In tegenstelling tot EAI gaat het niet om het synchroniseren van data, maar meer om het opvragen en verwerken van data.
 
-Vaak zijn de uitleggen over SOA nogal technisch. Laten we van ons analogie met de banketbakkerij uitgaan:
+Vaak zijn de uitleggen over SOA nogal technisch. Laten we daarom van ons analogie met de banketbakkerij uitgaan:
 
-Anneke heeft verschillende banketbakkers in dienst. In SOA, ga je er van dat die bakkers niet collegiaal zijn. Anneke laat ze daarom alleen het hoog nodige communiceren en geeft elke banketbakkerij een eigen rol. Eén bakker maakt het deeg, één bakker maakt het beslag, één bakker maakt taarten en de laatste maakt de versiering. Anneke geeft tegen de deegmaker aan dat hij deeg moet maken en ergens neer zetten, de beslag maker doet dit ook. De taartmaker neemt dit als input voor de taart en zet deze ergens neer. De laatste bakker krijgt de hele taart en versiert deze alvorens deze in de vitrine te leggen.
+Anneke heeft verschillende banketbakkers in dienst. In SOA, ga je er van dat die bakkers niet collegiaal zijn. Anneke laat ze daarom alleen het hoog nodige communiceren en geeft elke banketbakker een eigen rol. Eén bakker maakt het deeg, één bakker maakt het beslag, één bakker maakt taarten en de laatste maakt de versiering. Anneke geeft tegen de deegmaker aan dat hij deeg moet maken en ergens neer zetten, de beslag maker doet dit ook. De taartmaker neemt dit als input voor de taart en zet deze ergens neer. De laatste bakker krijgt de hele taart en versiert deze alvorens deze in de vitrine te leggen.
 
-In het voorbeeld zie je dat de elke banketbakker zijn eigen taak heeft met een duidelijke procedure waar het de input vandaan haalt en de output moet neerzetten. Een service in SOA is ook een op zich zelf staande module. Voordeel van het concept is dat je service kan herbruiken. Je kan het deeg ook herbruiken voor gebak of brood bijvoorbeeld. Je moet alleen weten waar de deeg staat (ofwel de interface definitie, de bewerking in de service is zelf een black-box) en niet strikt met elkaar verbonden zijn (de koks weten niet wat de andere doen). Amazon AWS (Amazon Web Services) zijn een bekende implementatie van dit principe. Toch zijn er ook veel implementaties mislukt, omdat niet het hele applicatielandschap hier op aan sloot en het beheren van veel services snel complex werden. 
+In het voorbeeld zie je dat de elke banketbakker zijn eigen taak heeft met een duidelijke procedure waar het de input vandaan haalt en de output moet neerzetten. Een service in SOA werkt op dezelfde wijze. Het is een op zich zelf staande module met een duidelijke ingaande en uitgaande interface. Voordeel van het concept is dat je service kan herbruiken. Net als je het deeg ook kan herbruiken voor gebak of cake bijvoorbeeld. Je hoeft alleen te weten waar de deeg staat. 
 
-Om de service te implementeren en te managen wordt vaak een ESB laag gemaakt waar de services kunnen communiceren en op elkaar afgestemd worden.
+Om de service te implementeren en te managen wordt vaak een ESB laag gemaakt waar de services kunnen communiceren en op elkaar afgestemd worden. Amazon AWS (Amazon Web Services) zijn een bekende implementatie van dit principe. Toch zijn er ook veel implementaties mislukt, omdat niet het hele applicatielandschap hier op aan sloot en het beheren van veel services snel complex werden. 
+
  
 ## Microservices
 
@@ -264,9 +265,9 @@ Doordat elke microservices beperkte business functionaliteit bevat, zijn er al s
 
 ## De praktijk
 
-Zelden wordt een applicatielandschap opgebouwd vanuit een leeg blad. Veelal is het ongeveer zo gegaan: In de jaren 70 en 80 werden eerst de administratieve en primaire processen geautomatiseerd. Er was nog geen standaard software voorhanden, dus werden er op mainframes grote monolithen ontwikkelt. In de jaren negentig kwamen er standaardapplicaties op de markt. Applicaties werden een commodity. Het werd dus goedkoper om deze applicaties aan te schaffen als aanvulling op het centrale maatwerk systeem. Tussen de systemen werden rechtstreekse koppelingen gemaakt, vervolgens werd er steeds meer gespecialiseerde middleware producten aangeschaft.  Met behulp van de middleware werden de databases van de applicaties gesyncrhoniseerd (EAI). 
+Zelden wordt een applicatielandschap opgebouwd vanuit een leeg blad. Veelal is het ongeveer zo gegaan: In de jaren 70 en 80 werden eerst de administratieve en primaire processen geautomatiseerd. Er was nog geen standaard software voorhanden, dus werden er op mainframes grote monolithen ontwikkelt. In de jaren negentig kwamen er standaardapplicaties op de markt. Applicaties werden een 'commodity'. Het werd dus goedkoper om deze applicaties aan te schaffen als aanvulling op het centrale maatwerk systeem. Tussen de systemen werden rechtstreekse koppelingen gemaakt, vervolgens werd er steeds meer gespecialiseerde middleware producten aangeschaft.  Met behulp van de middleware werden de databases van de applicaties gesynchroniseerd (EAI). 
 
-Rond 2005 begonnen bedrijven met het loskoppelen van applicaties met behulp van ESB in een SOA stijl. Door snellere veranderingen in de markt en het centraal stellen van het internet zijn er ten slotte API’s op microservices ingezet. Het totale applicatielandschap bevat ten slotte verschillende architectuurstijlen met verschillende type applicaties in het landschap.
+Rond 2005 begonnen bedrijven met het loskoppelen van applicaties met behulp van ESB in een SOA stijl. Door snellere veranderingen in de markt en het centraal stellen van het internet zijn ze ten slotte API’s op basis van microservices in gaan zetten. Het totale applicatielandschap bevat ten slotte verschillende architectuurstijlen met verschillende type applicaties in het landschap.
 
 Hoe het applicatie landschap er precies uit ziet, is grofweg afhankelijk van:
 
@@ -285,7 +286,7 @@ Veelal zie je dat bepaalde architectuurstijlen worden geassocieerd met bepaalde 
 |                       |    Monolithic        |    EAI           |    SOA           |    Microservices    |
 |-----------------------|----------------------|------------------|------------------|---------------------|
 |    Time period        |    Until mid 90’s    |    Until 2005    |    Until 2015    |    Until now        |
-|    Data formaat       |    ASCII/CSV         |    CSV/XML       |    XML           |    JSON             |
+|    Data forma t       |    ASCII/CSV         |    CSV/XML       |    XML           |    JSON             |
 |    Middleware         |    Adapter           |    Broker        |    ESB           |    API gateway      |
 |    Protocol           |    FTP               |    JMS           |    SOAP          |    REST             |
 |    Version control    |    None              |    CVS           |    SVN           |    GIT              |
