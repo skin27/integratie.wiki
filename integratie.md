@@ -4,7 +4,7 @@ Het Syrische gezin Mohammad is gevlucht naar Nederland. Eenmaal in Nederland moe
 
 Als je aan integratie denkt, dan denk je waarschijnlijk aan buitenlanders die integreren in de Nederlandse samenleving. Hoewel hier veel debat en zorgen over zijn, zijn mensen wat integratie betreft heel flexibel. Wanneer we spreken van integratie tussen systemen dan is dit niet zo. Stel je zet programmatuur uit het ene systeem in het andere dan zal het systeem onmiddellijk crashen. Bij programmatuur luistert dit namelijk ontzettend nauw, één vreemd teken kan een applicatie al laten vastlopen. Twee verschillende systemen, bijvoorbeeld AFAS en SAP, kunnen dus niet op magische wijze met elkaar samenwerken. 
 
-Bij data integratie is er daarom altijd overbrugging nodig. Het kan heel specifiek betekenen dat een extern component geïntegreerd wordt, zodat het als één systeem te gebruiken is. In brede zin spreken we over alle overbruggingstechnieken om data met elkaar uit te wisselen. In dit boek spreken we in brede zin over data integratie. Het belangrijkste kenmerk van deze vorm van data integratie, is dat er altijd sprake is van _dataverkeer_ tussen componenten. Een component is bijvoorbeeld een systeem, applicatie, server, database, url enzovoorts. Als data tussen zulke componenten stroomt, spreekt men in het Engels ook wel over _Data in motion_ of _Data in transit_. Er zijn drie manieren waarop data tussen componenten kan stromen:
+Bij data integratie is er daarom altijd een brug nodig. Het kan heel specifiek betekenen dat een extern component geïntegreerd wordt, zodat het als één systeem te gebruiken is. In brede zin spreken we over alle overbruggingstechnieken om data met elkaar uit te wisselen. In dit boek spreken we in brede zin over data integratie. Het belangrijkste kenmerk van deze vorm van data integratie, is dat er altijd sprake is van _dataverkeer_ tussen componenten. Een component is bijvoorbeeld een systeem, applicatie, server, database, url enzovoorts. Als data tussen zulke componenten stroomt, spreekt men in het Engels ook wel over _Data in motion_ of _Data in transit_. Er zijn drie manieren waarop data tussen componenten kan stromen:
 
 1. Versturen
 
@@ -21,7 +21,7 @@ Bij data integratie is er daarom altijd overbrugging nodig. Het kan heel specifi
  
 # Waarom data integratie?
 
-Keren we terug naar het Syrische gezin. Safwan en zijn vrouw wonen in Zaandam. Safwan is jarig en hij is gek op appeltaart. Gelukkig weet de buurvrouw Anneke dit en brengt ze er één langs. Wat heeft dit nu met integratie te maken? Ja, de buren hebben contact en de buurvrouw ‘integreert’ de ingrediënten tot een taart? De analogie met data integratie is dat er iets van van A naar B gaat, namelijk de taart:
+Keren we terug naar het Syrische gezin. Safwan en zijn vrouw wonen in Zaandam. Safwan is jarig en hij is gek op appeltaart. Gelukkig weet zijn buurvrouw Anneke dit en brengt ze er één langs. Wat heeft dit nu met integratie te maken? Ja, de buren hebben contact en de buurvrouw ‘integreert’ de ingrediënten tot een taart? De analogie met data integratie is dat er iets van van A naar B gaat, namelijk de taart:
 
 	Anneke --> Taart --> Safwan
 
@@ -33,9 +33,13 @@ Zolang de data nog in applicatie A is, is de data _in rest_, maar zodra uitwisse
 
        Producer --> Data --> Consumer
 
-In het eerste hoofdstuk zijn er drie wijze van integreren besproken, namelijk versturen, ophalen en interactie. Anneke kan het initiatief nemen, omdat ze weet dat Safwan appeltaart lekker vindt en brengt de taart naar hem toe. In het geval van sturen spreken we van een push-mechanisme. Het kan ook zijn dat Safwan de taart ophaalt. In dit geval spreken we van een pull-mechanisme. Er kan ook overleg ontstaan, zo kan de buurvrouw vragen of hij van appeltaart houdt, als die bevestiging er is, kan ze taart gaan bakken en een appje sturen als deze klaar is. Safwan kan ten slotte de taart ophalen en de buurvrouw bedanken (als de taart lekker is ten minste).
+## Push & pull
+
+Er zijn drie manieren van integreren, namelijk versturen, ophalen en interactie. Anneke kan het initiatief nemen, omdat ze weet dat Safwan appeltaart lekker vindt en brengt de taart naar hem toe. In het geval van sturen spreken we van een push-mechanisme. Het kan ook zijn dat Safwan de taart ophaalt. In dit geval spreken we van een pull-mechanisme. Er kan ook overleg ontstaan, zo kan de buurvrouw vragen of hij van appeltaart houdt, als die bevestiging er is, kan ze taart gaan bakken en een appje sturen als deze klaar is. Safwan kan ten slotte de taart ophalen en de buurvrouw bedanken (als de taart lekker is ten minste).
 
 Nu is er bij mensen iets bijzonders aan de hand. Het zijn sociale wezens. Anneke is op de hoogte van wat Safwan lekker vindt. Bij systemen is dit niet zo. Data overdracht moet geïnitieerd worden. Bij push initieert de producer, bij pull initieert de consumer. 
+
+## Direct vs. indirect
 
 Nu kennen Safwan en Anneke elkaar al erg goed. Ze wonen naast elkaar. Anneke heeft niemand nodig om de taart te brengen. In 10 seconden staat ze voor de deur. En Safwan herkent al haar klopje op het raam. Bij data integratie geldt hetzelfde principe. Stel je hebt twee applicaties in het bedrijf dan kun je die betrekkelijk makkelijk met elkaar verbinden. Je hebt geen extra tools nodig, maar je kunt ze direct met elkaar verbinden.
 
@@ -132,7 +136,7 @@ Net als bij logistieke distributie kunnen er meerdere schakels tussen producer e
  
 # Functionele integratie
 
-Wanneer de goederen de haven binnenkomen, dienen ze eerst worden geklaard door de douane. De douane kijkt of alle papieren in orde zijn en of dit overeenkomt met de goederen. Ze houden zich dus echt bezig met de inhoud van de goederen. Bij functionele integratie is dit altijd het geval. Dit kan net als de douane een controle zijn: Is de data volledig? Is het formaat volgens afspraak geleverd? Bij functionele integratie gaat het om het overbruggen van functionaliteit.
+Wanneer de goederen de haven binnenkomen, dienen ze eerst worden geklaard door de douane. De douane kijkt of alle papieren in orde zijn en of dit overeenkomt met de goederen. Ze houden zich dus echt bezig met de inhoud van de goederen. Bij functionele integratie is dit altijd het geval. Dit kan net als de douane een controle zijn: Is de data volledig? Is het formaat volgens afspraak geleverd? Het kan ook een stap verder gaan. Bijvoorbeeld door data aan te vullen of weg te laten. Als de douane iets met inhoud doet, is het meestal in overtreding. Bij functionele integratie is het meestal de bedoeling. Het gaat namelijk om het overbruggen van functionaliteit.
 
 Er zijn veel manier van functionele integratie, zoals
 
@@ -146,7 +150,7 @@ Er zijn veel manier van functionele integratie, zoals
 
 ## Filteren en splitsen
 
-Bij filteren worden bepaalde data weg gefilterd. Bij filteren worden geen velden weggelaten, maar velden (of soms het gehele bericht) met een bepaalde inhoud niet doorgestuurd. Denk bijvoorbeeld aan artikelberichten van een supermarkt. Één van de ontvangers zijn weegschalen. De klant kan appels netjes afwegen. Er kan een filter op het bericht dat alleen type artikelen voor weegschalen doorgestuurd hoeft te worden.
+Bij filteren worden bepaalde data weg gefilterd. Bij filteren worden soms velden met of zelfs het gehele bericht met een bepaalde inhoud niet doorgestuurd. Denk bijvoorbeeld aan artikelberichten van een supermarkt. Één van de ontvangers zijn weegschalen. Er kan een filter op het bericht dat alleen type artikelen voor weegschalen doorgestuurd hoeft te worden.
 
 Bij splitsen wordt één bericht in meerdere opgesplitst. Dit kan zowel vanuit technisch en functioneel oogpunt gebeuren. Een is dat verstuurder meerdere artikelen in één bericht plaatst, maar de ontvanger van één artikel per bericht uit gaat. In dit geval kan het worden opgesplitst. 
 
@@ -175,9 +179,9 @@ Net als er niet alleen één vervoersmiddel is voor alle logistieke vraagstukken
 
 Een integratie platform is dus een verzamelnaam voor een platform waarmee integratievraagstukken kunnen worden opgelost. Dit kunnen zowel technische als functionele integratie vraagstukken zijn. Vaak zie je dat bij een volwassen platform meerdere middleware componenten worden aangeboden. Wat deze meeste platformen kenmerkt, is dat het zowel middelen voor het maken van integraties (design time) als het draaien van integraties (run time) bevat. Toch is integratie platform een breed begrip, welke componenten en technieken er worden gebruikt is erg verschillend. Deze combinatie is vaak wat een integratie platform uniek maakt en onderscheidt van de concurrenten.
 
-Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie platformen zijn opgekomen met het ontstaan van applicatielandschappen. De eerste integratieplatformen zijn vooral gecreëerd door software bedrijven die proprietary software maakten. Hier zie je al in de jaren negentig een beweging toe. Bedoeld om voornamelijk on premisse in een applicatielandschap te draaien. Gezien de lange tijd dat ze bestaan, hebben ze componenten voor een veel tal aan integratievraagstukken met goede ondersteuning aan technologieën en protocollen.
+Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie platformen zijn opgekomen met het ontstaan van applicatielandschappen. De eerste integratieplatformen zijn vooral gecreëerd door software bedrijven die commerciële software maakten. Hier zie je al in de jaren negentig een beweging toe. Bedoeld om voornamelijk on premisse in een applicatielandschap te draaien. Gezien de lange tijd dat ze bestaan, hebben ze componenten voor een veel tal aan integratievraagstukken met goede ondersteuning aan technologieën en protocollen.
 
-Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van open source besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat en Talend). 
+Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van andere open source project, zoals die voor besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat en Talend). 
 
 Een andere beweging is het integratieplatform als cloud oplossing. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
 
