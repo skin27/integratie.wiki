@@ -265,17 +265,36 @@ Doordat elke microservices beperkte business functionaliteit bevat, zijn er al s
    Architectuur stijl die uitgaat van events (gebeurtenissen). An event-driven system gaat uit van event emitters (or agents), event consumers (or sinks) en event channels. Emitters/Agents moeten een gebeurtenis (een toestand veranderd) detecteren en juiste data verzamelen. De event consumer krijgt het resultaat en moet eventueel een reactie op de input geven. De event channel zorgen voor de interface tussen emitter en consumer.
  * Reactive: Event-Driven Stijl die van responsieve applicaties uit gaat. Als er een wijzing in een applicatie is dan start er een dataflow. Deze dataflow kan weer andere starten. Alle dataflows (ook wel event streams) verwerken data asynchroon. [Reactive manifest](https://www.reactivemanifesto.org/)
 
-## Hybride
+## De praktijk
 
-In de praktijk zie je veelal een mix tussen verschillende architectuurstijlen. De oorzaak is dat steeds een andere stijl geïmplementeerd is, verschillende technologieën en use cases. De praktijk is dan een combinatie tussen architectuurstijlen, on premisse/cloud, push/pull, synchroon/asynchoon enzovoorts. 
+Zelden wordt een applicatielandschap opgebouwd vanuit een leeg blad. Veelal is het ongeveer zo gegaan: In de jaren 70 en 80 werden eerst de administratieve en primaire processen geautomatiseerd. Er was nog nog geen software voorhanden, dus werden er op mainframes grote monolithen ontwikkelt. In de jaren negentig kwamen er standaardapplicaties op de markt. Applicaties werden een commodity. Het werd dus goedkoper om deze applicaties aan te schaffen als aanvulling op het centrale maatwerk systeem. Tussen de systemen werden rechtstreekse koppelingen gemaakt, vervolgens werd er steeds meer gespecialiseerde middleware producten aangeschaft.  Met behulp van de middleware werden de databases van de applicaties gesyncrhoniseerd (EAI). 
 
+Rond 2005 begonnen bedrijven met het loskoppelen van applicaties met behulp van ESB in een SOA stijl. Door snellere veranderingen in de markt en het centraal stellen van het internet zijn er ten slotte API’s op microservices ingezet. Het totale applicatielandschap bevat ten slotte verschillende architectuurstijlen met verschillende type applicaties in het landschap.
 
+Hoe het applicatie landschap er precies uit ziet, is grofweg afhankelijk van:
 
+1. Het aantal jaren dat een bedrijf ontstaat
+2. De grote van het bedrijf
+3. De complexiteit van de processen
+4. De snelheid van de verandering in de markt
+5. De architectuurfunctie
 
+Het kan goed zijn dat een startup die net is ontstaan alleen gebruik maakt van Microservices zonder enige vorm van middleware. Het bedrijf is te klein en de processen te eenvoudig. Vaak speelt architectuur hier nog geen rol. Zodra het bedrijf groeit zullen er meer applicaties bij komen. De huidige applicaties worden verbouwd en aangevuld met standaardapplicaties en nieuwe technieken. Net als het bedrijf, gaat ook IT mee in nieuwe trends in hypes. Soms omdat het nieuwe beter is, soms omdat het oude niet meer te onderhouden is (technical debt). Zie bijvoorbeeld het volgende verhaal over [software](Software disenchantment). 
 
+Dat is de praktijk: een mix tussen verschillende architectuurstijlen. De oorzaak is dat steeds een andere stijl geïmplementeerd is, verschillende technologieën en use cases. De praktijk is dan een combinatie tussen architectuurstijlen, on premisse/cloud, push/pull, synchroon/asynchoon enzovoorts.
+Veelal zie je dat bepaalde architectuurstijlen worden geassocieerd met bepaalde data formaten, technologieën en protocollen. In onderstaande overzicht zie je de architectuurstijlen waarmee ze verbonden worden:
 
+|                       |    Monolithic        |    EAI           |    SOA           |    Microservices    |
+|-----------------------|----------------------|------------------|------------------|---------------------|
+|    Time period        |    Until mid 90’s    |    Until 2005    |    Until 2015    |    Until now        |
+|    Data formaat       |    ASCII/CSV         |    CSV/XML       |    XML           |    JSON             |
+|    Middleware         |    Adapter           |    Broker        |    ESB           |    API gateway      |
+|    Protocol           |    FTP               |    JMS           |    SOAP          |    REST             |
+|    Version control    |    None              |    CVS           |    SVN           |    GIT              |
+|    Runtime            |    Mainframe         |    Server        |    VM            |    Docker           |
 
+Het is goed om de techniek van de architectuurstijl te scheiden. Ook op een mainframe kunnen microservices draaien en in monolith kan gemaakt worden met API’s draaiend in Docker. In de praktijk zie je dat deze associaties verwarrend werken met name om dat er in de organisatie verschillende stijlen en technieken door elkaar heen worden gebruikt. Soms is dit alleen bekend bij architecten, maar zijn veel andere in de organisatie hier onbewust van.
 
-
+Belangrijkste is de architectuurstijlen en technieken optimaal in te zetten voor de organisatiedoeleinden. Doordat deze steeds sneller wisselen zie een tendens naar architectuurstijlen die expliciet rekening houden met meeevalueren van het applicatielandschap met de business. Welke stijl er ook wordt gekozen, het is altijd een uitdaging om complexiteit te implementeren in het geheel en het overzicht te bewaren. 
 
 [next](https://github.com/skin27/integratie/wiki/ontwikkelingen)
