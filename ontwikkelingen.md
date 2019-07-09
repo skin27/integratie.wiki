@@ -71,9 +71,7 @@ Het duurt dus erg lang voordat een bedrijfsproces operationeel is. Zodra het ope
 Hoe doet het brein dat? Ten eerste gebruikt het miljarden generieke cellen (neuronen) die met elkaar zijn verbonden via dendrieten en synapsen. Ten tweede zijn er hersengebieden die gespecialiseerd zijn in het verwerken van bepaalde soorten informatie. Ten derde worden door bepaalde gedachte, bepaalde routes in het brein versterkt. Zou dit ook voor organisaties mogelijk zijn? Kan een bedrijf spontaan denken?
 
 
-## Paketten
-
-Er is al lang een beweging van om van monolieten naar kleinere componenten te gaan die in de loop van de tijd kunnen evolueren. Denk aan low-code technieken, integratiemodules, containers, microservices, API's enzovoorts. Componenten die bedrijven als Amazon en Netflix al intensief gebruiken om te reageren op veranderingen in de markt. Op het niveau van breinprocessen is er echter nog geen één.
+## Lagen
 
 Toekomstige technologieën zoals quantum computers, blockchain en AI maken deze informatieverwerking zeker tot realiteit. Maar hoe ver komen we al met de huidige technologieën? Het is goed om aan internet te denken. Het internet is ontworpen als een fault-tolerant netwerkprotocol. TCP/IP gebruikt hiervoor verschillende lagen:
 
@@ -88,9 +86,13 @@ Hoe kan dit op het niveau van informatie werken? Allereerst moet de gedachte aan
 
 ## Ketens
 
-Een bedrijf kan de volgende informatiebehoefte hebben: "Mag ik de informatie van artikel X van bedrijf Y?". Hoe ziet dan de informatieketen eruit zonder dat er een bedrijfsproces ontwikkelt moeten worden? In dit geval dient de informatie over wie de data kan zien al in het bericht te zijn meegegeven.
+Als het internet het levensader van de digitale wereld vormt, hoe ziet dan het brein eruit die data verwerkt? Naar deze analogie kunnen we hersenscellen het beste vergelijken met nodes. Een node is een schakel in de keten. Een plek waar data wordt bewerkt en doorgestuurd. Het doorsturen kan naar één plek of meerdere zijn. 
 
-Als het internet het lichaam van de digitale wereld vormt. Hoe kunnen we dan naar deze analogie het brein vormgeven? Het beste is om nodes te vergelijken met neuronen. Een node is plek waar data wordt bewerkt en doorgestuurd. Het doorsturen kan naar één plek of meerdere zijn. Stel de applicatie zijn ons bron.
+Er is al lang een beweging om ketens op te delen in kleinere schakels. Denk aan low-code technieken, integratiemodules, containers, microservices, API's enzovoorts. Daarnaast is er beweging om basis technologieën, protocollen, data en business afspraken publiekelijk toegankelijk te maken. Dit enerzijds door software open source te maken en anderzijds te standaardiseren. Om bedrijfsprocessen als een gedachte te laten verlopen, dienen al deze ontwikkelingen worden ingezet.
+
+Stel een bedrijf heeft de volgende informatiebehoefte: "Alle informatie over de vlaaien van het bedrijf van Anneke?". Hoe ziet dan de informatieketen eruit zonder dat er een apart bedrijfsproces ontwikkelt moeten worden? Als start node kunnen we de applicatie waar deze informatie wordt vastgelegd. Dit kan de Master Data Management applicatie zijn van bedrijf Y
+
+
 
 Het beste is om een gestandaardiseerd bericht (GS1, EDIFACT, HL7, OpenTrip) in dataformaat, zoals JSON of XML door te geven aan een node. Een node kan een middleware component zijn, zoals in hoofdstuk 3 aangegeven. Elk bedrijf kan een node in een cluster van nodes zijn (bijvoorbeeld een Kubernetescluster in de cloud). De node bevat bijvoorbeeld een AMQP broker die bericht filtert en doorstuurt naar andere nodes. De berichten komen op de broker via een generieke authenticatie en autorisatielaag (bijvoorbeeld iShare). De data stroom zou van de ene naar de andere node versleutelt tot het op een node komt van bestemming. Daar wordt ontsleutelt en komt het bij het doel aan. De doel kan of het standaard bericht direct verwerken of er iets een node voor functionele integratie en/of node voor technische integratie. Ten slotte wordt er bevestiging bericht terug gestuurd. Deze communicatie wordt in lange termijn geheugen opgeslagen om aan te tonen.
 De nodes (hersenscellen) worden dus niet geprogrammeerd, maar zijn software bouwblokken met een specifieke functie.
