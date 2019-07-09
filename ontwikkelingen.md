@@ -55,7 +55,7 @@ Een andere beweging is verdere mate van standaardisatie van data formaten. Denk 
 
 Een volgende stap zou zijn een gestandaardiseerde unit voor data uitwisseling. Een voorbeeld is [RDF](https://nl.wikipedia.org/wiki/Resource_Description_Framework) die als metamodel kan dien voor allerlei. Het voordeel is dan dat als je basis van bijvoorbeeld HL7 in de zorg kent ook de basis van GS1 kent. Naast de inhoudelijke standaardisatie is er ook standaardisatie van identiteit, autorisatie en authenticatie. Een voorbeeld is het afsprakenstelsel iShare. 
 
-# Databrain
+# DatabraINthecloud
 ## Keten van gestandaardiseerde eenheden voor het delen van data
 
 Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: welk deel van mijn hersenen gebruik ik, wat het pad is dat mijn gedachten hebben afgelegd en welke zenuwcellen zijn erbij betrokken. Stel je voor dat je zou eerst moeten specificeren welke neuronen deel uitmaken van één gedachte. Bedenk dat een brein gemiddeld 100 miljard neuronen heeft. Dit zou betekenen:
