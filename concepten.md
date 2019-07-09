@@ -2,7 +2,7 @@
 
 De buurvrouw bracht gisteren een lekkere taart. Het brengen op zich was natuurlijk niet het interessantste. Dat begon pas toen de taart werd aangesneden en opgegeten. Wanneer wordt het nu bij data interessant? 
 
-Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten die heen en weer gaat heeft ook een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen die data kunnen gebruiken en interpreteren. Ze eten als ware de data. 
+Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten die heen en weer gaat, heeft ook een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen die data kunnen gebruiken en interpreteren. Ze eten als ware de data. 
 
 Alle verschillende manieren om met data om te gaan dienen het doel om van data informatie te maken. Er zijn echter veel manieren om data te categoriseren en aan te duiden. 
 
@@ -15,7 +15,7 @@ Wanneer een dataverzameling wordt opgeslagen (meestal in een tekstbestand) dan b
 
 ### Data berichten	
 
-Een data bericht is een data verzameling dat onderweg is. Je kan het het beste vergelijken met een pakket dat onderweg is. Een data bericht is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan worden opgeslagen en vaak headers, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd. Headers zijn als ware de sticker op het pakket of de enveloppe van een brief.
+Een data bericht is een data verzameling dat onderweg is. Je kunt het het beste vergelijken met een pakket dat onderweg is. Een data bericht is meestal onderweg in een netwerk. Het heeft een inhoud dat vaak als data bestand kan worden opgeslagen en vaak headers, zoals een timestamp of een afzender. Binnen protocollen als HTTP of JMS zijn de berichtheaders gestandaardiseerd. Headers zijn als ware de sticker op het pakket of de enveloppe van een brief.
 
 ### Data interface
 
@@ -23,7 +23,7 @@ Een interface is het snijpunt waar twee componenten samenkomen. Bij een user int
 
 ### Data formaten
 
-Wanneer je de feiten van een data verzameling volgens een vaste structuur opslaat dan spreken we van een data formaat. De meest bekende data formaten binnen integratie zijn CSV, XML en JSON. In basis zijn data formaten tekst. De tekst is geordend volgens een aantal vaste regels.
+Wanneer je de feiten van een data verzameling volgens een vaste structuur opslaat dan spreken we van een data formaat. De meest bekende data formaten binnen integratie zijn CSV, XML en JSON. In basis zijn data formaten tekst. De tekst is geordend volgens enkele vaste regels.
 
 Omdat tekstbestanden niet technologie afhankelijk zijn, zie je dat deze veel gebruikt worden voor het uitwisselen van gegevens. De data formaten standaardiseren de wijze waarop de data wordt gestructureerd, zodat deze makkelijk verwerkt kunnen worden. Het zijn als ware de _containers_ die door schepen, treinen enzovoorts vervoert worden. De belangrijkste worden hier besproken.
 
@@ -77,7 +77,7 @@ Bij HTML zijn de tags al voorgedefinieerd om te worden geïnterpreteerd door een
 </taartjes>
 ```
 
-Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je een schema opstellen, wat voor jouw systeem een geldig XML is. In dit zogenoemde XSD (XML Schema Definition) bepaal je zelf de voorwaarden voor de tags. Op welke plek moet de tag <jarige> voorkomen? Is dit een tekstveld? Wat is de maximale lengte? Als je vervolgens een bestelling voor het bakken van een taart krijgt, kan je controleren of dit in het afgesproken formaat is.
+Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld door een schema op te stellen, wat voor jouw systeem een geldig XML is. In dit zogenoemde XSD (XML Schema Definition) bepaal je zelf de voorwaarden voor de tags. Op welke plek moet de tag <jarige> voorkomen? Is dit een tekstveld? Wat is de maximale lengte? Als je vervolgens een bestelling voor het bakken van een taart krijgt, kan je controleren of dit in het afgesproken formaat is.
 
 ```xml
 <taartjes>
@@ -87,7 +87,7 @@ Er zijn veel technieken gemaakt die XML kunnen verwerken. Bijvoorbeeld kan je ee
 </taartjes>
 ```
 
-Als de tag <aantal> niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
+Als de tag ```<aantal>``` niet in het schema staat dan wordt de bestelling afgekeurd. De buurvrouw vindt het een beetje veel om er twee te bakken, dat was niet de afspraak!
 
 Er zijn nog een hoop andere technieken die met XML overweg kunnen. Een belangrijke techniek voor data integratie is [XSLT](https://www.w3.org/TR/xslt/all/) (eXtensible Stylesheet Language Transformations). XSLT bouwt een nieuw document op en gebruikte waardes en velden uit het input document. Stel de ontvanger verwacht een andere volgorde van de tags en ook dat ze in het Engels is opgesteld. XSLT transformeert deze dan naar:
 
