@@ -30,7 +30,7 @@ Er staan geen verkeersborden of verkeerslichten, iedereen rijdt gewoon langs elk
 
 In het dierenrijk zijn ze wat dit betreft al verder. Bijen vliegen in zwermen door elkaar heen zonder elkaar ooit te raken. Met behulp van [bionics](https://en.wikipedia.org/wiki/Bionics) proberen ingenieurs nu drones precies zo te laten vliegen en zelfs samen te laten werken. In de logistieke sector zijn er experimenten die voertuigen, zoals auto's en vrachtwagen, met elkaar laten communiceren, waardoor het video van een Indiaas kruispunt ook in andere landen een alledaags verschijnsel zou kunnen worden. En dan zonder ongelukken natuurlijk.
 
-Eigenlijk wil je een direct en intuitieve manier om de digitale wereld om te gaan. Een veel directere aanpak die ik runtime delivery noem. Bij runtime delivery heeft een bedrijf directe online toegang tot de bouwblokken voor programma’s. Het is met andere woorden geen low-code-platform om nieuwe applicaties in het leven te roepen, maar een ‘high-code’-dienst om een bedrijf mee op te bouwen. De individuele bouwblokken vervullen slechts één enkele taak (separation of concerns) binnen een specifiek domein, compleet onafhankelijk van andere bouwblokken. Deze verschillende bouwblokken doen hun werk binnen de cloud. Dat zorgt voor een gestroomlijnde dienstverlening, die overal toegankelijk is. Dankzij runtime-delivery-bouwblokken kunnen bedrijfsontwikkelaars die nu nog afhankelijk zijn van Excel of low-code-platforms functionaliteiten toevoegen op bedrijfsniveau.
+Eigenlijk wil je een direct en intuitieve manier om met de digitale wereld om te gaan. Een veel directere aanpak die ik runtime delivery noem. Bij runtime delivery heeft een bedrijf directe online toegang tot de bouwblokken voor programma’s. Het is met andere woorden geen low-code-platform om nieuwe applicaties in het leven te roepen, maar een ‘high-code’-dienst om een bedrijf mee op te bouwen. De individuele bouwblokken vervullen slechts één enkele taak (separation of concerns) binnen een specifiek domein, compleet onafhankelijk van andere bouwblokken. Deze verschillende bouwblokken doen hun werk binnen de cloud. Dat zorgt voor een gestroomlijnde dienstverlening, die overal toegankelijk is. Dankzij runtime-delivery-bouwblokken kunnen bedrijfsontwikkelaars die nu nog afhankelijk zijn van Excel of low-code-platforms functionaliteiten toevoegen op bedrijfsniveau.
 
 Runtime delivery klinkt wellicht als een mooie toekomstdroom, maar het is nu al realiteit. Een goed voorbeeld van is een business rules engine (BRE) die totaal onafhankelijk van andere software functioneert. De BRE maakt gebruik van ‘Als … dan … anders’-constructies. Zo simpel dat een bedrijf ze gemakkelijk zelf aan kan passen. 
 
@@ -98,7 +98,7 @@ Een volgende stap zou zijn een gestandaardiseerde unit voor data uitwisseling. E
 # DatabraINthecloud
 ## Keten van gestandaardiseerde eenheden voor het delen van data
 
-Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: "welk deel van mijn hersenen gebruik ik?", "wat is het pad is dat mijn gedachten hebben afgelegd?" en "welke zenuwcellen zijn erbij betrokken?". Stel je voor dat voordat denkt, je eerst zou specificeren welke hersencellen deel uitmaken van één gedachte. Dit zou betekenen:
+Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: "welk deel van mijn hersenen gebruik ik?", "wat is het pad dat mijn gedachten hebben afgelegd?" en "welke zenuwcellen zijn erbij betrokken?". Stel je voor dat voordat denkt, je eerst zou specificeren welke hersencellen deel uitmaken van één gedachte. Dit zou betekenen:
 
 1. Een gedachte zou veel tijd kosten om te specificeren.
 2. We hebben minder tijd om na te denken.
@@ -106,7 +106,7 @@ Als je denkt, denk je gewoon. Een gedachte is onmiddellijk. Je denkt niet: "welk
 
 Dit is natuurlijk heel onnatuurlijk, maar dit is precies het geval voor bedrijfsprocessen. Bedrijfsprocessen zijn erg statisch. Managers, bedrijfsanalisten, architecten, procesontwerpers en integratie specialisten proberen de stukken te maken om processen te bouwen. Vervolgens verbinden ontwikkelaars, systeemingenieurs, integratiespecialisten en beheerders deze tot één bedrijfsproces.
 
-Het duurt dus erg lang voordat een bedrijfsproces operationeel is. Zodra het operationeel is, gebruikt het ook nog eens ontzettend veel energie. Momenteel gebruiken datacenters samen circa 100 miljard Kwh aan stroom. Dit groeit circa 4% per jaar, zodat in 2025 circa 1/5 van de totale energie consumptie door computers wordt gebruikt. De hersenen gebruiken gemiddeld 20 watt, waarmee ze zeer complexe taken kunnen uitvoeren. Het is interessant in dit opzicht te onderzoeken hoe het brein informatie verwerkt. 
+Het duurt dus erg lang voordat een bedrijfsproces operationeel is. Zodra het operationeel is, gebruikt het ook nog eens ontzettend veel energie. Momenteel gebruiken datacenters samen circa 100 miljard Kwh aan stroom. Dit groeit circa 4% per jaar, zodat in 2025 circa 1/5 van de totale energie consumptie wereldwijd door computers wordt gebruikt. De hersenen gebruiken gemiddeld 20 watt, waarmee ze zeer complexe taken kunnen uitvoeren. Het is interessant in dit opzicht te onderzoeken hoe het brein informatie verwerkt. 
 
 Het brein is niet één ding, maar opgebouwd uit verschillende gespecialiseerde delen, zoals de hersenstam, hypothalamus, amygdala en de hersenschors (cortex). De oudere delen kunnen snel intuïtieve reacties geven, terwijl de hersenschors meer cognitieve taken op zich neemt. De afzonderlijke delen zijn samen weer opgebouwd uit circa 100 miljoen hersencellen (neuronen). Elke hersencel is verbonden met verschillende andere hersencellen. Informatie wordt verwerkt doordat hersenscellen enerzijds iets doen en tegelijkertijd andere hersencellen aan sturen.
 
@@ -149,7 +149,7 @@ De nodes (hersenscellen) worden dus niet geprogrammeerd, maar zijn software bouw
 
 # De ideale taart
 
-Ideaal gezien zijn er geen barrières voor mensen en informatie. Het ideaal plaatje bestaat natuurlijk niet, omdat die vaak van de use case afhankelijk is en de realiteit weerbarstig is. Toch kan een betere integratie beter verwezenlijkt worden door de juiste mix van bovengenoemde nieuwe ontwikkelingen. Telkens als er nieuwe bouwblok bij komt voor verdere integratie, is er weer een stap gezet. Een stap in het verbinden van data. Een stap in het verbinden van mensen. Tijd voor een taartje.
+Ideaal gezien zijn er geen barrières voor mensen en informatie. Het ideaal plaatje bestaat natuurlijk niet, omdat elke situatie anders en de realiteit weerbarstig is. Toch kan een betere integratie verwezenlijkt worden door de juiste mix van bovengenoemde nieuwe ontwikkelingen. Telkens als er nieuwe bouwblok bij komt voor verdere integratie, is er weer een stap gezet. Een stap in het verbinden van data. Een stap in het verbinden van mensen. Kortom: Tijd voor een taart!
 
 
 
