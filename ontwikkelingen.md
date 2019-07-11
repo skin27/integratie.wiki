@@ -1,6 +1,6 @@
 ## Van modulaire software naar het modulaire bedrijf
 
-Net als een huis dat bestaat uit individuele bakstenen, bestaan programma’s uit stukjes code. Code wordt meestal gebundeld in modules. Programmeurs zijn het dan ook gewend om modulair te werken. Maar al die ‘bakstenen’ moeten wel bij elkaar gehouden worden. Zonder cement zou een huis immers onbewoonbaar zijn. Programmeurs spreken over het compileren van code. Wanneer een programma eenmaal gecompileerd is, is het cement hard. Gelukkig is gecompileerde software vaak flexibeler dan gehard cement. Denk bijvoorbeeld aan muziek. Wanneer je een opname opslaat in een digitaal bestand, kan het eindeloos gekopieerd worden. Probeer dat maar eens met een huis!
+Net als een huis bestaat uit individuele bakstenen, bestaan programma’s uit stukjes code. Code wordt meestal gebundeld in modules. Programmeurs zijn het dan ook gewend om modulair te werken. Maar al die ‘bakstenen’ moeten wel bij elkaar gehouden worden. Zonder cement zou een huis immers onbewoonbaar zijn. Programmeurs spreken over het compileren van code. Wanneer een programma eenmaal gecompileerd is, is het cement hard. Gelukkig is gecompileerde software vaak flexibeler dan gehard cement. Denk bijvoorbeeld aan muziek. Wanneer je een opname opslaat in een digitaal bestand, kan het eindeloos gekopieerd worden. Probeer dat maar eens met een huis!
 
 ### De limieten van code
 Digitaal kopiëren is makkelijk. Meestal willen we echter geen exacte kopie, maar bepaalde elementen in een applicatie veranderen. Dat gaat normaliter als volgt: de gebruiker vermeldt de nieuwe vereisten bij de programmeur als concrete issues. Vervolgens gaat de programmeur aan de slag om het programma aan te passen, de code wederom te compileren en te delen met de gebruiker. 
@@ -34,7 +34,7 @@ Runtime delivery klinkt wellicht als een mooie toekomstdroom, maar het is nu al 
 
 # Integrated data
 
-Hoe zit dit nu met data integratie? Ook hier zijn trends en experimenten die applicaties sneller en makkelijker met elkaar kan integreren. Naast low-code voor integratie zijn dit bijvoorbeeld containers, cloud, streaming en datahubs.
+Hoe zit dit nu met data integratie? Ook hier zijn trends en experimenten die applicaties sneller en makkelijker met elkaar kan integreren. Naast low-code voor integratie zijn dit bijvoorbeeld containers, (hybdrid) cloud, streaming en datahubs.
 
 ## Containers als legoblokken
 
@@ -58,11 +58,6 @@ In de vorige paragraaf werd idee om integratie componenten onderdeel te laten zi
 
 Zodra de cloud provider de servers automatisch in het cluster voor je schaalt, wordt er gesproken van serverless. Soms gaat dit met behulp van functies die je kan aanroepen (OpenWhisk, Azure function en AWS Lambda). Ook deze functies zijn bouwblokken. Het is ook mogelijk om zelf serverless functies/workloads te maken met behulp van [KNative](https://github.com/knative/).
 
-
-# Flexibele Data integratie
-
-We hebben Docker al genoemd, maar daarnaast vinden er nog een aantal ontwikkelingen plaats die een meer flexibele en intelligentere manier van data integreren mogelijk maken.
-
 ## Quic
 
 Het internet is oorspronkelijk ontwikkelt bij de Amerikaanse defensie. Doel was een robuust decentraal netwerk te bouwen die nog steeds werkt, als een deel uitvalt bijvoorbeeld door een aanval of door een aanslag. Deze is oorspronkelijk opgebouwd op basis van het TCP protocol. Dit protocol breekt data op in kleine pakketten die door meerdere netwerklagen gaan en zet deze bij de client weer in elkaar. Deze data pakketten kunnen dynamisch meerdere routes afleggen tot het op plaats van bestemming komt. 
@@ -75,9 +70,15 @@ Daarnaast is het de vraag of het idee van robuuste datapakketten die via verschi
 
 We kennen streaming voornamelijk van streaming media en diensten als Netflix. Hier hoef je niet eerst de media te downloaden voor het te consumeren. Bij integratie gaat het om een stroom van data die al geconsumeerd (en gebruikt wordt) voordat het geheel binnen is. Deels kan dit al worden bereikt door data in kleine gedeeltes op te delen en op basis van events te triggeren.
 
-## Low-Code
+## Low-Code en iPaas
 
-Low-code ontwikkelomgevingen proberen bij de creatie van een applicatie, de code zoveel mogelijk te minimaliseren. Vaak ligt de nadruk bij modeleren en het maken van grafische user interfaces. Zulke omgevingen zijn ook wel bekend onder de naam Rapid Application Development of Model-Driven development. Idee is natuurlijk dat je sneller, dichter bij de business en meer gestandaardiseerd applicaties kan creëren. Bedrijven als Outsystems en Mendix hebben goede resultaten geboekt om hiermee mobiele/webapplicaties te bouwen. Low-code omgevingen zijn vaak te beperkt om integratie modules of data interfaces mee te bouwen. Toch zie je dat de concepten van een meer high-level manier van integreren belangrijker wordt. Voorbeeld van een low-code integratie module is Apache NiFi waar je in de browser data flows moduleert en de eigenschappen configureert. Low-code integratie.
+Low-code ontwikkelomgevingen proberen bij de creatie van een applicatie, de code zoveel mogelijk te minimaliseren. Vaak ligt de nadruk bij modeleren en het maken van grafische user interfaces. Zulke omgevingen zijn ook wel bekend onder de naam Rapid Application Development of Model-Driven development. Idee is natuurlijk dat je sneller, dichter bij de business en meer gestandaardiseerd applicaties kan creëren. Bedrijven als Outsystems en Mendix hebben goede resultaten geboekt om hiermee mobiele/webapplicaties te bouwen. Low-code omgevingen zijn vaak te beperkt om integratie modules of data interfaces mee te bouwen. Daarnaast levert de platform een specifieke applicatie op.
+
+iPaas (Integration Platform as a service) concentreren zich juist op integratie functionaliteit die op een low-code wijze gebouwd worden in de browser. Een voorbeeld is Dell Boomi. Deze low-code en as-a-service concepten om op een meer high-level manier van integreren worden belangrijker. 
+
+Het probleem is dat deze platformen vaak een gesloten ecosysteem zijn. Ze redeneren niet vanuit de bouwblokken van een bedrijf, maar vanuit het platform. De business en platform zijn nooit gelijk, daarom zou je een kleine onafhankelijke en open modules willen die een specifieke functionaliteit bevatten.
+
+In runtime delivery gaat het erom de concepten van low-code en as-a-service in een specifieke module te plaatsen die draait in een container. Voorbeelden van low-code integratie modules zijn [Assimbly Gateway](https://github.com/assimbly/gateway), [RabbitMQ](https://www.rabbitmq.com/) en [Apache NiFi](http://nifi.apache.org/). Dit zijn voorbeeld van kant-en-klare bouwblokken waarmee samen één geheel kan worden gebouwd. Als één bouwblok niet meer voldoet of er betere bouwblok is dan hoef je alleen dit bouwblok te vervangen.
 
 ## Standaardisatie en data knooppunten
 
