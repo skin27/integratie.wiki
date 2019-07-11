@@ -1,15 +1,3 @@
-Het boek startte met het feit dat mensen een stuk flexibeler zijn dan systemen. Denk maar aan de volgende type video's:
-
-<html>
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=GErEbUXCpiM"><img src="https://img.youtube.com/vi/GErEbUXCpiM/0.jpg" alt="IMAGE ALT TEXT"></a>
-</div>
-</html>
-
-Er staan geen verkeersborden of verkeerslichten, iedereen rijdt gewoon langs elkaar heen. En dit gaat meestal op magische wijze goed. Nou ja, bijna dan. Er bestaan evenveel filmpjes op YouTube waarbij het dan ook net fout gaat. Het punt is natuurlijk dat we stiekem toch ook op magische wijze data tussen applicaties willen laten stromen. 
-
-In het dierenrijk zijn ze wat dit betreft al verder. Bijen vliegen in zwermen door elkaar heen zonder elkaar ooit te raken. Met behulp van [bionics](https://en.wikipedia.org/wiki/Bionics) proberen ingenieurs nu drones precies zo te laten vliegen en zelfs samen te laten werken. In de logistieke sector zijn er experimenten die voertuigen, zoals auto's en vrachtwagen, met elkaar laten communiceren, waardoor het video van een Indiaas kruispunt ook in andere landen een alledaags verschijnsel zou kunnen worden. En dan zonder ongelukken natuurlijk.
-
 ## Van modulaire software naar het modulaire bedrijf
 
 Net als een huis dat bestaat uit individuele bakstenen, bestaan programma’s uit stukjes code. Code wordt meestal gebundeld in modules. Programmeurs zijn het dan ook gewend om modulair te werken. Maar al die ‘bakstenen’ moeten wel bij elkaar gehouden worden. Zonder cement zou een huis immers onbewoonbaar zijn. Programmeurs spreken over het compileren van code. Wanneer een programma eenmaal gecompileerd is, is het cement hard. Gelukkig is gecompileerde software vaak flexibeler dan gehard cement. Denk bijvoorbeeld aan muziek. Wanneer je een opname opslaat in een digitaal bestand, kan het eindeloos gekopieerd worden. Probeer dat maar eens met een huis!
@@ -28,18 +16,31 @@ De functionaliteiten van low-code-platforms groeien. Dat is ook wel nodig om fle
 
 ## Runtime delivery
 
-Eigenlijk wil je dat bedrijfsvoering niet afhankelijk is van software, maar dat het bedrijf de software is. Een veel directere aanpak die ik runtime delivery noem. Bij runtime delivery heeft een bedrijf directe online toegang tot de bouwblokken voor programma’s. Het is met andere woorden geen low-code-platform om nieuwe applicaties in het leven te roepen, maar een ‘high-code’-dienst om een bedrijf mee op te bouwen. De individuele bouwblokken vervullen slechts één enkele taak (separation of concerns) binnen een specifiek domein, compleet onafhankelijk van andere bouwblokken. Deze verschillende bouwblokken doen hun werk binnen de cloud. Dat zorgt voor een gestroomlijnde dienstverlening, die overal toegankelijk is. Dankzij runtime-delivery-bouwblokken kunnen bedrijfsontwikkelaars die nu nog afhankelijk zijn van Excel of low-code-platforms functionaliteiten toevoegen op bedrijfsniveau.
-Van datastroom naar bedrijfsproces
+Het boek startte met het feit dat mensen een stuk flexibeler zijn dan systemen. Denk maar aan de volgende type video's:
+
+<html>
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=GErEbUXCpiM"><img src="https://img.youtube.com/vi/GErEbUXCpiM/0.jpg" alt="IMAGE ALT TEXT"></a>
+</div>
+</html>
+
+Er staan geen verkeersborden of verkeerslichten, iedereen rijdt gewoon langs elkaar heen. En dit gaat meestal op magische wijze goed. Nou ja, bijna dan. Er bestaan evenveel filmpjes op YouTube waarbij het dan ook net fout gaat. Het punt is natuurlijk dat we stiekem toch ook op magische wijze data tussen applicaties willen laten stromen. 
+
+In het dierenrijk zijn ze wat dit betreft al verder. Bijen vliegen in zwermen door elkaar heen zonder elkaar ooit te raken. Met behulp van [bionics](https://en.wikipedia.org/wiki/Bionics) proberen ingenieurs nu drones precies zo te laten vliegen en zelfs samen te laten werken. In de logistieke sector zijn er experimenten die voertuigen, zoals auto's en vrachtwagen, met elkaar laten communiceren, waardoor het video van een Indiaas kruispunt ook in andere landen een alledaags verschijnsel zou kunnen worden. En dan zonder ongelukken natuurlijk.
+
+Eigenlijk wil je een direct en intuitieve manier om de digitale wereld om te gaan. Een veel directere aanpak die ik runtime delivery noem. Bij runtime delivery heeft een bedrijf directe online toegang tot de bouwblokken voor programma’s. Het is met andere woorden geen low-code-platform om nieuwe applicaties in het leven te roepen, maar een ‘high-code’-dienst om een bedrijf mee op te bouwen. De individuele bouwblokken vervullen slechts één enkele taak (separation of concerns) binnen een specifiek domein, compleet onafhankelijk van andere bouwblokken. Deze verschillende bouwblokken doen hun werk binnen de cloud. Dat zorgt voor een gestroomlijnde dienstverlening, die overal toegankelijk is. Dankzij runtime-delivery-bouwblokken kunnen bedrijfsontwikkelaars die nu nog afhankelijk zijn van Excel of low-code-platforms functionaliteiten toevoegen op bedrijfsniveau.
 
 Runtime delivery klinkt wellicht als een mooie toekomstdroom, maar het is nu al realiteit. Een goed voorbeeld van is Progress Corticon, een business rules engine die totaal onafhankelijk van andere software functioneert. Corticon maakt gebruik van ‘Als … dan … anders’-constructies. Zo simpel dat een bedrijf ze gemakkelijk zelf aan kan passen. 
 
 # Integrated data
 
-Hoe zit dit met data integratie? Ook hier zijn trends en experimenten die applicaties sneller en makkelijker met elkaar kan integreren. Voorbeeld zijn containers, cloud, low-code, streaming en datahubs.
+Hoe zit dit nu met data integratie? Ook hier zijn trends en experimenten die applicaties sneller en makkelijker met elkaar kan integreren. Naast low-code voor integratie zijn dit bijvoorbeeld containers, cloud, streaming en datahubs.
 
 ## Containers als legoblokken
 
-Een analogie die al langer in software wordt gebruikt is _lego_. Het laat je met eenvoudige bouwstenen complexe constructies bouwen. Uiteraard beginnend met instructies, maar ten slotte kunnen creatieve gebruikers allerlei constructies zelf bedenken en bouwen. Aan lego blokken zit ook een andere kant. Immers een beperkte set bouwblokken en materialen kan ook beperkend zijn en het is soms lastig te vertalen naar de praktijk. In software wil je bouwblokken die een zekere flexibiliteit bieden en naadloos op elkaar aansluiten.
+Een analogie die al langer in software wordt gebruikt is _lego_. Het laat je met eenvoudige bouwstenen complexe constructies bouwen. Uiteraard beginnend met instructies, maar ten slotte kunnen creatieve gebruikers allerlei constructies zelf bedenken en bouwen. Het mooie van lego is dat in tegenstelling toe de baksteen, de legostenen weer uit elkaar kan halen en telkens iets nieuws van kan bouwen.
+
+Aan lego blokken zit ook een andere kant. Immers een beperkte set bouwblokken en materialen kan ook beperkend zijn en het is soms lastig te vertalen naar de praktijk. In software wil je bouwblokken die een zekere flexibiliteit bieden en naadloos op elkaar aansluiten.
 
 Een andere analogie die tegenwoordig veel wordt gebruikt zijn containers. Containers ontkoppelen bijvoorbeeld de goederen van het transportmiddel en standaardiseren het formaat. Een container of deze nu op een containerschip, een vrachtwagen of een trein, ze hebben allemaal dezelfde afmetingen. Van de buitenkant weten we niet wat er in zit. In data integratie hebben data formaten al enigszins deze functie. Maar het gangbare voorbeeld binnen software is tegenwoordig natuurlijk [Docker](https://en.wikipedia.org/wiki/Docker_(software)) containers. Docker is een lichtgewicht laag (die in seconden is op te starten), waar in je software componenten plaatst. Het grote voordeel is dat dezelfde Docker container overal werkt, in plaats van 'het werkt op mijn computer'. Doordat Docker containers makkelijk zijn aan te maken en te starten, is het niet ongebruikelijk dat er honderden containers in een cluster draaien en met elkaar samenwerken. 
 
