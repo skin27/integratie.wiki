@@ -1,6 +1,6 @@
 ## Van modulaire software naar het modulaire bedrijf
 
-Net als een huis bestaat uit individuele bakstenen, bestaan programma’s uit stukjes code. Code wordt meestal gebundeld in modules. Programmeurs zijn het dan ook gewend om modulair te werken. Maar al die ‘bakstenen’ moeten wel bij elkaar gehouden worden. Zonder cement zou een huis immers onbewoonbaar zijn. Programmeurs spreken over het compileren van code. Wanneer een programma eenmaal gecompileerd is, is het cement hard. Gelukkig is gecompileerde software vaak flexibeler dan gehard cement. Denk bijvoorbeeld aan muziek. Wanneer je een opname opslaat in een digitaal bestand, kan het eindeloos gekopieerd worden. Probeer dat maar eens met een huis!
+Net als een huis bestaat uit individuele bakstenen, bestaan programma’s uit stukjes code. Deze code wordt meestal gebundeld in modules. Programmeurs zijn het dan ook gewend om modulair te werken. Maar al die ‘bakstenen’ moeten wel bij elkaar gehouden worden. Zonder cement zou een huis immers onbewoonbaar zijn. Programmeurs spreken over het compileren van code. Wanneer een programma eenmaal gecompileerd is, is het cement hard. Gelukkig is gecompileerde software vaak flexibeler dan gehard cement. Denk bijvoorbeeld aan muziek. Wanneer je een opname opslaat in een digitaal bestand, kan het eindeloos gekopieerd worden. Probeer dat maar eens met een huis!
 
 ### De limieten van code
 Digitaal kopiëren is makkelijk. Meestal willen we echter geen exacte kopie, maar bepaalde elementen in een applicatie veranderen. Dat gaat normaliter als volgt: de gebruiker vermeldt de nieuwe vereisten bij de programmeur als concrete issues. Vervolgens gaat de programmeur aan de slag om het programma aan te passen, de code wederom te compileren en te delen met de gebruiker. 
@@ -11,8 +11,10 @@ De programmeur kan de gebruiker meer invloed geven door opties of configuratiebe
 
 Low-code is een van de manieren om deze gapende afstand toch te overbruggen. In plaats van een programmeertaal gebruikt low-code visuele bouwblokken en modelleringstools om bepaalde functionaliteiten te creëren. Nadeel is dat het niet gemakkelijk is om een low-code platform te bouwen. Voor elk onderdeel van een programma – zoals de gebruikersinterface, datamodellen of business logic – zijn andere vormen van visualisatie nodig.
 
-Op dit vlak is code toch universeler, aangezien alles wordt gepresenteerd als tekst. Er wordt al jaren getracht om low-code-platforms te creëren, maar dit leidde vooralsnog tot inflexibele en niet-draagbare programma’s. Recent hebben Mendix, Outsystems, Betty Blocks en Progress Kinvey wél vooruitgang weten te boeken met low-code. Het is natuurlijk nog steeds niet zo open en uitgebreid als de meeste programmeertalen, maar er kunnen volwaardige applicaties mee worden gebouwd.
-De functionaliteiten van low-code-platforms groeien. Dat is ook wel nodig om flexibele programma’s te maken. De keerzijde is dat low-code-programma’s steeds lastiger worden om te bouwen. Er verschijnen steeds vaker low-code-platformspecialisten om alles in goede banen te leiden. Dat ondermijnt de vrijheid en toegankelijkheid van low-code. Low-code is onderdeel van de oplossing, doordat het programmeren dichter bij de bedrijfspraktijk brengt. Maar het is niet de oplossing voor het centrale probleem van applicatiebouw: programma’s zijn alleen modulair tijdens het bouwproces en niet wanneer ze in gebruik zijn.
+Op dit vlak is code toch universeler, aangezien alles wordt gepresenteerd als tekst. Er wordt al jaren getracht om low-code-platforms te creëren, maar dit leidde vooralsnog tot inflexibele en non-portable programma’s. Recent hebben Mendix, Outsystems, Betty Blocks en Progress Kinvey wél vooruitgang weten te boeken met low-code. Het is natuurlijk nog steeds niet zo open en uitgebreid als de meeste programmeertalen, maar er kunnen volwaardige applicaties mee worden gebouwd.
+De functionaliteiten van low-code-platforms groeien. Dat is ook wel nodig om flexibele programma’s te maken. 
+
+De keerzijde is dat low-code-programma’s steeds lastiger worden om te bouwen. Er verschijnen steeds vaker low-code-platformspecialisten om alles in goede banen te leiden. Dat ondermijnt de vrijheid en toegankelijkheid van low-code. Low-code is onderdeel van de oplossing, doordat het programmeren dichter bij de bedrijfspraktijk brengt. Maar het is niet de oplossing voor het centrale probleem van applicatiebouw: programma’s zijn alleen modulair tijdens het bouwproces en niet wanneer ze in gebruik zijn.
 
 ## Runtime delivery
 
@@ -30,7 +32,7 @@ In het dierenrijk zijn ze wat dit betreft al verder. Bijen vliegen in zwermen do
 
 Eigenlijk wil je een direct en intuitieve manier om de digitale wereld om te gaan. Een veel directere aanpak die ik runtime delivery noem. Bij runtime delivery heeft een bedrijf directe online toegang tot de bouwblokken voor programma’s. Het is met andere woorden geen low-code-platform om nieuwe applicaties in het leven te roepen, maar een ‘high-code’-dienst om een bedrijf mee op te bouwen. De individuele bouwblokken vervullen slechts één enkele taak (separation of concerns) binnen een specifiek domein, compleet onafhankelijk van andere bouwblokken. Deze verschillende bouwblokken doen hun werk binnen de cloud. Dat zorgt voor een gestroomlijnde dienstverlening, die overal toegankelijk is. Dankzij runtime-delivery-bouwblokken kunnen bedrijfsontwikkelaars die nu nog afhankelijk zijn van Excel of low-code-platforms functionaliteiten toevoegen op bedrijfsniveau.
 
-Runtime delivery klinkt wellicht als een mooie toekomstdroom, maar het is nu al realiteit. Een goed voorbeeld van is Progress Corticon, een business rules engine die totaal onafhankelijk van andere software functioneert. Corticon maakt gebruik van ‘Als … dan … anders’-constructies. Zo simpel dat een bedrijf ze gemakkelijk zelf aan kan passen. 
+Runtime delivery klinkt wellicht als een mooie toekomstdroom, maar het is nu al realiteit. Een goed voorbeeld van is een business rules engine (BRE) die totaal onafhankelijk van andere software functioneert. De BRE maakt gebruik van ‘Als … dan … anders’-constructies. Zo simpel dat een bedrijf ze gemakkelijk zelf aan kan passen. 
 
 # Integrated data
 
@@ -38,7 +40,7 @@ Hoe zit dit nu met data integratie? Ook hier zijn trends en experimenten die app
 
 ## Containers als legoblokken
 
-Een analogie die al langer in software wordt gebruikt is _lego_. Het laat je met eenvoudige bouwstenen complexe constructies bouwen. Uiteraard beginnend met instructies, maar ten slotte kunnen creatieve gebruikers allerlei constructies zelf bedenken en bouwen. Het mooie van lego is dat in tegenstelling toe de baksteen, de legostenen weer uit elkaar kan halen en telkens iets nieuws van kan bouwen.
+Een analogie die al langer in software wordt gebruikt is _lego_. Het laat je met eenvoudige bouwstenen complexe constructies bouwen. Uiteraard beginnend met instructies, maar ten slotte kunnen creatieve gebruikers allerlei constructies zelf bedenken en bouwen. Het mooie van lego is dat in tegenstelling tot bakstenen, de legostenen weer uit elkaar kan halen en telkens iets nieuws van kan bouwen.
 
 Aan lego blokken zit ook een andere kant. Immers een beperkte set bouwblokken en materialen kan ook beperkend zijn en het is soms lastig te vertalen naar de praktijk. In software wil je bouwblokken die een zekere flexibiliteit bieden en naadloos op elkaar aansluiten.
 
@@ -46,25 +48,24 @@ Een andere analogie die tegenwoordig veel wordt gebruikt zijn containers. Contai
 
 Het is ook geen wonder dat in analogie met de eerdere analogie van een zwerm bijen een Docker cluster wordt vermarkt onder de term Docker Swarm. Docker is in elk geval een goede basisbouwblok voor integratie. Een integratie module werkt dan als [microservice](https://microservices.io/). Je kan containers hebben die de technische integratie (gateway/brokers) rol vervullen en modules die de functionele integratie rol vervullen (DataFlow/ESB/API). Het idee is dat deze modules in het cluster, zoals Docker Swarm of nog populairder [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) worden opgenomen. 
 
-Het verschil van deze bouwblokken is dat deze zich op een hoger niveau bevinden dan code. Vanuit code bouw je applicaties. Nadat deze applicaties in containers zitten, bouw je vanuit containers ketens. Deze ketens bestaan aan de ene kant uit applicatie containers en de andere kant containers met een integratie component. 
+Het verschil van deze bouwblokken is dat deze zich op een hoger niveau bevinden dan code. Vanuit code bouw je applicaties. Nadat deze applicaties in containers zitten, bouw je vanuit containers ketens. Deze ketens bestaan aan de ene kant uit applicatie containers en de andere kant containers met een integratie componenten. Het is een combinatie van de drie analogiën:
 
-Elke container heeft dus een eigen service. Door middel service discovery worden nieuwe containers automatisch opgenomen in een cluster. Vanuit de keten gedacht is deze [serverless](https://en.wikipedia.org/wiki/Serverless_computing). Dat wil zeggen dat hardware resources automatisch worden toegedeeld. Zodra er meer data door een keten stroomt kan het automatisch opschalen. Het kan nog een stap verder gaan door ook op software niveau automatisch integratie modules/schakels er tussen en bij te plaatsen.
+   1) Lego als bouwblok
+   2) Containers als standaard manier van verpakken en verplaatsen van software
+   3) Een zwerm voor het dynamisch clusteren van containers/toevoegen bouwenblokken
+
+
+## Serverless
+ 
+Elke container is dus een eigen service. Door middel service discovery worden nieuwe containers automatisch opgenomen in een cluster. Vanuit de keten gedacht is deze [serverless](https://en.wikipedia.org/wiki/Serverless_computing). Dat wil zeggen dat hardware resources automatisch worden toegedeeld. Zodra er meer data door een keten stroomt kan het automatisch opschalen. Het kan nog een stap verder gaan door ook op software niveau automatisch integratie modules/schakels er tussen en bij te plaatsen.
 
 ## Hybrid cloud
 
 Hybrid cloud is een applicatielandschap die van een mix van omgevingen gebruik maakt om applicaties te hosten. Bijvoorbeeld on premisse, private cloud and public cloud (AWS/Azure). Dit biedt meer opties waar applicatie en business functionaliteit wordt uitgevoerd, maar brengt voor data integratie wel uitdagingen met zich mee. Ten eerste afhankelijkheid tussen netwerken en meer security barrières. Een feit is dat hybrid cloud gangbaar is geworden en data integratie hier mee om moet kunnen gaan.
 
-In de vorige paragraaf werd idee om integratie componenten onderdeel te laten zijn van een container cluster, maar hoe zit dan met een hybrid cloud? Cloud Native Application Bundle ([CNAB](https://github.com/deislabs/cnab-spec/blob/master/100-CNAB.md)) zijn een nieuw initiatief van onder andere Microsoft, VMWare, Docker en IBM die zorgt dat containers in elke type cluster kunnen draaien. Een Docker container op zich werkt overal, maar dit geldt niet altijd in verbinding met een cluster (Azure, Amazon, OpenShift). CNAB maakt dit mogelijk.
+In de vorige paragraaf werd idee om integratie componenten onderdeel te laten zijn van een container cluster, maar hoe zit dan met een hybrid cloud? Een hybrid cloud wil zeggen dat er een combinatie is van on premisse, private cloud en één of meer public clouds (Azure, AWS). Cloud Native Application Bundle ([CNAB](https://github.com/deislabs/cnab-spec/blob/master/100-CNAB.md)) zijn een nieuw initiatief van onder andere Microsoft, VMWare, Docker en IBM die zorgt dat containers in elke type cluster kunnen draaien. Een Docker container op zich werkt overal, maar dit geldt niet altijd in verbinding met een cluster (Azure, Amazon, OpenShift). CNAB maakt dit mogelijk.
 
 Zodra de cloud provider de servers automatisch in het cluster voor je schaalt, wordt er gesproken van serverless. Soms gaat dit met behulp van functies die je kan aanroepen (OpenWhisk, Azure function en AWS Lambda). Ook deze functies zijn bouwblokken. Het is ook mogelijk om zelf serverless functies/workloads te maken met behulp van [KNative](https://github.com/knative/).
-
-## Quic
-
-Het internet is oorspronkelijk ontwikkelt bij de Amerikaanse defensie. Doel was een robuust decentraal netwerk te bouwen die nog steeds werkt, als een deel uitvalt bijvoorbeeld door een aanval of door een aanslag. Deze is oorspronkelijk opgebouwd op basis van het TCP protocol. Dit protocol breekt data op in kleine pakketten die door meerdere netwerklagen gaan en zet deze bij de client weer in elkaar. Deze data pakketten kunnen dynamisch meerdere routes afleggen tot het op plaats van bestemming komt. 
-
-Bovenop het TCP is later HTTP protocol gebruikt om websites te draaien. Inmiddels is dit zo gegroeid dat het tegen de beperkingen aan loopt. Er is daarom behoefte aan veiliger en robuuster internet. Deze zijn initiatieven op het TCP protocol te vervangen door het QUIC protocol en HTTP door HTTP/3. Nu is dat een boek op zich, wat overigens al geschreven is en [hier](https://http3-explained.haxx.se/en/) te lezen is. Wel is de verwachting dat toekomstige integratie modules, zoals brokers, van Quic gebruik gaan maken.
-
-Daarnaast is het de vraag of het idee van robuuste datapakketten die via verschillende routes op plaats van bestemming komen, ook in de applicatie laag kan worden verwezenlijkt. Dus als één integratiemodule niet kan worden bereikt dat deze door een andere module kan worden verwerkt.
 
 ## Streaming en Reactive
 
@@ -76,9 +77,17 @@ Low-code ontwikkelomgevingen proberen bij de creatie van een applicatie, de code
 
 iPaas (Integration Platform as a service) concentreren zich juist op integratie functionaliteit die op een low-code wijze gebouwd worden in de browser. Een voorbeeld is Dell Boomi. Deze low-code en as-a-service concepten om op een meer high-level manier van integreren worden belangrijker. 
 
-Het probleem is dat deze platformen vaak een gesloten ecosysteem zijn. Ze redeneren niet vanuit de bouwblokken van een bedrijf, maar vanuit het platform. De business en platform zijn nooit gelijk, daarom zou je een kleine onafhankelijke en open modules willen die een specifieke functionaliteit bevatten.
+Het probleem is dat een platformen vaak een gesloten ecosysteem is. Niet vanuit de bouwblokken van een bedrijf, maar vanuit het platform wordt er geredeneerd. De business en platform zijn echter nooit gelijk, daarom zou je kleine onafhankelijke en open modules willen inzetten die een specifieke functionaliteit bevatten.
 
-In runtime delivery gaat het erom de concepten van low-code en as-a-service in een specifieke module te plaatsen die draait in een container. Voorbeelden van low-code integratie modules zijn [Assimbly Gateway](https://github.com/assimbly/gateway), [RabbitMQ](https://www.rabbitmq.com/) en [Apache NiFi](http://nifi.apache.org/). Dit zijn voorbeeld van kant-en-klare bouwblokken waarmee samen één geheel kan worden gebouwd. Als één bouwblok niet meer voldoet of er betere bouwblok is dan hoef je alleen dit bouwblok te vervangen.
+In runtime delivery gaat het erom de concepten van low-code en as-a-service in zo'n specifieke module te plaatsen die draait in een container. Voorbeelden van low-code integratie modules zijn [Assimbly Gateway](https://github.com/assimbly/gateway), [RabbitMQ](https://www.rabbitmq.com/) en [Apache NiFi](http://nifi.apache.org/). Dit zijn voorbeelden van kant-en-klare bouwblokken waarmee samen één geheel kan worden gebouwd. Als één bouwblok niet meer voldoet of er betere bouwblok is dan hoef je alleen dit bouwblok te vervangen. 
+
+## Quic
+
+Het internet is oorspronkelijk ontwikkelt bij de Amerikaanse defensie. Doel was een robuust decentraal netwerk te bouwen die nog steeds werkt, als een deel uitvalt bijvoorbeeld door een aanval of door een aanslag. Deze is oorspronkelijk opgebouwd op basis van het TCP protocol. Dit protocol breekt data op in kleine pakketten die door meerdere netwerklagen gaan en zet deze bij de client weer in elkaar. Deze data pakketten kunnen dynamisch meerdere routes afleggen tot het op plaats van bestemming komt. 
+
+Bovenop het TCP is later HTTP protocol gebruikt om websites te draaien. Inmiddels is dit zo gegroeid dat het tegen de beperkingen aan loopt. Er is daarom behoefte aan veiliger en robuuster internet. Deze zijn initiatieven op het TCP protocol te vervangen door het QUIC protocol en HTTP door HTTP/3. Nu is dat een boek op zich, wat overigens al geschreven is en [hier](https://http3-explained.haxx.se/en/) te lezen is. Wel is de verwachting dat toekomstige integratie modules, zoals brokers, van Quic gebruik gaan maken.
+
+Daarnaast is het de vraag of het idee van robuuste datapakketten die via verschillende routes op plaats van bestemming komen, ook in de applicatie laag kan worden verwezenlijkt. Dus als één integratiemodule niet kan worden bereikt dat deze door een andere module kan worden verwerkt.
 
 ## Standaardisatie en data knooppunten
 
