@@ -7,6 +7,7 @@
 * [Apache Avro](https://avro.apache.org/)
 * [CORBA](http://www.corba.org/)
 * [Dubbo](http://dubbo.incubator.apache.org/en-us/)
+* [gRPC](https://grpc.io/)
 * [Microsoft .Net Remoting](https://en.wikipedia.org/wiki/.NET_Remoting)
 * [RMI](https://en.wikipedia.org/wiki/Java_remote_method_invocation)
 * [TARS](https://github.com/TarsCloud/Tars)
