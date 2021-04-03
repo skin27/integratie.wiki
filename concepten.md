@@ -117,7 +117,7 @@ Net als XML is JSON (Javascript Object Notation) een data formaat voor gestructu
 Er zijn nog enkele alternatieven data formaten:
 
 * **[YAML](http://yaml.org/)** - Een data formaat die probeert om de benodigde syntax te minimaliseren. Het wordt veel gebruikt voor de configuratie van systemen en minder in data integratie.
-* **[Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview)** - Een data formaat ontwikkelt  door Google.
+* **[Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview)** - Een data formaat ontwikkelt  door Google. Deze met name met hoge performance ontwikkelt. Op basis van het data formaat kan code in verschillende talen gegenereerd worden om te lezen en te schrijven naar het formaat.
 * **[AXON](https://intellimath.bitbucket.io/axon/)** - AXON staat voor An eXtended Object Notation. Een data formaat voor het vastleggen en uitwisselen van objecten, documenten en data. Het poogt het beste van JSON, XML and YAML te combineren.
 * **[MARK](https://github.com/henry-luo/mark)** - MARK is een nieuw data formaat die probeert de voordelen van verschillende oudere formaten, zoals JSON, XML en YAML met elkaar te verenigen. 
 * **[TOML](https://github.com/toml-lang/toml)** -Tom's Obvious, Minimal Language is voor data en configuratie die eenvoudig vanuit verschillende programmeertalen te bewerken is.
