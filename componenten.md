@@ -178,7 +178,8 @@ Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over 
 Voorbeelden: 
 
 * [Apache Kafka](https://kafka.apache.org/)
-* [Apache Pulsar](https://pulsar.apache.org/)
+* [Apache Pulsar](https://tubemq.apache.org/en-us/)
+* [Apache TubeMQ](https://pulsar.apache.org/)
 * [Emittor](https://github.com/emitter-io/emitter)
 * [Hermes](https://github.com/allegro/hermes)
 * [NATS](https://nats.io/)
