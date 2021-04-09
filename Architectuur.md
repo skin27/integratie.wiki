@@ -2,13 +2,29 @@ Niet alleen Safwan vindt de taarten van Anneke erg lekker. Ook buurman Frans en 
 
 Uiteraard is er nog van alles nodig. Eerst aanmelden bij de kamer van koophandel. Dan een pand met werkruimte, spatels en pannen, ingrediënten enzovoorts. Anneke komt er als snel achter dat dit andere koek is. Er moet een assortiment vast worden gesteld. Er moeten grotere hoeveelheden op tijd klaar zijn. De hulp die ze heeft ingehuurd moet worden instrueert. 
 
-Ze besluit om eens planmatig te werk te gaan en een aantal processen op te stellen om de vaste kwaliteit voor haar bestaande fans te kunnen bieden. Ook wil ze nieuwe klanten trekken. Kortom het inrichten van de banketbakkerij en het vaststellen van de processen. Langzaamaan ontstaat er een succesvolle bakkerij met een professionele werkwijze.  
+Ze besluit om eens planmatig te werk te gaan om de vaste kwaliteit voor haar bestaande fans te kunnen bieden. Ook wil ze nieuwe klanten trekken. Kortom het inrichten van de banketbakkerij en het vaststellen van de processen. Langzaamaan ontstaat er een succesvolle bakkerij met een professionele werkwijze.  
 
-Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn. Hiervoor zijn requirements, faseringen, processen en architectuur van belang. Je kunt namelijk integratie software kopen, maar dit garandeert nog niet dat het voldoet aan de eisen en wensen van de klant. Als deze zaken niet op orde zijn, eerder het tegenovergestelde...
+
+# De fabriek
+
+Nog steeds is de output "taarten", maar nu niet één voor de buurman, maar duizenden. Voordat ze van de lopende band rollen, dient er eerst een fabriek te zijn. Er moet een stuk grond gekocht worden, er zal met een architect gepraat worden over het gebouw en de indeling van de fabriekshal, de machines die de taarten produceren, een docking platform van vrachtwagen en een kantoor. Daarnaast wil Anneke een relaxruimte en een kantine met gezond eten. Het kan niet elke dag feest zijn. 
+
+Een grote droom, een grote investering. Zowel Anneke als de architect die ze heeft ingehuurd willen een optimaal resultaat. Maar het budget en de uiteindelijke efficiëntie mag niet uit het oog worden verloren. De rol van architect is de wensen van de klant, de bouwers en de materialen bij elkaar te brengen. De orde van architecten geeft:
+
+"In de praktijk is de rol van de architect niet beperkt tot het opmaken van plannen, nodig voor het aanvragen van de vergunning, en het controleren van de uitgevoerde werken. Ze omvat ook de praktische begeleiding doorheen het bouwproces op basis van de specifiek overeengekomen architectenopdracht.
+
+De architect is uw vertrouwenspersoon die uw wensen omzet in werkelijkheid. Hij staat u bij in de keuze van bouwmaterialen en kan u helpen bij het opvragen en vergelijken van offertes, daarbij rekening houdend met de vakbekwaamheid en referenties van de uitvoerders en uw financiële slagkracht."
+
+Grote data integratie projecten hebben dezelfde voorwaarden om succesvol te zijn. Hiervoor zijn requirements, projecten en architectuur van belang. Je kunt namelijk integratie software componenten kopen, maar dit garandeert nog niet dat het voldoet aan de eisen en wensen van de klant. Als deze zaken niet op orde zijn, eerder het tegenovergestelde...
+
+Een integratiearchitect is verantwoordelijk voor de integratielaag. Deze laag bestaat enerzijds uit het integratieplatform (de fabriek), als de integraties (de lopende band die integraties opleveren). Voor laatste worden soms ook solutionarchitecten die zich richten op het verwezenlijke van de specifieke oplossing. De integratiearchitect werkt hierbij nauw samen met de entprise architect die organisatiebreed kijkt. 
+
+De basismaterialen waarover een integratiearchitect beschikt zijn de softwarecomponent, zoals brokers en ESB, beschreven in hoofdstuk 3. Op dit niveau spreek we nog of tools en frameworks. Zodra deze tools en frameworks op elkaar zijn afgestemd en geinstalleerd dan spreken we over een integratieplatform de fabriek staat.
+
 
 # Requirements
 
-Onder requirements verstaan we het in kaart brengen van de eisen en wensen van de klant. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software en data interfaces gebouwd bovenop deze software. Belangrijk bij beide is de verwachtingen van de klant helder krijgen. Handig is het om met checklist te werken. Hierdoor wordt niet alleen niets vergeten, maar geeft het ook inzicht in de complexiteit.
+De allereerst stap die een integratie doorloopt is de eisen en wensen van de organisatie in kaart te brengen. In dit kader spreken ook wel van business requirments. Soms wordt hier de hulp ingeroepen van een 'objectieve' derde partij die leveranciers- en technologie onafhankelijk advies geeft. Bij integratie onderscheidt men meestal tussen de implementatie van integratie software (het platform) en data integraties gebouwd bovenop dit platform. Belangrijk bij beide is de verwachtingen van de klant helder krijgen. Handig is het om met checklist te werken. Hierdoor wordt niet alleen niets vergeten, maar geeft het ook inzicht in de complexiteit.
 
 ## Voorbeeld Checklist implementatie
 
@@ -71,9 +87,9 @@ _Nieuwe situatie:_
 * Wat is het verwacht eindproduct vanuit de business/klant?
  
 
-## Checklist data interface
+## Checklist data integratie
 
-Bij integratie is het handig het volgende in het achterhoofd te houden:
+Bij integraties is het handig het volgende in het achterhoofd te houden:
 
 * Data staat centraal en niet applicaties.
 * Er zijn minstens 2 partijen betrokken.
@@ -116,87 +132,6 @@ Op basis van de requirement vanuit de checklist kan er een ontwerp van de data i
 4. Consumer: Beschrijving van de doelapplicaties (consumers) en de protocollen die ze gebruiken.
 
 Sommige gebruik tekst of een spreadsheet, andere gebruiken diagrammen voor het ontwerp.
-
-# Fases
-
-Een integratie omgeving opbouwen gaat grofweg in drie fases. Daarin worden telkens dezelfde stappen doorlopen.
-
-## Implementatiefase
-
-De implementatiefase kenmerkt zich door introductie, vervanging of vernieuwing van het integratieplatform. Integratieplatformen ondersteunen meestal meerdere architectuurstijlen. De eerste stap is vaak te bepalen welke architectuurstijl je kiest. Vaak zie je later dat er meerdere door elkaar lopen, maar dat zou zeker niet het uitgangspunt moeten te zijn. Uiteraard is dit een requirement die aanbod komt bij de aanschaf bij het integratieplatform.
-
-De tweede stap is inrichting van het platform. Bij cloud (iPaas) is deze stap al gedaan, maar bij on premisse zal het systeem geïnstalleerd en geconfigureerd moeten worden. In deze stap ben je nog niet met de daadwerkelijke integratie bezig, maar met de fundamenten om data interfaces te draaien. Je kan het vergelijken met een metrotunnel. Eerst moet de tunnel er zelf komen. De tunnel moet geboord worden en de wanden moeten gestut worden. 
-
-In de volgende fase ga je de daadwerkelijke rails leggen waar de metro over gaat rijden. In deze fase gaat het om de data die je over het platform laten lopen. Als je de data berichten heb vastgesteld die bij de implementatie van belang zijn, ga je ontwerp per data bericht maken. Elk data bericht is een aparte metrolijn. Elk station zou je als een aparte stap kunnen beschouwen die kunnen technische stap of een functionele stap zijn. Als alle stappen en wat in de stappen gebeurd compleet zijn dan is het ontwerp van de data interface af.
-
-Het hangt er een beetje van de werkwijze af, maar je kan het ontwerp van alle data interfaces van te voren vastleggen. Meestal wordt tegenwoordig een meer agile benadering gekozen, waarbij eerst een eenvoudig interface wordt opgezet, het ontwerp wordt aangepast en er steeds weer een schakel aan toe wordt gevoegd. 
-
-Je komt nu in de bouwfase. Hoe te bouwen is sterk afhankelijk van het integratieplatform. Het ene platform levert grafische tools, andere gaan van programmeren uit. Zodra het platform opgebouwd is zal in de testfase eerst gekeken worden of berichten van A naar B komen. Dit noemen we unit of technische testen. Vervolgens zal end-to-end ketentesten gedaan worden, waarbij gekeken wordt of de data gebruikt kan worden als informatie door de business. In sommige gevallen is er nog acceptatiefase door de eindgebruikers. De laatste fase is die van in productiename. Alle stappen van de OTAP-straat zijn doorlopen.
-
-## Uitbreidingsfase
-
-De uitbreidingsfase bouwt de interfaces op het platform verder uit. Net als een extra aftakking naar een andere wijk of een nieuw metrostation, komt er een aftakking naar een nieuw aangeschaft systeem. Zolang het applicatielandschap evalueert, evalueert het integratie platform mee. Dit kunnen nieuwe applicaties of data berichten zijn. 
-
-Bij elke uitbreiding zullen dezelfde stappen worden doorlopen. Dus ook bij een aanpassing aan een bestaande interface wordt er ontworpen, gebouwd, getest, geaccepteerd en in productie genomen. En net als in metrosysteem, vormen aanpassingen in een productieomgeving meer voorzichtigheid. Vaak ligt een metrosysteem in de nacht nog stil, maar integratiesysteem verwerken doorgaans 24/7 data.
-
-## Uitfaseringsfase
-
-De laatste fase is als het integratieplatform niet meer gebruikt wordt. Het kan zijn dat er nieuwe integratiecomponenten worden ingezet, een nieuwe architectuurstijl of een ander platform. Vaak zie dat er per databericht over wordt geschakeld.
-
-# Processen
-
-De belangrijkste processen van integratie::
-
-* Incident proces
-* Problem proces
-* Change proces
-* Release proces
-* Continuous Improvement proces
-* Application lifecycle management proces
-
-Incident/Problem/Change proces zijn niet anders voor integratie als voor andere software. Incident herstelt verstoringen, problem lost structurele fouten/verstoringen op en change begeleid wijzigingen. Het releaseproces beschrijven we wat uitgebreider.
-
-## Releaseproces
-
-In het begin was het nog makkelijk. Anneke bakte gewoon de taart en gaf die aan een gelukkig persoon. Piece of cake. Bij grote aantallen dien je leveranciers, medewerkers en klanten op elkaar af te stemmen. Ze moeten goed inzicht hebben in welke fase wat gebeurd. Zomaar aan de slag te gaan is een recept voor mislukking. 
-
-Bedrijven hebben vaak een groot applicatielandschap, waar overal in projecten en scrums gewerkt wordt. De interfaces (bijvoorbeeld API's) worden voortdurend aangepast. Een goed versiebeheer en releaseproces is daarom van cruciaal belang om niet alles in de soep te laten lopen.
-
-Het releaseproces zorgt er voor dat de code door alle verschillende fases gaat, dat in elke fase precies weet wie welke code heeft gemaakt en uitgerold.
-
-### OTAP
-
-Rechtstreeks in productie interfaces aanpassen is iets wat in elk bedrijf gebeurd. Hoe groter en complexer de omgeving, hoe meer de behoefte is gefaseerd en stapsgewijs te werk te gaan. Meestal wordt er gestart met een aparte ontwikkelomgeving. Zodra er ketentesten plaatsen vinden dan wordt er vaak een aparte testomgeving en voor gebruikerstesten een acceptatieomgeving. Laatste is meestal gelijk aan productie.
-
-De gangbare acroniem is hier OTAP straat (Ontwikkel, Test, Acceptatie, Productie) of in het Engels [DTAP](https://en.wikipedia.org/wiki/Development,_testing,_acceptance_and_production)(Development, Test, Acceptance, Production). Hoeveel omgevingen je nodig is vaak afhankelijk van bedrijfsgrootte. Een klein bedrijf heeft wellicht voldoen aan een OP of een OTP straat. Grotere bedrijven voegen soms nog een preproductie, een uitwijk of een opleidingsomgeving toe. 
-
-Een goed ingerichte OTAP-straat is het halve werk. Het voorkomt issues in productie, daar waar klanten, medewerkers of beheer direct last van hebben. Het voorkomt daar veel ergernissen en kosten. Toch is een goed ingerichte OTAP-straat vanuit integratie-perspectief lastig. Vaak zie je dat er bij aangesloten applicaties verschillen bestaan. Zo heeft de ene applicatie wel een acceptatieomgeving en de andere niet. Of is de rol verschillend. In dit geval zijn ketentesten lastig op te zetten.
-
-### Versiebeheer
-
-Versiebeheer of versioning houdt alle wijzigingen van alle code (tekstbestanden) bij. Er zijn hier twee smaken te vinden, namelijk centraal of decentraal. Bij centraal wordt de code centraal opgeslagen code wordt geupload/gedownload van een naar de server. Bekendste voorbeeld is [Subversion](https://subversion.apache.org/) (SVN). Bij decentrale versiebeheer heeft ieder een volledige kopie van de code en is er dus geen centrale server nodig. Bekendste voorbeeld is [GIT](https://git-scm.com/).
-
-Over het algemeen verschilt het versiebeheer bij integratie niet zozeer van gewone applicatieontwikkeling. Wel zie je dat applicatieontwikkeling vaak een applicatie in één project is ondergebracht, terwijl bij interfaces vaak meerdere projecten (tientallen) worden gebruikt.
-
-### Releases
-
-De code moet uiteindelijk samengesteld worden, zodat ze kunnen worden uitgerold op een OTAP omgeving. Bij applicatieontwikkeling wordt dan broncode omgezet naar binaire code. Vaak is dit voor integratie tools of platforms niet nodig, omdat ze al op een hoger niveau opereren. Een samenstelling van de tekstbestanden is dan vaak genoeg.
-
-### Tailoring
-
-Een issue dat met name voor de connectiviteit speelt is dat sommige parameters verschillen per omgeving. Op test zullen de berichten bijvoorbeeld naar een andere URL worden gestuurd dan op productie. Uiteraard mag dit niet omgedraaid worden. Om voor de juiste omgeving de juiste parameters te kiezen wordt gebruik gemaakt van tailoring. De broncode wordt tailor-made gemaakt voor een specifieke omgeving in de OTAP-straat. 
-
-### Deployment
-
-Dit bevat de daadwerkelijk installatie van de release op een specifieke omgeving in de OTAP-straat. De bouw van het installatie bestand en de uitrol is meestal op basis van een (build)script.
-
-### Build programming languages
-
-De taken in releaseproces zoals versiebeheer, releases, tailoren en deployen horen bij elkaar. Tegenwoordig zijn er meerdere Domain-Specifieke programmeertalen ([DSL](https://en.wikipedia.org/wiki/Domain-specific_language)) die zich op deze taken richten. Meest gangbare zijn [Ant](https://ant.apache.org/), [Maven](https://maven.apache.org/) en [Gradle](https://gradle.org/).
-
-### Communicatie
-
-Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren van releases. Het aankondigen geeft aan dat wanneer de release plaats vind en welke systemen er worden geraakt. Het toetsen gebeurt meestal door specialisten in bijvoorbeeld een Change Management/Advisory Board om de impact te bepalen en de afstemming met andere wijzigingen. Het publiceren geeft meestal aan dat de wijziging actief is en link naar de documentatie.
 
 
 # Architectuur
@@ -296,4 +231,45 @@ Het is echter goed om de techniek van de architectuurstijl te scheiden. Ook op e
 
 Belangrijkste is de architectuurstijlen en technieken optimaal in te zetten voor de organisatiedoeleinden. Doordat deze steeds sneller wisselen, is er een tendens naar architectuurstijlen die expliciet rekening houden met meeevalueren van het applicatielandschap met de business. Welke stijl er ook wordt gekozen, het is altijd een uitdaging om complexiteit te implementeren in het geheel en het overzicht te bewaren. 
 
-[next](https://github.com/skin27/integratie/wiki/ontwikkelingen)
+
+# De roadmap
+
+Met behulp van de software componenten, eisen en wensen en architectuurstijlen kan een schets van het inegratieplatform worden gemaakt. Dit is dus als ware de schets van de fabriek. De roadmap is de weg naar die fabriek toe. Het kan best zijn dat die weg lang is, d.w.z. delen van de fabriek moeten al operationeel zijn, terwijl andere delen later toegevoegd. Bij de Backery Groep richten ze zich bijvoorbeeld eerst op standaardtaarten, zoals appel- en slagroomtaarten. Later moet ook vlaaien, gebaks en bruidstaarten mogelijk zijn. 
+
+Zo kan bij integratie zich eerst richten op integraties met legacy systemen en later met API's. Gaan we eerst voor een ESB of voor een iPaas? Als de verschillende bouwstenen en welke eerst gelegd wordt bekend zijn dan gestart worden met de verwerving van deze bouwstenen. Meestal bouwen deze voor op de andere. Je bouwt eerst een deel van de fabriek, leert hier van een gaat door. Uiteraard is één van de voordelen van software bouwstenen dat deze flexibeler zijn. Een nadeel is wel dat soms niet helder is hoeveel werk de implementatie kost en wat het oplevert.
+
+Het is dus aan de hand van de grote van de fabriek voor mensen helder. Een werkplaats voor het maken van accu's voor de aftermarket is eenvoudiger dan een Gigafactory voor duizenden Tesla's. Dit is soms onduidelijk bij software. De roadmap, de detailtekeningen en milestones voor het opleveren van het integratieplatform zijn belangrijk om met de gebruikersorganisatie en andere stakeholders regelmatig te bespreken.
+
+De laatste fase is nog op de requirements van de specifieke bouwsteen. Daarna kan de selectie en verwerving (eventueel via een aanbesteding) plaatsvinden. Dit dient zorgvuldig te gebeuren, omdat deze producten rustig meer dan 10 jaar geberuikt worden. Hulp van derde partijen bij de selectie en ook het uitvoeren van een Proof-Of-Concept met de top 2/3 producten is voor grote organisaties vaak wenselijk.
+
+## Governance
+
+De klant en aannemer willen uiteraard op toe zien dat de fabriek en het produceren in de fabriek aan de verwachtingen voldoet. Hier is een stuk governance voor nodig. Bij integratie gaat het om de volgende drie zaken:
+
+### 1. Principes
+
+Architectuurprincipes zijn richtinggevende uitspraken die aangeven wat wenselijk is. Een architectuurprincipe kan worden gezien als een beleidsuitspraak die specifiek betrekking heeft op de inrichting van organisatie, processen en informatievoorziening. Bij integratie is het bijvoorbeeld vaak een principe van open standaarden (denk aan HTTP of OpenAPI) gebruik te maken. Een andere bekend princip is de van "ontkoppeling". Applicaties worden niet op elkaar aangepast (tightly-coupled), maar maken gebruik van berichten en middleware voor uitwisseling van gegevens.
+
+Een bekende lijst met zijn de NORA principes (https://www.noraonline.nl/wiki/Principes). Dit zijn principes van de overheid voor referentiearchitectuur. Ook buiten de overheid wordt vaak hier van gebruik gemaakt.
+
+### 2. Richtlijnen
+
+Aan de hand van richtlijnen (in het Engels meestal guidelines) wordt de implementatie gestuurd. Het zorgt dat je een vaste kwaliteit uitdraagt en ook bewust van bent als je hiervan afwijkt. In de bouw is bijvoorbeeld de richtlijn om de bouwstenen verzet neer te leggen, alle muren zijn dan niet alleen stevig, ze zien er ook hetzelfde uit. 
+
+Richtlijnen bij integraties richten zich vaak op vragen als:
+
+1) Welke patterns horen op de integratielaag en welke niet? Bijvoorbeeld routing is onderdeel van de integratielaag, maar berekeningen niet.
+2) Wat is de naamgeving van integraties?
+3) Wat zijn de richtlijnen voor security?
+4) Wat zijn de richtlijnen voor protocollen?
+5) Wat zijn de richtlijnen voor data formats?
+
+Een richtlijn bij integratie kan bijvoorbeeld zijn "API-first", dat wil zeggen je bij een nieuwe applicatie over verwerving prefereer je deze manier van integreren boven bij FTP. Goede richtlijnen zorgen er voor dat vragen beantwoord, kunnen worden met behulp van een beslisboom. In de praktijk zie je bij integraties vaak een druk op de richtlijnen, omdat van integratie wordt verwacht dat zij de "lijm" in de organisatie vormen. Het actief naleven van richtlijnen levert echt veel voordelen bij de schaalbaar- en onderhoudbaarheid van de omgeving.
+
+
+### 3. Standaarden
+
+Een standaard is een set van regels die beschrijven hoe mensen materialen, producten, diensten, technologieën, taken, processen en systemen dienen te ontwikkelen en beheren. In sommige gevallen zijn deze verplicht. Bijvoorbeeld als de uitwisseling volgens een specifiek EDI-standaard moet lopen of de authenticatie via OAuth of SAML. Als het niet volgens deze standaarden loopt dan mag het niet geïmplementeerd worden. In andere geval kan een bepaalde standaard alleen een richtlijnen zijn. Bijvoorbeeld dat Json/XML geprefereerd wordt boven ASCII en CSV. Ook hier geldt vaak dat buiten security er wordt verwacht dat de integratielaag relatief flexibel om gaat met verschillende standaarden.
+
+
+[next](https://github.com/skin27/integratie/wiki/integratie-proces)
