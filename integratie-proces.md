@@ -1,43 +1,54 @@
+Het is maart. Een vaag zonnetje schijnt en de wind waait nog guur op het verder verlaten industrieterrein. Maar het is zover. Robèrt van Beckhoven, Neerlands meesterbakker neemt de schaar en knipt het lint door. De fabriek is geopend. Ja, nog niet alle productielijnen zijn af, maar zullen de eerste mensen Annekes appeltaart eten. Robert roemt de kwaliteit van de recepten en hoopt dat heel holland niet bakt, maar kennis gaat maken met de taarten van Anneke.
+
+# De productielijn
+
+Een bakkerij kent verassend weinig mensen in de productielijn. Grote balen met ingredienten als meel gaan in in grote order waarna een lange oven de broden of taarten bakt. Deze worden automatisch verpakt. Hoe meer variatie en maatwerk, hoe meer mensen er bij komen te kijken. Bij de productielijn van data integraties is er vaak veel maatwerk, waardoor er weer verrassend veel mensen aan werken. Toch met goede standaarden en richtlijnen, kan er aardig gericht worden om een productielijnen waar bij nieuwe en gewijzigde integraties mogelijk zijn.
+
+Traditioneel staan er een aantal rollen aan de productielijn van een integratie. De meest bekende zijn:
+
+* Analist
+* Ontwikkelaar
+* Tester
+* Beheerder
+
+## Analist
+
+De analist vormt de brugfunctie tussen de business en technologie. Het spreekt vaak eerst over functionaliteit, business processen en de betrokken applicaties. De volgende stap is het proces op te delen in één of meerdere integraties. Per integratie is er een ontwerp, maar daarin meestal de applicaties en integratie service onderverdeeld in een diagram met swimlanes. Soms wordt er officiële notatie voor gebruikt, zoals BPMN, maar dit is niet striks noodzakelijk. Een integratie heeft een bron van de data en een destination. Daartussen zitten de verschillende verwerkingsstappen.
+
+Vaak moeten de verschillende stappen op detailniveau worden uitgewerkt. Dit komt, omdat zaken op functioneel vaak beschreven in de vorm van "wat". Een high-level resultaat. Om het te bouwen moet het precies. Functioneel wil ik een taart met appels, maar om het recept (het ontwerp) daadwerkelijk moet ik precies weten welke appels en hoeveel gram nodig is en in hoe grote stukken ze gesneden worden. Bij software luistert het eigenlijk nog nauwer.
+
+Stel de analist geeft aan orders van het type 6 moet gerouteerd worden naar applicatie B. Wat is dan precies het veld waarop gerouteerd worden? Misschien zijn er meerdere kandidaten. Naast routering en filterts, staat in het design met name veel over de connecties en de mapping van de formaten. Bij mapping gaat het dat veld X bij het ontvanged systeem veld Y heet. Goede voorbeelden zijn ook belangrijk om te beginnen
+
+Vaak wordt het ontwerp nog doorgenomen met architecten en developers. Is dit werkelijk wat we willen? Is het technisch uitvoerbaar? Bij sommige organisatie wordt een "Definition of Ready" gebruikt, waarbij het ontwerp compleet geacht wordt om te bouwen.
 
 
+## Ontwikkelaars
+
+Integratie ontwikkelaars zijn meestal geen diehard programmeurs, maar eerder duizendpoten. Zij moeten de principes van het ontwerp begrijpen en zich aanpassen aan de standaarden van de organisatie en technologiën van de applicaties. Een programmeur bevindt zich vaak in één domein, bijvoorbeeld .Net of Java. Bij integratie verschillen de technologiëen, zoals databases, API's en talen. Zo kan een .Net webservice heel anders zijn opgebouwd als één in Java. Met behulp van integratie frameworks, tools en code wordt een integratie gebouwd. Soms kan dit binnen één integratiefunctie, bijvoorbeeld een API Management. Vaak zijn er meerdere tools tegelijk nodig.
+
+Het ontwikkelproces loopt meestal lokaal, waarbij de ontwikkelaar stap voor stap de integratie bouwt (programmeren of configuren) en test. Uiteindelijk als de stappen samen een service vormen wordt vaak nog unit test gebouwd. Dit proces met behulp van version control als SVN of GIT verschilt niet heel van applicatieontwikkeling, maar de integratie ontwikkelaar zal vaker op tooling op iets hoger niveau terug grijpen.
 
 
+## Tester
 
+Een tester kijkt niet slechts of er volgens ontwerp is gebouwd, maar kijkt vooral ook naar de verschillende wegen die data kan doorlopen. Is het bericht wel of niet door de filter gegaan. Er zijn vaak veel scenario's mogelijk. Leidend is of de data output overeenkomt met de verwacht output. Daarbij kan gekeken worden naar specifieke integratie services, maar over het algemeen kijken de testers naar het businessprocess. Dus de analist gaat van het business process naar de technische integratie, de ontwikkelaar bouwt deze, terwijl de tester weer terug keert naar het business process.
 
+## Beheerder
 
+Het domein van de beheerder is de productieomgeving. De rol van integratiebeheerder ligt dicht bij die van applicatiebeheerder. Draait het integratieplatform goed en de integraties er boven op. Als eerste is de beheerder de gatekeeper. Is de integratie correct gebouwd, getest en gedocumenteerd. Vervolgens is de beheerder verantwoordelijk voor de deployments van integraties. Correcties bij incidenten, inclusief foutafhandeling. Alles om de continuïteit te bewaken
 
+Op beheervlak is de afgelopen jaren zeer veel gebeurd. Belangrijkste ontwikkeling:
 
+* CI/CD: Geautomatiseerd, continu en voorspelbaar in productnemen van programmatuur.
+* Log management: Automatisch inlezen van logs in een search engine (Elastic, Solr, Splunk etc)
+* Monitoring: monitoren van servers, tools en integraties
 
+De kern van een moderne beheerder is data-driven te werk te gaan, zodat altijd duidelijk is wat er aan de hand is en de data kan worden gebruikt als stuurinformatie voor verbeteringen.
 
-# Fases
-
-Een integratie omgeving opbouwen gaat grofweg in drie fases. Daarin worden telkens dezelfde stappen doorlopen.
-
-## Implementatiefase
-
-De implementatiefase kenmerkt zich door introductie, vervanging of vernieuwing van het integratieplatform. Integratieplatformen ondersteunen meestal meerdere architectuurstijlen. De eerste stap is vaak te bepalen welke architectuurstijl je kiest. Vaak zie je later dat er meerdere door elkaar lopen, maar dat zou zeker niet het uitgangspunt moeten te zijn. Uiteraard is dit een requirement die aanbod komt bij de aanschaf bij het integratieplatform.
-
-De tweede stap is inrichting van het platform. Bij cloud (iPaas) is deze stap al gedaan, maar bij on premisse zal het systeem geïnstalleerd en geconfigureerd moeten worden. In deze stap ben je nog niet met de daadwerkelijke integratie bezig, maar met de fundamenten om data interfaces te draaien. Je kan het vergelijken met een metrotunnel. Eerst moet de tunnel er zelf komen. De tunnel moet geboord worden en de wanden moeten gestut worden. 
-
-In de volgende fase ga je de daadwerkelijke rails leggen waar de metro over gaat rijden. In deze fase gaat het om de data die je over het platform laten lopen. Als je de data berichten heb vastgesteld die bij de implementatie van belang zijn, ga je ontwerp per data bericht maken. Elk data bericht is een aparte metrolijn. Elk station zou je als een aparte stap kunnen beschouwen die kunnen technische stap of een functionele stap zijn. Als alle stappen en wat in de stappen gebeurd compleet zijn dan is het ontwerp van de data interface af.
-
-Het hangt er een beetje van de werkwijze af, maar je kan het ontwerp van alle data interfaces van te voren vastleggen. Meestal wordt tegenwoordig een meer agile benadering gekozen, waarbij eerst een eenvoudig interface wordt opgezet, het ontwerp wordt aangepast en er steeds weer een schakel aan toe wordt gevoegd. 
-
-Je komt nu in de bouwfase. Hoe te bouwen is sterk afhankelijk van het integratieplatform. Het ene platform levert grafische tools, andere gaan van programmeren uit. Zodra het platform opgebouwd is zal in de testfase eerst gekeken worden of berichten van A naar B komen. Dit noemen we unit of technische testen. Vervolgens zal end-to-end ketentesten gedaan worden, waarbij gekeken wordt of de data gebruikt kan worden als informatie door de business. In sommige gevallen is er nog acceptatiefase door de eindgebruikers. De laatste fase is die van in productiename. Alle stappen van de OTAP-straat zijn doorlopen.
-
-## Uitbreidingsfase
-
-De uitbreidingsfase bouwt de interfaces op het platform verder uit. Net als een extra aftakking naar een andere wijk of een nieuw metrostation, komt er een aftakking naar een nieuw aangeschaft systeem. Zolang het applicatielandschap evalueert, evalueert het integratie platform mee. Dit kunnen nieuwe applicaties of data berichten zijn. 
-
-Bij elke uitbreiding zullen dezelfde stappen worden doorlopen. Dus ook bij een aanpassing aan een bestaande interface wordt er ontworpen, gebouwd, getest, geaccepteerd en in productie genomen. En net als in metrosysteem, vormen aanpassingen in een productieomgeving meer voorzichtigheid. Vaak ligt een metrosysteem in de nacht nog stil, maar integratiesysteem verwerken doorgaans 24/7 data.
-
-## Uitfaseringsfase
-
-De laatste fase is als het integratieplatform niet meer gebruikt wordt. Het kan zijn dat er nieuwe integratiecomponenten worden ingezet, een nieuwe architectuurstijl of een ander platform. Vaak zie dat er per databericht over wordt geschakeld.
 
 # Processen
 
-De belangrijkste processen van integratie::
+De belangrijkste processen van integratie:
 
 * Incident proces
 * Problem proces
@@ -90,3 +101,5 @@ De taken in releaseproces zoals versiebeheer, releases, tailoren en deployen hor
 
 Een onderdeel van het releaseproces is het aankondigen, toetsen en publiceren van releases. Het aankondigen geeft aan dat wanneer de release plaats vind en welke systemen er worden geraakt. Het toetsen gebeurt meestal door specialisten in bijvoorbeeld een Change Management/Advisory Board om de impact te bepalen en de afstemming met andere wijzigingen. Het publiceren geeft meestal aan dat de wijziging actief is en link naar de documentatie.
 
+
+# Nieuwe productielijnen
