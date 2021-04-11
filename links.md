@@ -197,3 +197,86 @@
 * [Scriptella](http://scriptella.org/index.html)
 * [Streamsets](https://streamsets.com/)
 
+
+Diensten
+
+## Integratie Dienst Leveranciers (Nederland)
+
+### Azure Integration Services
+
+Azure Integration Services 
+
+* Datacon
+* Motion10
+* Caesar Groep
+
+### Dell Boomi
+ 
+* Datacon
+* Youwe
+
+### IBM
+
+* Axxius
+* Devoteam (voormalig TMNS)
+* Rivium
+* Virtual Sciences
+
+### InterSystems Iris 
+
+* Syntergration
+* Phact
+* IT Visors
+
+### Mule
+
+* Datacon
+* Hoppinger
+* Novisource (voormalig Opdion)
+* Glo-Integration (voormalig GloMidCo)
+* Koolibri
+* Youwe
+* Virtual Sciences
+* Whitehorses
+
+### Oracle 
+
+* Devoteam (voormalig TMNS)
+* Darwin IT
+* Whitehorses
+* Forza Consulting
+* https://www.kodify.nl/
+
+### Red Hat Fuse
+
+* Rubbix
+* Virtual Sciences
+* Whitehorses
+
+### Talend 
+
+* cimt.nl
+* ProGaia
+* Youwe
+
+### Tibco 
+
+* Devoteam (voormalig TMNS)
+* Glo-Integration (voormalig GloMidCo)
+* ProGaia
+* Rivium
+* Youwe
+
+### Webmethods 
+
+* Inqdo
+* Kodfiy
+
+### WSo2 
+
+* Realdolmen
+* Syntouch
+* Yenlo
+* Whitehorses
+
+
