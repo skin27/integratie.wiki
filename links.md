@@ -2,6 +2,21 @@
 
 * [List of Integration Software](https://www.capterra.com/integration-software/)
 
+### Nederlandse Integratie Software
+
+* [Accelerators](https://rojoconsultancy.com/accelerators/)
+* [Assimbly Gateway](https://github.com/assimbly/gateway/wiki)
+* [Combidesk](https://combidesk.com)
+* [Connect Plaza](https://www.connectplaza.com)
+* [Connext](https://www.yenlo.com/solutions/connext)
+* [Dovetail](https://dovetail.world/)
+* [Effect Connect](https://www.effectconnect.com/nl/)
+* [eMagiz](https://www.emagiz.com/)
+* [Enovation Platform](https://enovationgroup.com/nl/oplossingen/enovation-platform)
+* [Frank!Framework](https://github.com/ibissource/iaf)
+* [LemonForce](https://www.lemonforce.com/)
+* [Niklas](https://www.copernicus.nl/niklas-integration-platform/)
+
 ### RPC
 
 * [Apache Avro](https://avro.apache.org/)
@@ -21,15 +36,18 @@
 * [MoveIT](https://www.ipswitch.com/moveit)
 * [Axway](https://www.axway.com/en/products/managed-file-transfer)
 * [Seeburger](https://www.seeburger.com/nl/solutions/managed-file-transfer/)
+* [Waarp](https://github.com/waarp)
 
 ### API Gateway
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
 * [Dream Factory](https://www.dreamfactory.com)
+* [Dromara Soul](https://github.com/Dromara/soul)
 * [Fusio](http://fusio-project.org/)
 * [Gravitee](https://gravitee.io/)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
+* [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Tyk](https://tyk.io/)
 * [WS02](https://wso2.com/api-management/)
@@ -46,10 +64,10 @@
 * [Solace](https://solace.com/)
 * [WebsphereMQ](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q001020_.htm)
 
-
 ### AMQP Broker
 
 * [ActiveMQ](http://activemq.apache.org/)
+* [Azure Service Bus](https://azure.microsoft.com/nl-nl/services/service-bus/)
 * [QPID BrokerJ](https://qpid.apache.org/components/broker-j/index.html)
 * [RabbitMQ](https://www.rabbitmq.com/)
 
@@ -63,6 +81,7 @@
 * [Eclipse Mosquitto](https://mosquitto.org/)
 * [HiveMQ](https://www.hivemq.com)
 * [Moquette](https://github.com/andsel/moquette)
+* [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway)
 
 ### STOMP Broker
 
@@ -75,31 +94,29 @@
 * [Apache Kafka](https://kafka.apache.org/)
 * [Apache Pulsar](https://pulsar.apache.org/)
 * [Emittor](https://github.com/emitter-io/emitter)
+* [Jafka](https://github.com/adyliu/jafka)
 * [Hermes](https://github.com/allegro/hermes)
 * [NATS](https://nats.io/)
 * [Nakadi](https://github.com/zalando/nakadi)
 * [NSQ](https://nsq.io/)
 * [Sandglass](https://github.com/sandglass/sandglass)
-
-### DataFlow
-
-* [Apache Nifi](https://nifi.apache.org/)
-* [Cloudera Data Flow](https://www.cloudera.com/products/cdf.html)
-* [Nextflow](https://github.com/nextflow-io/nextflow)
-* [Node-Red ](https://nodered.org/)
-* [Spring Cloud Data Flow](http://cloud.spring.io/spring-cloud-dataflow/)
-* [IOFLO](https://github.com/ioflo/ioflo)
-* [Flogo](https://github.com/ioflo/ioflo)
+* [Solace](https://solace.com/products/event-broker/)
+* [TubeMQ](https://github.com/Tencent/TubeMQ)
 
 ### ESB
 
+  * [Androit Logic](https://www.adroitlogic.com)
   * [Shuttle ESB](https://github.com/shuttle/shuttle-esb)
   * [Apache Synapse](https://synapse.apache.org/)
   * [Green Volcano ESB](https://sourceforge.net/projects/greenvulcanoesb/)
 
-### ESB Frameworks
+### Integration Frameworks
 
 * [Apache Camel](http://camel.apache.org/) 
+* [Datafire](https://github.com/DataFire/DataFire)
+* [DDF](http://codice.org/ddf/index.html)
+* [MassTransit](http://masstransit-project.com/)
+* [Ikasan](https://github.com/ikasanEIP/ikasan)
 * [Spring Integration](https://spring.io/projects/spring-integration)
 * [Zato](https://zato.io/)
 
@@ -109,7 +126,7 @@
 * [Informatica Powercenter](https://www.informatica.com/nl/products/data-integration/powercenter.html#fbid=sX8yiJE8tv9)
 * [Microsoft Biztalk](https://www.microsoft.com/en-us/cloud-platform/biztalk)
 * [Mule Anypoint](https://www.mulesoft.com/platform/enterprise-integration)
-* [Open ESB](http://www.open-esb.net/)
+* [OpenESB](http://www.open-esb.net/)
 * [Oracle Fusion Middleware](https://www.oracle.com/middleware/)
 * [Red Hat Fuse](https://www.redhat.com/en/technologies/jboss-middleware/fuse)
 * [ServiceMix](http://servicemix.apache.org/)
@@ -141,13 +158,12 @@
 * [Snaplogic](https://www.snaplogic.com)
 * [Striim](https://www.striim.com/)
 * [StreamWeaver](https://www.streamweaver.com/)
-* [Syndysis](https://syndesis.io/) (Red Hat Fuse Online)
+* [Syndesis](https://syndesis.io/) (Red Hat Fuse Online)
 * [Talend Pipeline](https://www.talend.com/blog/2019/04/16/introducing-pipeline-designer-reinventing-data-integration/)
 * [Tray.io](https://tray.io)
 * [Warewolf](https://warewolf.io/)
 * [Workato](https://www.workato.com/)
 * [Zappier](https://zapier.com/)
-
 
 ### BPM
 
@@ -158,11 +174,26 @@
 * [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
 * [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
 
+### DataFlow
+
+* [Apache Nifi](https://nifi.apache.org/)
+* [Cloudera Data Flow](https://www.cloudera.com/products/cdf.html)
+* [Device Hive](https://devicehive.com/)
+* [Nextflow](https://github.com/nextflow-io/nextflow)
+* [Node-Red ](https://nodered.org/)
+* [IOFLO](https://github.com/ioflo/ioflo)
+* [Flogo](https://github.com/ioflo/ioflo)
+* [n8n](https://github.com/n8n-io/n8n)
+* [Spring Cloud Data Flow](http://cloud.spring.io/spring-cloud-dataflow/)
+* [StreamPipes](https://streampipes.incubator.apache.org/)
+
 ### ETL 
 
+* [AirByte](https://github.com/airbytehq/airbyte)
 * [Apache Nifi](https://nifi.apache.org/)
 * [Apache Flume](https://flume.apache.org/index.html)
 * [GETL](https://github.com/ascrus/getl)
 * [Mare](https://github.com/mara/data-integration)
+* [Scriptella](http://scriptella.org/index.html)
 * [Streamsets](https://streamsets.com/)
 
