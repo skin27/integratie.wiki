@@ -39,14 +39,18 @@
 * [Waarp](https://github.com/waarp)
 
 ### API Gateway
+
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
+* [Capi Gateway](https://github.com/rodrigoserracoelho/capi-gateway)
 * [Dream Factory](https://www.dreamfactory.com)
 * [Dromara Soul](https://github.com/Dromara/soul)
+* [Dromara Shenyu] (https://github.com/dromara/shenyu)
 * [Fusio](http://fusio-project.org/)
 * [Gravitee](https://gravitee.io/)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
+* [KrakenD](https://www.krakend.io/)
 * [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Tyk](https://tyk.io/)
