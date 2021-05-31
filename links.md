@@ -204,7 +204,7 @@
 
 Diensten
 
-## Integratie Dienst Leveranciers (Nederland)
+## Integratie Diensten Leveranciers (Nederland)
 
 ### Azure Integration Services
 
