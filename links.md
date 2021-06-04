@@ -57,6 +57,7 @@
 * [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
 * [Mulesoft API Manager](https://www.mulesoft.com/platform/api/manager)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
+* [Talend API Services](https://www.talend.com/products/application-integration/cloud-api-services/)
 * [Tyk](https://tyk.io/)
 * [WS02](https://wso2.com/api-management/)
 
