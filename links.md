@@ -42,7 +42,9 @@
 
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
+* [Azure API Gateway](https://azure.microsoft.com/nl-nl/services/api-management/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
+* [Axway](https://www.axway.com/en/products/api-management/gateway)
 * [Capi Gateway](https://github.com/rodrigoserracoelho/capi-gateway)
 * [Couper](https://couper.io/en/)
 * [Dream Factory](https://www.dreamfactory.com)
@@ -53,6 +55,7 @@
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
 * [KrakenD](https://www.krakend.io/)
 * [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
+* [Mulesoft API Manager](https://www.mulesoft.com/platform/api/manager)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Tyk](https://tyk.io/)
 * [WS02](https://wso2.com/api-management/)
