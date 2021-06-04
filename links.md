@@ -47,7 +47,7 @@
 * [Couper](https://couper.io/en/)
 * [Dream Factory](https://www.dreamfactory.com)
 * [Dromara Soul](https://github.com/Dromara/soul)
-* [Dromara Shenyu] (https://github.com/dromara/shenyu)
+* [Dromara Shenyu](https://github.com/dromara/shenyu)
 * [Fusio](http://fusio-project.org/)
 * [Gravitee](https://gravitee.io/)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
