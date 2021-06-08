@@ -102,7 +102,7 @@ Zeker zodra er berichten met derden via het internet uitgewisseld worden, maar o
 
 **6. Reactiviteit**
 
-Allereerst zijn er veel gebeurtenissen die kunnen leiden dat een andere applicatie deze data nodig heeft. Er kan iets zijn dat veranderen detecteert en vervolgens beschikbaar maakt, ook kan degene die iets nodig heeft een verzoek doen of dit beschikbaar is. Er moeten dus mechanismen zijn die reageren op gebeurtenissen. In het verleden, ook in het voorbeeld, is dit niet het geval en worden er met tijdsintervallen gewerkt. 
+Allereerst zijn er veel gebeurtenissen die kunnen leiden dat een andere applicatie deze data nodig heeft. Er kan iets zijn dat veranderingen detecteert en vervolgens beschikbaar maakt, ook kan degene die iets nodig heeft een verzoek doen of dit beschikbaar is. Er moeten dus mechanismen zijn die reageren op gebeurtenissen. In het verleden, ook in het voorbeeld, is dit niet het geval en worden er met tijdsintervallen gewerkt. 
 
 Naast normale gebeurtenissen (de happy flow), zijn er ook altijd gebeurtenissen die mis kunnen gaan. We hebben al gesproken over systemen die offline kunnen gaan, maar er zijn ook andere gebeurtenissen wat kan gebeuren. Plotseling veel data of data in heel ander formaat als verwacht. Hoe zorg je dan dit niet teveel impact heeft?
 
@@ -181,9 +181,12 @@ Een integratie platform is dus een verzamelnaam voor een platform waarmee integr
 
 Integratie bestaat uiteraard al zolang er systemen zijn, maar echte integratie platformen zijn opgekomen met het ontstaan van applicatielandschappen. De eerste integratieplatformen zijn vooral gecreëerd door software bedrijven die commerciële software maakten. Hier zie je al in de jaren negentig een beweging toe. Bedoeld om voornamelijk on premisse in een applicatielandschap te draaien. Gezien de lange tijd dat ze bestaan, hebben ze componenten voor een veel tal aan integratievraagstukken met goede ondersteuning aan technologieën en protocollen.
 
-Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van andere open source project, zoals die voor besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat en Talend). 
+Later ontstonden er ook open source alternatieven. Deze waren lange tijd niet op het niveau van andere open source projecten, zoals die al bestonden voor besturingssystemen (bijv. Linux) of open source databases (bijv. MySQL). Meestal betrof het één specifiek middleware component, zoals een adapter of een broker. Het waren nog niet echt platformen. De laatste vijf jaar zie je dat je dat er verschillende open source spelers zijn die goede platformen aan bieden (Denk aan Mule, Red Hat, WS02 en Talend). 
 
-Een andere beweging is het integratieplatform als cloud oplossing. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen. 
+Een andere beweging is het integratieplatform als cloud oplossing. Dit is beter bekend onder de naam iPaas (integration platform as a service). Vooral bij bedrijven die een cloud strategie hebben, zie je dat deze platformen aan populariteit winnen.
+
+
+### technical deep dive
 
 Nu is het tijd voor de technische deep dive. We zoomen daarbij eerst in op de kleinste eenheid: data (deel 2). Vervolgens zoomen we weer uit naar middleware (deel 3). Aan het einde zou je je in elke integratiediscussie kunnen mengen.
 
