@@ -74,7 +74,7 @@ Een broker is een middleware component waarop producers berichten kunnen plaatse
 In basis zijn er twee soorten broker endpoints:
 
 * **Queues** – Wachtrijen van berichten
-* **Topics** – Endpoint waarop berichten kunnen geplaatst, waar iedereen die geabonneerd is op dit endpoint een kopie van het bericht krijgt.
+* **Topics** – Endpoint waarop berichten kunnen geplaatst, iedereen die geabonneerd is op dit endpoint krijgt een kopie.
 
 Hoe een endpoint precies werkt is sterk afhankelijk van de technische implementatie van deze concepten. Voorbeelden zijn:
 
@@ -101,6 +101,7 @@ In tegenstelling tot JMS en MSMQ is AMQP geen implementatie, maar een protocol. 
  
 Voorbeelden: 
 
+* [ActiveMQ](http://activemq.apache.org/)
 * [ActiveMQ](http://activemq.apache.org/)
 * [QPID BrokerJ](https://qpid.apache.org/components/broker-j/index.html)
 * [RabbitMQ](https://www.rabbitmq.com/)
@@ -135,9 +136,9 @@ Voorbeelden:
 
 Ook ActiveMQ en RabbitMQ hebben ondersteuning voor STOMP
 
-### Distributed broker
+### Streaming broker
 
-Distribueerde brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn gedistribueerde brokers erg schaalbaar en kunnen ze veel data verwerken.
+Streaming brokers zijn ontworpen, zodat data in topics wordt verspreid over meerdere nodes. Hierdoor zijn deze gedistribueerde brokers erg schaalbaar en kunnen ze veel data verwerken.
 
 Voorbeelden: 
 
@@ -205,49 +206,49 @@ Voorbeelden:
 
 ### ESB Frameworks
 
-Speciale vermelding verdienen de frameworks, zoals [Apache Camel](http://camel.apache.org/), [Spring Integration](https://spring.io/projects/spring-integration) en [zato](https://zato.io/). Dit zijn frameworks, waarmee je Enterprise Integration Patterns in software kan inbouwen. Het dient ook als basis voor verschillende ESB producten. Camel is bijvoorbeeld een basiscomponent voor Apache ServiceMQ, Red Hat Fuse en Talend ESB.
+Speciale vermelding verdienen de frameworks, zoals [Apache Camel](http://camel.apache.org/), [Spring Integration](https://spring.io/projects/spring-integration) en [Zato](https://zato.io/). Dit zijn frameworks, waarmee je Enterprise Integration Patterns in software kan inbouwen. Het dient ook als basis voor verschillende ESB producten. Camel is bijvoorbeeld een basiscomponent voor Apache ServiceMQ, Red Hat Fuse en Talend ESB.
 
-> ## Gerelateerde software
+## Gerelateerde software
 
-> De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal Dataflows of ESB) als onderdeel van de functionele integratie:
+De volgende componenten zijn componenten die ook bedrijfsbreed worden ingezet en daardoor veel gecombineerd worden met data integratie (meestal Dataflows of ESB) als onderdeel van de functionele integratie:
 
-> ### BRE
+### BRE
 
-> Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
+Business Rules Engine voeren geautomatiseerde bedrijfsregels uit. Omdat BRE systemen vaak onafhankelijk werken van applicaties en bedrijfsbreed worden ingezet, is hier veel data verkeer voor nodig. 
 
-> ### Workflows
+### Workflows
 
-> Workflows zijn net als data flows een serie van stappen die worden uitgevoerd. Bij workflows kan dit door een mens of systeem zijn. Meestal is dit een taak (hoeveelheid) werk dat wordt uitgevoerd. Vaak wordt deze taak genoteerd in een data formaat, zoals XML. Hierdoor kan een bepaald deel van een workflow door een data flow worden uitgevoerd. 
+Workflows zijn net als data flows een serie van stappen die worden uitgevoerd. Bij workflows kan dit door een mens of systeem zijn. Meestal is dit een taak (hoeveelheid) werk dat wordt uitgevoerd. Vaak wordt deze taak genoteerd in een data formaat, zoals XML. Hierdoor kan een bepaald deel van een workflow door een data flow worden uitgevoerd. 
 
-> #### BPM
+#### BPM
 
-> Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
+Business Process Management systemen zijn applicaties die workflows meestal op basis van BPMN notatie uitvoeren. Een workflow is een serie van stappen om bepaalde werkprocessen vast te leggen en te automatiseren. Vaak bestaan die deels uit handmatige en deels geautomatiseerde stappen. Omdat er veel data wordt ingevoerd en verrijkt, zijn er veel data handelingen voor nodig of is het gekoppeld aan middleware, zoals brokers, gateways of een ESB.
 
-> Voorbeelden: 
+Voorbeelden: 
 
-> * [Activiti](https://www.activiti.org/)
-> * [Camunda](https://camunda.com/)
-> * [jBPM](https://www.jbpm.org/)
-> * [IBM BPM](https://www.ibm.com/cloud/automation-software/business-process-management?S_PKG=&cm_mmc=Search_Google-_-Hybrid+Cloud_Digital+Business+Automation-_-WW_IBN-_-+software++bpm_Broad_&cm_mmca1=000031IZ&cm_mmca2=10002492&cm_mmca7=9064803&cm_mmca8=kwd-299321881581&cm_mmca9=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_&cm_mmca10=292862654093&cm_mmca11=b&mkwid=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_|482|535998&cvosrc=ppc.google.%2Bsoftware%20%2Bbpm&cvo_campaign=000031IZ&cvo_crid=292862654093&Matchtype=b&gclid=EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE)
-> * [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
-> * [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
+* [Activiti](https://www.activiti.org/)
+* [Camunda](https://camunda.com/)
+* [jBPM](https://www.jbpm.org/)
+* [IBM BPM](https://www.ibm.com/cloud/automation-software/business-process-management?S_PKG=&cm_mmc=Search_Google-_-Hybrid+Cloud_Digital+Business+Automation-_-WW_IBN-_-+software++bpm_Broad_&cm_mmca1=000031IZ&cm_mmca2=10002492&cm_mmca7=9064803&cm_mmca8=kwd-299321881581&cm_mmca9=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_&cm_mmca10=292862654093&cm_mmca11=b&mkwid=_k_EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE_k_|482|535998&cvosrc=ppc.google.%2Bsoftware%20%2Bbpm&cvo_campaign=000031IZ&cvo_crid=292862654093&Matchtype=b&gclid=EAIaIQobChMI_7_3_7mk3wIVyZTVCh18ow2NEAAYAyAAEgL_kvD_BwE)
+* [Oracle Unified BPM](http://www.oracle.com/us/technologies/bpm/overview/index.html)
+* [Software AG BPM](http://www1.softwareag.com/resources/products/webmethods_process/bpm/overview/default.asp)
 
 
-> ### Pipelines
+### Pipelines
 
-> Pipelines zijn gerelateerd aan processen en workflows, maar heeft als verschil dat er altijd een resultaat is. Bijvoorbeeld een software build of deployment (Continuous Delivery Pipeline). Meestal wordt een pipeline gestart door een mens of een gebeurtenis en worden een aantal (lineaire) stappen doorlopen. 
+Pipelines zijn gerelateerd aan processen en workflows, maar heeft als verschil dat er altijd een resultaat is. Bijvoorbeeld een software build of deployment (Continuous Delivery Pipeline). Meestal wordt een pipeline gestart door een mens of een gebeurtenis en worden een aantal (lineaire) stappen doorlopen. 
 
-> #### ETL 
+#### ETL 
 
-> ETL (Extract, Transform and Load) is een voorbeeld van pipeline voor data. Het zijn een aantal stappen om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
+ETL (Extract, Transform and Load) is een voorbeeld van pipeline voor data. Het zijn een aantal stappen om data geschikt te maken om in een standaard formaat te worden opgeslagen, gecombineerd en geanalyseerd. Meestal is dit data voor een Data Ware House, waarbij data uit verschillende bronnen data wordt verzameld en hier één coherent geheel wordt gemaakt in de database.
 
-> Voorbeelden: 
+Voorbeelden: 
 
-> * [Apache Nifi](https://nifi.apache.org/)
-> * [Apache Flume](https://flume.apache.org/index.html)
-> * [GETL](https://github.com/ascrus/getl)
-> * [Mare](https://github.com/mara/data-integration)
-> * [Streamsets](https://streamsets.com/)
+* [Apache Nifi](https://nifi.apache.org/)
+* [Apache Flume](https://flume.apache.org/index.html)
+* [GETL](https://github.com/ascrus/getl)
+* [Mare](https://github.com/mara/data-integration)
+* [Streamsets](https://streamsets.com/)
 
 
 # API
