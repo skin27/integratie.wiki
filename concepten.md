@@ -1,8 +1,6 @@
 # Data
 
-De buurvrouw bracht gisteren een lekkere taart. Het brengen op zich was natuurlijk niet het interessantste. Dat begon pas toen de taart werd aangesneden en opgegeten. Wanneer wordt het nu bij data interessant? 
-
-Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten die heen en weer gaat, heeft ook een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen die data kunnen gebruiken en interpreteren. Ze eten als ware de data. 
+Data is de kleinste eenheid binnen integratie. Het is een feit, zoals bijvoorbeeld de naam van een medewerker of een ordernummer. Data als verzameling feiten hebben nog een beperkte waarde. Dat is nog niet interessant voor een bedrijf. De echte waarde ontstaat als informatiesystemen en mensen die data kunnen gebruiken en interpreteren. Ze eten als ware de data. 
 
 Alle verschillende manieren om met data om te gaan dienen het doel om van data informatie te maken. Er zijn echter veel manieren om data te categoriseren en aan te duiden. 
 
