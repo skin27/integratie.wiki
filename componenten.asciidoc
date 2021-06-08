@@ -1,3 +1,5 @@
+In dit hoofdstuk gaan we wat dieper in op de techniek achter integratie. Je kan elk component als een stuk gereedschap zien om een integratievraagstuk mee op te lossen. Aan het eind van het hoofdstuk is de integrate gereedschapkist goed gevuld.
+
 # Middleware
 
 Middleware is software die tussen andere software in staat. Binnen applicatie integratie zijn het de componenten die het berichtenverkeer regelen tussen verschillende applicaties. Het is mogelijk om één middleware component als centraal component tussen alle applicaties te plaatsen. Het is ook mogelijk om meerdere kleinere middleware componenten die decentraal data uitwisselen. 
