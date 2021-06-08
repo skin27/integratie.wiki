@@ -285,57 +285,185 @@ Speciale vermelding verdienen de frameworks, zoals [Apache Camel](http://camel.a
 > * [Mare](https://github.com/mara/data-integration)
 > * [Streamsets](https://streamsets.com/)
 
+
 # API
 
-Vrijwel alle grote internetondernemingen, zoals Facebook, Google en Twitter stellen hun functionaliteit beschikbaar via een API (Application Programming Interface). Daarom behandelen we dit onderwerp in een apart hoofdstuk. Bij een API kun je denken dat je eigen twitter account via programmatuur kan benaderen om bijvoorbeeld je tweets via de beschikbare API op te halen. Die data zou je vervolgens weer kunnen opslaan en voor heel ander functionaliteit gebruiken. API's hebben daarom zowel een technisch als functioneel component, die vaak dicht bij applicatie aan zit. Net als simpele point-to-point koppelingen zijn er bij kleinschalige implementaties geen middleware componenten nodig. In een grote omgeving met meerdere API's is er vaak een API Gateway nodig. Bij nog grotere omgeving er sprake een API Management die zaken als toegang en API documentatie regelt.
+Vrijwel alle organisatie stellen hun functionaliteit tegenwoordig beschikbaar via API's (Application Programming Interface). Voorheen deed bijvoorbeeld alleen Google dit, tegenwoordig doet dit ook de bakker om de hoek. Het is dus alomtegenwoordig, maar ook echt een andere manier van integratie. Daarom behandelen we dit onderwerp in een apart hoofdstuk. 
+
+Bij een API kun je denken aan bepaalde internet addressen waar je gegevens heen kan sturen of iets ophalen. Je hebt bijvoorbeeld een eigen Twitter account. Nu kan op de website inloggen en een tweet achterlaten "superlekkere taarten", maar je kan dit ook via een API doen. In dit geval koppel je je eigen website bijvoorbeeld aan de API van Twitter. Omgekeerd kan je bijvoorbeeld ook alle tweets ophalen bij de Twitter API die over bakken gaan. Die data zou je vervolgens weer kunnen opslaan en in een heel andere context kunnen gebruiken. 
+
+API's hebben zowel een technisch als functioneel aspect. Om API te begrijpen is het zowel nodig om op de technische kant als de business kant van het verhaal in te gaan.
+
  
 ## Wat is een API?
 
-Een API (Application Programming Interface) is een “set of clearly defined methods of communication between various software components. A good API makes it easier to develop a computer program all the building blocks, which are then put together by the programmer”. (Wikipedia)
+Een API (Application Programming Interface) is:
 
-Het gebruik van API’s is gegroeid vanuit het modulair opzetten van software. Neem bijvoorbeeld een programmeur die een script schrijft om zijn werk te automatiseren. De acties in het script worden eenvoudigweg onder elkaar uitgevoerd. Om sommige acties op meerdere plekken uit te voeren, maakt de programmeur een generieke functie. Al snel blijkt dat deze functie ook in andere scripts gebruikt kan worden. De generieke functies verzamelt hij ten slotte in een library die vanuit allerlei scripts aangeroepen kan worden. In basis is een API ook een library die van verschillende plekken aangeroepen kan worden. 
+“set of clearly defined methods of communication between various software components. A good API makes it easier to develop a computer program all the building blocks, which are then put together by the programmer”. (Wikipedia)
 
-Een API gaat echter nog een stap verder dan een library. Ten eerste maakt een API een duidelijk verschil tussen functies die publiek toegankelijk zijn en interne functies. Ten tweede abstraheert een API van de implementatie van deze functies door een interface laag er bovenop te leggen. Deze is gericht op de clients die deze functies aanroepen. 
-Al in de jaren 70 werden zo API’s in de programmeertaal C gemaakt. In Java is zelfs het maken van een API onderdeel van de taal zelf. Er kleeft echter een sterk nadeel aan API’s van deze programmeertalen. De programma’s die de API’s aanroepen, moeten of in dezelfde taal zijn geschreven of er moet een brug tussen beide programmeertalen worden gemaakt. Zo maakt Sonic gebruik van de Java API JMS (Denk aan queues en topics). De programma’s die deze API aanroept moeten dan of in Java zijn geschreven of gebruiken maken van een bridge (een adapter of een library). 
+Het gebruik van API’s is dus gegroeid vanuit het modulair opzetten van software. Neem bijvoorbeeld een programmeur die een script schrijft om zijn werk te automatiseren. De acties in het script worden eenvoudigweg onder elkaar uitgevoerd. Om sommige acties op meerdere plekken uit te voeren, maakt de programmeur een generieke functie. Al snel blijkt dat deze functie ook in andere scripts gebruikt kan worden. De verschillende generieke functies verzamelt hij ten slotte in een library die vanuit allerlei scripts aangeroepen kan worden. In basis zit achter elke API dan ook een library die van verschillende plekken aangeroepen kan worden. 
 
-## Webservices
+Een API gaat echter nog een stap verder dan een library. Ten eerste maakt een API een duidelijk verschil tussen functies die publiek toegankelijk zijn en interne functies. Ten tweede abstraheert een API van de implementatie van deze functies door een interface laag er bovenop te leggen. Deze is gericht op de clients die deze functies aanroepen. In zoverre is een API gewoon een lijst van functies die kunnen worden uitgevoerd. De library die het daadwerkelijk uitvoert is de implementatie.
 
-Een uitweg hieruit is de publieke functies beschikbaar te stellen via het internet. Dit staat meestal bekend als webservices, waarbij het transport via HTTP verloopt. In eerste instantie is gebruik gemaakt van XML om (SOAP) webservices te definiëren, tegenwoordig zijn REST webservices de standaard. In een REST webservice wordt een request (aanroep van de functie) gemaakt op een URI (meestal een HTTP URL). Het response bericht bevat de data als tekst. Een verzameling van REST webservices wordt een REST API genoemd. 
+Al in de jaren 70 werden zo API’s in de programmeertaal C gemaakt. In Java is zelfs het maken van een API onderdeel van de taal zelf. Er kleeft echter een sterk nadeel aan API’s van deze programmeertalen. De programma’s die de API’s aanroepen, moeten of in dezelfde taal zijn geschreven of er moet een brug tussen beide programmeertalen worden gemaakt. Zo maakt de broker ActiveMQ gebruik van de Java API JMS (Denk aan queues en topics). De programma’s die deze API aanroept moeten dan of in Java zijn geschreven of gebruiken maken van een bridge (een of andere adapter of library). 
 
-Bij Java is REST Webservices ondersteuning zelfs het belangrijkste punt op de roadmap voor de Java Enterprise Edition . Een update van de JMS API heeft veel minder prioriteit dan de REST API, zodat er  een duidelijke verschuiving plaats vindt van interfacing via JMS middleware naar interfacing via REST. 
+### Webservices
 
+Een uitweg uit het probleem van programmeertalen is de publieke functies beschikbaar te stellen via het internet. Dit staat meestal bekend als webservices, waarbij het transport via HTTP verloopt. In eerste instantie is er gebruik gemaakt van XML om (SOAP) webservices te definiëren, tegenwoordig zijn REST webservices de standaard. In een REST webservice wordt een request (aanroep van de functie) gemaakt op een URI (meestal een HTTP URL). Het response bericht bevat de data als tekst. Een verzameling van REST webservice endpoints wordt een REST API genoemd. 
+
+REST staat voor REpresentational State Transfer. Maar de afkorting brengt ons niet veel verder om begrijpen wat het is. Kortweg is een REST API een architectuur stijl om een via HTTP requests data op te sturen of te halen. Een HTTP Request bestaat uit de volgende onderdelen
+
+1) Actie
+2) URL 
+3) Headers
+4) Body (Optioneel)
+
+De meest gangbare acties zijn GET, POST, PUT of DELETE.
+ 
+[Meer achtergrond informatie over REST](https://www.codecademy.com/articles/what-is-rest)
+ 
+
+### API als Product
+
+API's zijn zeker niet alleen technische componenten. Het idee erachter is dat je een API als product beschouwd. In een bakkerij bijvoorbeeld heb je de bakkerij zelf waar taarten worden gebakken. Zie dit als "de applicatie". Voor het bakken zijn er natuurlijk allerei grondstoffen nodig. Het aanleveren van de grondstoffen en het logistieke proces is goed te vergelijken met traditionele integratie. Daar bevinden zich de API's echter niet. 
+
+De API zijn eerder te vergelijken met de etalage van de winkel. Zie het als een lijst met daarop alle taarten die de bakkerij kan maken. Een klant loopt de winkel langs en ziet in de etalage allerlei taarten staan. Deze taarten (en ze hoeven niet eens echt te zijn) moeten er aantrekkelijk uit zien en overzichtelijk te zijn gepresenteerd. API's zijn bedoeld om functionaliteit overzichtelijk en duidelijk te presenteren. Het is dus niet zoals traditionele integratie een achtegrondproces. Het is voor de consument. Iemand die een API gebruikt wordt daarom meestal consumer genoemd.
+
+Om deze redenen is het gebruikelijk om een API te ontwerpen als een product. Meerdere API endpoints moeten consistent en helder te zijn voor degene die het gaan gebruiken. Bij REST API wordt dit helder door gebruik te maken van specificaties, zoals
+
+- OpenAPI (tot versie 2.0 ook wel Swagger)
+- RAML
+- OData
+
+Vanuit deze specificaties wordt vervolgens weer documentatie gegenereerd. Deze documentatie wordt gebundeld en beschikbaar gesteld in een "Developer Portal". 
+
+Stel je wilt een groot feest geven en wil dat Anneke een aantal taarten maakt. Traditioneel zou je bellen of in de winkel afspreken welke taarten je nodig hebt. Tegenwoordig kan dit helemaal digital via de website (user interface) of API (data interface).
+
+Ook bij integraties kwamen vaak projectleider, architecten en developers fysiek bij elkaar voor de afstemming om de integraties te maken. Bij API's is dit alles digitaal. Een developer gaat naar de developer portal onderzoekt de verschillende API's (in de etalage). Vervolgens past hij zijn programma hierop aan.
+
+Op te merken is dat traditionele integratie hier wat flexibeler is. Je hebt namelijk meerdere punten waar je aanpassingen kan doen. Of in één van de applicatie of in de integratie. Bij API's is dit beperkter en ligt dit bij de consumer van de applicatie (maatwerk is vaak onwenselijk).
+
+Samengevat is een API:
+
+- Een digitaal product
+- Consumer-oriented
+- Self-service
+
+
+### API economy
+
+Door API's als producten te zien werkt het business model anders. Integraties zijn meer aanbod gedreven componenten, terwijl API's meer vraag-gedreven componenten zijn. Het bedrijfsmodel en de best practices rondom het gebruik van API's worden ook wel API-Economy genoemd.
+
+Stel een fabriek maakt allerlei grondstoffen en benodigdheden voor bakkerijen. De fabriek kan op zoek gaan naar afnemers. Die afnemers willen natuurlijk weten wat voor type ingredienten en benodigheden dit zijn en wat die kosten. Daarnaast zijn er misschien ook groothandels die dit ook willen laten zien op hun website. Nu kan de fabriek met elke afnemer een integratie gaan maken, maar het kan ook één API ter beschikking stellen. Alle verschillende afnemers kunnen zo de informatie opvragen die ze willen en integreren in hun eigen systemen. Ook kunen ze API gebruiken om bestellen te plaatsen.
+
+Het mooie is dus dat er maar één API voor alle afnemers nodig is. Daarnaast ook dat het kunnen gebruiken zonder tussenkomst van de fabriek. Sterker nog de fabriek hoeft helemaal niets van de afnemer te weten. Zo krijgt de fabriek plotseling orders vanuit andere afnemers of regio's. Uiteraard is het vaak nodig om verschillende afnemers toegang te geven tot verschillende delen van de API.
+
+API's maken producten dus toegankelijk en schaalbaar. Doordat dit een nieuwe standaard wordt (zelfs binnen organisaties) kunnen organisaties en afdelingen makkelijker informatie uitwisselen. Deze vereenvoudiging van de toegang tot informatie, maakt het mogelijk om allerlei nieuwe business modellen hier op te baseren. Vanuit marketing termen wordt ook wel van "enablement" door API's gesproken. Het idee is door een mix en match van allerlei API's, zodat verschillende producten en diensten snel te kunnen ontwikkelen en via veel verschillende kanalen te ontsluiten.
+
+Uiteraard is het technisch niet zo eenvoudig als in business termen is te vatten. Zo zijn er verschillende type API's en allerlei technische componenten om de economie een beetje te laten lopen.
+
+
+## Type API's
+
+Vanuit de verschillende behoeftes om API's te consumeren, zijn er verschillende type API's ontstaan. De verschillen in behoefte ontstaan:
+
+- Wordt een API intern of extern gebruikt?
+- Wordt een API door systemen of in processen gebruikt?
+- Wordt een API door mobiele app of een webapplicatie gebruikt?
+
+Vanuit deze behoeftes worden er drie lagen onderscheden:
+
+1) System API's
+
+Deze API's ontsluiten zogenoemde System of Records, denk aan ERP en CRM systemen. Dit is fundamenteel niveau. 
+Vaak zijn deze API's alleen intern te benaderen. 
+
+2) Process API's
+
+De process API's communiceren met meerdere system API's om daaruit een business process te bouwen.
+
+3) Experience API's
+
+Een laag boven op de Process API's die API's aanbieden voor een specieke "channel". Denk aan mobile of desktop.
+
+Deze type-terminologie komt van Mulesoft, maar is inmiddels ook door andere aanbieders overgenomen.
+ 
+
+### API Capability
+
+Een API capability betekent dat een organisatie de verschillende aspecten van API's beheerst. Dit zijn enerzijds de verschillende technische componenten die samen een API (Management) Platform maken en anderzijds een "API-driven" benadering in het ontsluiten van functionaliteit. 
+
+De belangrijkste componenten voor het uitvoeren van API Management zijn:
+
+- API's (programmatuur)
+- API Designer
+- API Tester
+- API Manager
+- API Gateway
+- API Portal
  
+Het is meestal een proces dat doorlopen wordt. Eerst de API ontworpen. Hier komt met name de product-orientatie vandaan. Is de API consistent, gestandaardiseerd en duidelijk? Vervolgens wordt de API geimplementeerd in een applicatie. Daarna wordt de API getest (Ziet de etalage er goed uit). Daarna wordt de API technische ontsloten via een API Gateway en functioneel via een developer portal. De configuratie van de gateway en portal gebeurt in een API manager.
+
 ## Waarom API Management?
 
-Er zijn meerdere manieren om een API op te bouwen. Hetzij in de applicatie zelf, of met behulp van een externe tool of een combinatie van beide. Snakeware maakt bijvoorbeeld gebruik van eerste methode om met behulp van het .Net framework webservices aan te bieden (SOAP/REST). Ook Mendix (SOAP werd vanaf het begin ondersteund en REST is native sinds versie 6) en APEX bieden mogelijkheden om API’s op te bouwen. 
-
-Tegenwoordig hebben de meeste programmeertalen niet alleen ondersteuning voor het aanmaken van een webservice API, maar zelfs mogelijkheden voor het beheer ervan. Het beheer, het API Management, regelt alle zaken rondom de API. Denk hierbij aan publicatie en beheer: 
+Er zijn meerdere manieren om een API-laag op te bouwen. Zijn er maar enkele API's dan kunnen de API's elkaar gewoon aanroepen. Zijn er meer API's dan is een stuk beheer noodzakelijk. Het beheer, het API Management, regelt alle zaken rondom de API. Denk hierbij aan publicatie en beheer: 
 
 “API management is the process of creating and publishing API’s, enforcing their usage policies, controlling access, nurturing the subscriber community, and collecting and analyzing usage statistics.” (Wikipedia)
-Sonic biedt bijvoorbeeld wel native ondersteuning voor SOAP en REST (via Apache CFX), maar van management is niet echt sprake. Hiervoor bieden ze een aparte API management tool (Intermediary) aan. Deze is bijvoorbeeld bij Lufthansa en British Airways in gebruik. Andere aanbieders van API management platforms zijn IBM en Tibco. Bekende open source spelers op dit gebied zijn Mule, WS02, TYK en Kong. 
+
+Vrijwel alle grote software leveranciers, zoals Microsoft, Google en IBM bieden een API Management product aan. Bekende open source spelers op dit gebied zijn Mule, 3Scale, WS02, TYK en Kong. 
 
 API Management zorgt ervoor dat je de regie in het beheer op je interfacing behoudt. Vanuit technisch en beheer oogpunt is het duidelijk waarom je API Management nodig hebt. Je moet immers je omgeving kunnen schalen, maar ook inzichtelijk houden als er iets mis gaat. Er zijn ook nog andere redenen voor API management die in het volgende hoofdstuk aan bod komen. 
  
 ## Wie doet het API management?
 
-Als je met API’s gaat werken zijn er twee belangrijke vragen: Hoe zijn de API’s opgezet en hoe worden de API’s beheerd? In het begin liggen deze twee zaken heel dicht bij elkaar. Met name bij maatwerkapplicaties, omdat daar makkelijker afspraken over de inrichting kunnen worden gemaakt. Zodra er meerdere API’s ontstaan en er meerdere applicaties op worden aangesloten, wordt het management ervan steeds belangrijker.
-Een API bestaat uit een verzameling van functies. Er zullen afspraken gemaakt moeten worden welke functies er worden aangeboden inclusief naamconventies en formaten. Allereerst zal er een besluit moeten worden genomen of de voorkeur ligt de API via SOAP webservices of REST webservices te ontsluiten. Tegenwoordig wordt algemeen geadviseerd om REST te gebruiken, omdat deze een hoop complexiteit vermijd. Een aantal andere best practices zijn:
+Als je met API’s gaat werken zijn er twee belangrijke vragen: 
 
-1. Ontkoppelen van client en server, zodat functionaliteit onafhankelijk ontwikkeld kunnen worden. Dit staat bekend als het HATEOAS principe (https://en.wikipedia.org/wiki/HATEOAS). Het ontkoppelen kan ook via een API gateway (zie bijlage).
-2. De API moet opgesteld worden op wat voor de ontvangers makkelijk is. Er zit geen ESB laag tussen, dus het moet makkelijk zijn voor de client die de aanroep doet. Dit in tegenstelling tot een API maken op basis van het datamodel van de database.
-3. Duidelijke naamconventies: API moet altijd op dezelfde manier zijn opgebouwd (dus niet addArticle en InsertArticle). Als dit inconsistent is dat leidt dit tot verwarring en zal je dit steeds weer moeten aanpassen.
-4. Duidelijke foutmeldingen, zodat ontwikkelaars en beheerders van de client applicatie niet de hele tijd moeten navragen
-5. Biedt je XML of JSON? Meestal werken mobiele en webapplicaties met JSON.
-6. Gebruik een security API (meestal oAuth) vanaf het begin.
-7. Welke acties van REST ga je gebruiken? In hoeverre blijft het read-only (GET)? Een API heeft bij REST een GET. Om de data te inserten zal er ook POST/PUT/DELETE (en wellicht Patch/Head) ontwikkelt moeten worden. Houden we eraan vast dat er voor één type data, maar één bron is die insert/update gebruikt. Zal het niet snel een uitwisseling worden van applicaties die zowel GET als POST  gebruiken?
-8. Documentatie van de API. Hoe kunnen Client ontwikkelaars de API onderzoeken.. 
- 
-Vaak bevatten API Management tools ook een API Gateway. Een gateway is een laag bovenop de API’s die voor generieke ontsluiting van de data zorgt. Dit zorgt ervoor dat een organisatie zelf de regie kan houden, ook al zijn er meerdere API’s van externe leveranciers of standaard applicaties waar geen invloed op is. Naast een gateway gaat het API management over alle zaken rondom de API. Wie krijgt toegang tot de applicatie, wat gebeurt er als er iets mis gaat? Hoe regel je load balancing? De logging, rollback, gebruiksstatistieken etc? Kan de applicatie dit zelf of gebruik je hier een extern tool voor? 
+1. Hoe zijn de API’s ontworpen
+2. Hoe worden de API’s beheerd? 
 
-Momenteel vindt de overgrote meerderheid van interfacing plaats via Sonic als middleware. In enkele gevallen wordt er gebruik gemaakt van directe interfaces (db links, scripts). API’s zouden een derde manier van interfacen bieden. Dit heeft voordelen met name bij de ontwikkeling van mobiele en webapplicaties. De eerste vraag die beantwoord moet worden is, gaan we deze manier van interfaces gebruiken? Het is dan niet meer vanzelfsprekend dat de interfacing via Sonic verloopt.
+In het begin liggen deze twee zaken heel dicht bij elkaar. Met name bij maatwerkapplicaties, omdat daar makkelijker afspraken over de inrichting kunnen worden gemaakt. Zodra er meerdere API’s ontstaan en er meerdere applicaties op worden aangesloten, wordt het management ervan steeds belangrijker.
 
-De andere vraag is wie het API Management uitvoert. Gaan we dit intern of extern doen? Bij laatstgenoemde zal je heldere en strikte afspraken moeten hebben over het ontwikkelen en beheren van API’s. Eerst zal dan gecontroleerd en getest moeten worden of de middelen hiervoor toereikend zijn. Als je de regie te allen tijde wilt behouden in het kader van snelheid van beheer, business continuity en flexibiliteit bij het werken met meerdere API’s, dan is het belangrijk de kennis en kunde binnen de organisatie te beleggen en een API Management tool aan te schaffen.  
- 
+API Management zorgt voor
+
+1. Traffic management
+
+* Route requests 
+* Rate limiting
+* Throttling
+* Authentication
+* Exception handling 
+		
+2. API Management
+
+* Policies
+* SLA
+* Contract Management
+* API Versioning
+		
+3. Security & Governance
+
+* Encryptie/Certificates (Mutual TLS)
+* Edge protectiong (Bijvoorbeeld DDoS aanvallen)
+* Audit logs
+		
+4. Analytics & Monitoring
+
+* Troubleshoot & Monitoring
+* Function tests
+* Logging & Tracing
+* Alerts & Notifications
+		
+5. Combineren van API's
+
+* Interactive API docs
+* User Engagement 
+
+De API manager configureert de API Gateway. Deze zorgt voor al het data verkeer en data de API Consumer en Provider van elkaar ontkoppelt zijn. Dit staat bekend als het HATEOAS principe (https://en.wikipedia.org/wiki/HATEOAS).
+
+API Gateway
+
+API Management tools bevatten ook een API Gateway. Een gateway is een laag tussen de API’s die voor generieke ontsluiting van de data zorgt. Dit zorgt ervoor dat een organisatie zelf de regie kan houden, ook al zijn er meerdere API’s van externe leveranciers of standaard applicaties waar geen invloed op is. Naast een gateway gaat het API management over alle zaken rondom de API. Wie krijgt toegang tot de applicatie, wat gebeurt er als er iets mis gaat? Hoe regel je load balancing? De logging, rollback, gebruiksstatistieken etc? Kan de applicatie dit zelf of gebruik je hier een extern tool voor? 
+
 ## REST API: Voor- en nadelen
 
 ### Voordelen
