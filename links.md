@@ -42,6 +42,7 @@
 
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
+* [Apigee](https://cloud.google.com/apigee) (Google)
 * [APISIX](http://apisix.apache.org/)
 * [Azure API Gateway](https://azure.microsoft.com/nl-nl/services/api-management/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
@@ -52,10 +53,12 @@
 * [Dromara Soul](https://github.com/Dromara/soul)
 * [Fusio](http://fusio-project.org/)
 * [Gravitee](https://gravitee.io/)
+* [IBM API Connect](https://www.ibm.com/cloud/api-connect)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
 * [KrakenD](https://www.krakend.io/)
 * [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
 * [Mulesoft API Manager](https://www.mulesoft.com/platform/api/manager)
+* [Oracle API CS](https://docs.oracle.com/en/cloud/paas/api-platform-cloud/)
 * [Shenyu](https://shenyu.apache.org/)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Talend API Services](https://www.talend.com/products/application-integration/cloud-api-services/)
@@ -217,6 +220,7 @@
 * [NGINX Service Mesh](https://www.nginx.com/products/nginx-service-mesh/)
 * [Open service mesh](https://openservicemesh.io/) (Microsoft)
 * [Openshift Service Mesh](https://www.openshift.com/learn/topics/service-mesh)  (Red Hat)
+* [SAG Service Mesh](https://www.softwareag.com/en_corporate/platform/integration-apis/service-mesh-architecture.html) (Software AG)
 
 [More links](https://awesomeopensource.com/projects/service-mesh)
 
