@@ -42,6 +42,7 @@
 
 * [3Scale](https://www.3scale.net/tag/api-gateway/)
 * [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
+* [APISIX](http://apisix.apache.org/)
 * [Azure API Gateway](https://azure.microsoft.com/nl-nl/services/api-management/)
 * [Apigee](https://apigee.com/about/cp/api-gateway)
 * [Axway](https://www.axway.com/en/products/api-management/gateway)
@@ -49,13 +50,13 @@
 * [Couper](https://couper.io/en/)
 * [Dream Factory](https://www.dreamfactory.com)
 * [Dromara Soul](https://github.com/Dromara/soul)
-* [Dromara Shenyu](https://github.com/dromara/shenyu)
 * [Fusio](http://fusio-project.org/)
 * [Gravitee](https://gravitee.io/)
 * [Kong Gateway](https://konghq.com/solutions/gateway/)
 * [KrakenD](https://www.krakend.io/)
 * [Membrane SOA](https://www.membrane-soa.org/service-proxy/)
 * [Mulesoft API Manager](https://www.mulesoft.com/platform/api/manager)
+* [Shenyu](https://shenyu.apache.org/)
 * [Spring Cloud Gateway](https://github.com/spring-cloud/spring-cloud-gateway)
 * [Talend API Services](https://www.talend.com/products/application-integration/cloud-api-services/)
 * [Tyk](https://tyk.io/)
@@ -206,6 +207,18 @@
 * [Scriptella](http://scriptella.org/index.html)
 * [Streamsets](https://streamsets.com/)
 
+### Service Mesh
+
+* [Consul](https://learn.hashicorp.com/consul)
+* [Kuma](https://kuma.io/)
+* [Istio](https://istio.io/latest/) 
+* [LinkerD](https://linkerd.io/)
+* [Maesh](https://traefik.io/traefik-mesh/) (Traefik)
+* [NGINX Service Mesh](https://www.nginx.com/products/nginx-service-mesh/)
+* [Open service mesh](https://openservicemesh.io/) (Microsoft)
+* [Openshift Service Mesh](https://www.openshift.com/learn/topics/service-mesh)  (Red Hat)
+
+[More links](https://awesomeopensource.com/projects/service-mesh)
 
 Diensten
 
