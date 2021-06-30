@@ -221,7 +221,7 @@ Veelal zie je dat bepaalde architectuurstijlen worden geassocieerd met bepaalde 
 |                       |    Monolithic        |    EAI           |    SOA           |    Microservices    |
 |-----------------------|----------------------|------------------|------------------|---------------------|
 |    Time period        |    Until mid 90’s    |    Until 2005    |    Until 2015    |    Until now        |
-|    Data forma t       |    ASCII/CSV         |    CSV/XML       |    XML           |    JSON             |
+|    Data format        |    ASCII/CSV         |    CSV/XML       |    XML           |    JSON             |
 |    Middleware         |    Adapter           |    Broker        |    ESB           |    API gateway      |
 |    Protocol           |    FTP               |    JMS           |    SOAP          |    REST             |
 |    Version control    |    None              |    CVS           |    SVN           |    GIT              |
